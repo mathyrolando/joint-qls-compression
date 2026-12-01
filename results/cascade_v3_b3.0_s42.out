@@ -1,0 +1,1468 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CUDA extension not installed.
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 46780.16it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 39811.03it/s]
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 37669.38it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5022e+05
+[] ADMM recon: 5.0317e+02
+[] ADMM recon: 3.0203e+04
+[] ADMM recon: 3.9934e+01
+[] ADMM recon: 2.7066e+03
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4631e+02
+[-pairswap] round 1: flips=694, recon=1.4618e+02, time=0.1s
+[-pairswap] round 2: flips=350, recon=1.4615e+02, time=0.2s
+[-pairswap] round 3: flips=254, recon=1.4613e+02, time=0.2s
+[-pairswap] round 4: flips=352, recon=1.4611e+02, time=0.3s
+[-pairswap] round 5: flips=223, recon=1.4610e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4610e+02, total_flips=1873, time=0.4s
+[] ADMM recon: 1.4610e+02
+[] ADMM recon: 5.4994e+04
+[] ADMM recon: 1.9469e+02
+[] ADMM recon: 4.8843e+04
+[] ADMM recon: 3.5803e+01
+[] ADMM recon: 5.4311e+03
+[] ADMM recon: 1.9591e+02
+[] ADMM recon: 1.1832e+04
+[] ADMM recon: 6.8641e+00
+[] ADMM recon: 1.6624e+04
+[] ADMM recon: 4.7860e+01
+[] Condition number 5.28e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.7145e+03
+[-pairswap] round 1: flips=429, recon=5.7102e+03, time=0.0s
+[-pairswap] round 2: flips=77, recon=5.7089e+03, time=0.1s
+[-pairswap] round 3: flips=66, recon=5.7083e+03, time=0.1s
+[-pairswap] round 4: flips=145, recon=5.7071e+03, time=0.1s
+[-pairswap] round 5: flips=77, recon=5.7066e+03, time=0.1s
+[-pairswap] FINAL: recon=5.7066e+03, total_flips=794, time=0.1s
+[] ADMM recon: 5.7066e+03
+[] Condition number 1.96e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3476e+02
+[-pairswap] round 1: flips=10086, recon=1.3469e+02, time=0.1s
+[-pairswap] round 2: flips=9018, recon=1.3464e+02, time=0.2s
+[-pairswap] round 3: flips=7165, recon=1.3459e+02, time=0.2s
+[-pairswap] round 4: flips=5453, recon=1.3455e+02, time=0.3s
+[-pairswap] round 5: flips=5816, recon=1.3452e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3452e+02, total_flips=37538, time=0.4s
+[] ADMM recon: 1.3452e+02
+[] ADMM recon: 8.0819e+03
+[] ADMM recon: 4.2177e+00
+[] ADMM recon: 1.5716e+04
+[] ADMM recon: 5.6732e+01
+[] ADMM recon: 1.8378e+04
+[] Condition number 1.47e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0816e+02
+[-pairswap] round 1: flips=11157, recon=1.0811e+02, time=0.1s
+[-pairswap] round 2: flips=10728, recon=1.0808e+02, time=0.2s
+[-pairswap] round 3: flips=6993, recon=1.0806e+02, time=0.2s
+[-pairswap] round 4: flips=5456, recon=1.0804e+02, time=0.3s
+[-pairswap] round 5: flips=4504, recon=1.0802e+02, time=0.4s
+[-pairswap] FINAL: recon=1.0802e+02, total_flips=38838, time=0.4s
+[] ADMM recon: 1.0802e+02
+[] ADMM recon: 1.7475e+04
+[] ADMM recon: 8.3084e+00
+[] ADMM recon: 2.2914e+04
+[] ADMM recon: 9.0352e+01
+[] ADMM recon: 3.0664e+04
+[] Condition number 1.13e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.5634e+02
+[-pairswap] round 1: flips=10252, recon=2.5623e+02, time=0.1s
+[-pairswap] round 2: flips=7839, recon=2.5615e+02, time=0.2s
+[-pairswap] round 3: flips=5822, recon=2.5608e+02, time=0.2s
+[-pairswap] round 4: flips=7485, recon=2.5601e+02, time=0.3s
+[-pairswap] round 5: flips=7615, recon=2.5596e+02, time=0.4s
+[-pairswap] FINAL: recon=2.5596e+02, total_flips=39013, time=0.4s
+[] ADMM recon: 2.5596e+02
+[] ADMM recon: 1.7715e+04
+[] ADMM recon: 1.2559e+01
+[] ADMM recon: 1.2687e+05
+[] ADMM recon: 1.4873e+02
+[] ADMM recon: 2.7631e+04
+[] ADMM recon: 6.2831e+02
+[] ADMM recon: 2.2016e+04
+[] ADMM recon: 1.4254e+01
+[] ADMM recon: 1.3596e+05
+[] ADMM recon: 2.2630e+02
+[] ADMM recon: 6.0354e+03
+[] ADMM recon: 5.3476e+02
+[] ADMM recon: 3.9576e+04
+[] ADMM recon: 3.0759e+01
+[] ADMM recon: 3.4646e+04
+[] ADMM recon: 6.4922e+01
+[] ADMM recon: 8.0101e+03
+[] ADMM recon: 9.3671e+02
+[] ADMM recon: 4.4382e+04
+[] ADMM recon: 3.1427e+01
+[] ADMM recon: 3.7997e+04
+[] ADMM recon: 4.8581e+02
+[] ADMM recon: 4.1210e+04
+[] ADMM recon: 9.0190e+02
+[] ADMM recon: 3.7570e+04
+[] ADMM recon: 1.0340e+02
+[] ADMM recon: 4.2567e+04
+[] ADMM recon: 1.7388e+02
+[] ADMM recon: 5.5777e+04
+[] ADMM recon: 1.3276e+03
+[] ADMM recon: 2.3939e+04
+[] ADMM recon: 2.6294e+01
+[] ADMM recon: 1.6273e+05
+[] ADMM recon: 8.4760e+02
+[] ADMM recon: 6.7938e+04
+[] ADMM recon: 2.1236e+03
+[] ADMM recon: 2.0968e+05
+[] ADMM recon: 1.4820e+02
+[] ADMM recon: 1.2519e+05
+[] ADMM recon: 1.6442e+03
+[] ADMM recon: 2.0118e+04
+[] ADMM recon: 4.2551e+03
+Evaluando perplejidad en WikiText-2...
+Evaluando perplejidad en WikiText-2...
+actual {'git': {'commit': '91266b8', 'dirty': True}, 'bits': 2.66385351581338, 'kl_val': 0.24726116470992565, 'ppl_val': 36.12416458129883, 'ppl_test': 34.69888687133789, 'per_matrix_summary': {}}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 43974.34it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5022e+05
+[] ADMM recon: 1.4277e+05
+[] ADMM recon: 1.4224e+05
+[] ADMM recon: 5.0317e+02
+[] ADMM recon: 4.8985e+02
+[] ADMM recon: 4.8863e+02
+[] ADMM recon: 3.0203e+04
+[] ADMM recon: 3.0378e+04
+[] ADMM recon: 3.0341e+04
+[] ADMM recon: 3.9380e+01
+[] ADMM recon: 3.6473e+01
+[] ADMM recon: 3.3362e+01
+[] ADMM recon: 2.7174e+03
+[] ADMM recon: 2.6466e+03
+[] ADMM recon: 2.6391e+03
+[] Condition number 1.20e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4548e+02
+[-pairswap] round 1: flips=831, recon=1.4533e+02, time=0.1s
+[-pairswap] round 2: flips=410, recon=1.4530e+02, time=0.2s
+[-pairswap] round 3: flips=284, recon=1.4528e+02, time=0.2s
+[-pairswap] round 4: flips=383, recon=1.4526e+02, time=0.3s
+[-pairswap] round 5: flips=239, recon=1.4524e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4524e+02, total_flips=2147, time=0.4s
+[] ADMM recon: 1.4524e+02
+[] Condition number 1.20e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4263e+02
+[-pairswap] round 1: flips=777, recon=1.4250e+02, time=0.1s
+[-pairswap] round 2: flips=243, recon=1.4247e+02, time=0.2s
+[-pairswap] round 3: flips=344, recon=1.4244e+02, time=0.2s
+[-pairswap] round 4: flips=170, recon=1.4243e+02, time=0.3s
+[-pairswap] round 5: flips=186, recon=1.4241e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4241e+02, total_flips=1720, time=0.4s
+[] ADMM recon: 1.4241e+02
+[] Condition number 1.20e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4100e+02
+[-pairswap] round 1: flips=654, recon=1.4087e+02, time=0.1s
+[-pairswap] round 2: flips=595, recon=1.4058e+02, time=0.2s
+[-pairswap] round 3: flips=233, recon=1.4056e+02, time=0.2s
+[-pairswap] round 4: flips=332, recon=1.4053e+02, time=0.3s
+[-pairswap] round 5: flips=489, recon=1.4051e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4051e+02, total_flips=2303, time=0.4s
+[] ADMM recon: 1.4051e+02
+[] ADMM recon: 5.4182e+04
+[] ADMM recon: 5.2083e+04
+[] ADMM recon: 5.2099e+04
+[] ADMM recon: 1.9191e+02
+[] ADMM recon: 1.9910e+02
+[] ADMM recon: 1.9711e+02
+[] ADMM recon: 4.8251e+04
+[] ADMM recon: 4.7412e+04
+[] ADMM recon: 4.7380e+04
+[] ADMM recon: 3.2455e+01
+[] ADMM recon: 3.0717e+01
+[] ADMM recon: 3.0023e+01
+[] ADMM recon: 5.3988e+03
+[] ADMM recon: 5.4962e+03
+[] ADMM recon: 5.2312e+03
+[] ADMM recon: 1.9432e+02
+[] ADMM recon: 1.9918e+02
+[] ADMM recon: 1.9503e+02
+[] ADMM recon: 1.1452e+04
+[] ADMM recon: 1.3475e+04
+[] ADMM recon: 1.3475e+04
+[] ADMM recon: 6.7164e+00
+[] ADMM recon: 6.9814e+00
+[] ADMM recon: 6.8688e+00
+[] ADMM recon: 1.6113e+04
+[] ADMM recon: 1.7594e+04
+[] ADMM recon: 1.7594e+04
+[] ADMM recon: 4.7147e+01
+[] ADMM recon: 4.9155e+01
+[] ADMM recon: 4.7992e+01
+[] Condition number 5.36e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.5142e+03
+[-pairswap] round 1: flips=333, recon=5.5062e+03, time=0.0s
+[-pairswap] round 2: flips=304, recon=5.5042e+03, time=0.1s
+[-pairswap] round 3: flips=141, recon=5.5032e+03, time=0.1s
+[-pairswap] round 4: flips=66, recon=5.5026e+03, time=0.1s
+[-pairswap] round 5: flips=201, recon=5.5015e+03, time=0.1s
+[-pairswap] FINAL: recon=5.5015e+03, total_flips=1045, time=0.1s
+[] ADMM recon: 5.5015e+03
+[] Condition number 5.36e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.9231e+03
+[-pairswap] round 1: flips=633, recon=4.9182e+03, time=0.0s
+[-pairswap] round 2: flips=107, recon=4.9170e+03, time=0.1s
+[-pairswap] round 3: flips=185, recon=4.9161e+03, time=0.1s
+[-pairswap] round 4: flips=138, recon=4.9154e+03, time=0.1s
+[-pairswap] round 5: flips=90, recon=4.9149e+03, time=0.1s
+[-pairswap] FINAL: recon=4.9149e+03, total_flips=1153, time=0.1s
+[] ADMM recon: 4.9149e+03
+[] Condition number 5.36e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.6515e+03
+[-pairswap] round 1: flips=419, recon=4.6484e+03, time=0.0s
+[-pairswap] round 2: flips=102, recon=4.6477e+03, time=0.1s
+[-pairswap] round 3: flips=185, recon=4.6467e+03, time=0.1s
+[-pairswap] round 4: flips=86, recon=4.6460e+03, time=0.1s
+[-pairswap] round 5: flips=66, recon=4.6455e+03, time=0.1s
+[-pairswap] FINAL: recon=4.6455e+03, total_flips=858, time=0.1s
+[] ADMM recon: 4.6455e+03
+[] Condition number 1.83e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.6791e+02
+[-pairswap] round 1: flips=3820, recon=1.6664e+02, time=0.1s
+[-pairswap] round 2: flips=2376, recon=1.6616e+02, time=0.2s
+[-pairswap] round 3: flips=2440, recon=1.6581e+02, time=0.2s
+[-pairswap] round 4: flips=2036, recon=1.6551e+02, time=0.3s
+[-pairswap] round 5: flips=3444, recon=1.6526e+02, time=0.4s
+[-pairswap] FINAL: recon=1.6526e+02, total_flips=14116, time=0.4s
+[] ADMM recon: 1.6526e+02
+[] Condition number 1.83e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7402e+02
+[-pairswap] round 1: flips=3482, recon=1.7270e+02, time=0.1s
+[-pairswap] round 2: flips=2813, recon=1.7218e+02, time=0.2s
+[-pairswap] round 3: flips=2284, recon=1.7181e+02, time=0.2s
+[-pairswap] round 4: flips=2345, recon=1.7147e+02, time=0.3s
+[-pairswap] round 5: flips=2266, recon=1.7119e+02, time=0.4s
+[-pairswap] FINAL: recon=1.7119e+02, total_flips=13190, time=0.4s
+[] ADMM recon: 1.7119e+02
+[] Condition number 1.83e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8896e+02
+[-pairswap] round 1: flips=8140, recon=1.8885e+02, time=0.1s
+[-pairswap] round 2: flips=7779, recon=1.8876e+02, time=0.2s
+[-pairswap] round 3: flips=8319, recon=1.8867e+02, time=0.2s
+[-pairswap] round 4: flips=8574, recon=1.8860e+02, time=0.3s
+[-pairswap] round 5: flips=6892, recon=1.8855e+02, time=0.4s
+[-pairswap] FINAL: recon=1.8855e+02, total_flips=39704, time=0.4s
+[] ADMM recon: 1.8855e+02
+[] ADMM recon: 7.7104e+03
+[] ADMM recon: 8.3827e+03
+[] ADMM recon: 8.3827e+03
+[] ADMM recon: 4.0656e+00
+[] ADMM recon: 4.1523e+00
+[] ADMM recon: 4.1523e+00
+[] ADMM recon: 1.5000e+04
+[] ADMM recon: 1.5954e+04
+[] ADMM recon: 1.5954e+04
+[] ADMM recon: 5.6120e+01
+[] ADMM recon: 5.9310e+01
+[] ADMM recon: 5.8427e+01
+[] Condition number 5.24e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7305e+04
+[-pairswap] round 1: flips=227, recon=1.7295e+04, time=0.0s
+[-pairswap] round 2: flips=269, recon=1.7284e+04, time=0.1s
+[-pairswap] round 3: flips=130, recon=1.7281e+04, time=0.1s
+[-pairswap] round 4: flips=167, recon=1.7277e+04, time=0.1s
+[-pairswap] round 5: flips=86, recon=1.7275e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7275e+04, total_flips=879, time=0.1s
+[] ADMM recon: 1.7275e+04
+[] Condition number 5.24e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7386e+04
+[-pairswap] round 1: flips=405, recon=1.7374e+04, time=0.0s
+[-pairswap] round 2: flips=249, recon=1.7368e+04, time=0.1s
+[-pairswap] round 3: flips=128, recon=1.7365e+04, time=0.1s
+[-pairswap] round 4: flips=108, recon=1.7362e+04, time=0.1s
+[-pairswap] round 5: flips=134, recon=1.7359e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7359e+04, total_flips=1024, time=0.1s
+[] ADMM recon: 1.7359e+04
+[] Condition number 5.24e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5992e+04
+[-pairswap] round 1: flips=402, recon=1.5980e+04, time=0.0s
+[-pairswap] round 2: flips=188, recon=1.5976e+04, time=0.1s
+[-pairswap] round 3: flips=233, recon=1.5972e+04, time=0.1s
+[-pairswap] round 4: flips=66, recon=1.5970e+04, time=0.1s
+[-pairswap] round 5: flips=114, recon=1.5968e+04, time=0.1s
+[-pairswap] FINAL: recon=1.5968e+04, total_flips=1003, time=0.1s
+[] ADMM recon: 1.5968e+04
+[] Condition number 8.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.2915e+01
+[-pairswap] round 1: flips=12176, recon=9.2872e+01, time=0.1s
+[-pairswap] round 2: flips=8981, recon=9.2842e+01, time=0.2s
+[-pairswap] round 3: flips=7746, recon=9.2818e+01, time=0.2s
+[-pairswap] round 4: flips=5552, recon=9.2800e+01, time=0.3s
+[-pairswap] round 5: flips=5613, recon=9.2785e+01, time=0.4s
+[-pairswap] FINAL: recon=9.2785e+01, total_flips=40068, time=0.4s
+[] ADMM recon: 9.2785e+01
+[] Condition number 8.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2260e+02
+[-pairswap] round 1: flips=2651, recon=1.2178e+02, time=0.1s
+[-pairswap] round 2: flips=2257, recon=1.2132e+02, time=0.2s
+[-pairswap] round 3: flips=2648, recon=1.2099e+02, time=0.2s
+[-pairswap] round 4: flips=2211, recon=1.2072e+02, time=0.3s
+[-pairswap] round 5: flips=2331, recon=1.2047e+02, time=0.4s
+[-pairswap] FINAL: recon=1.2047e+02, total_flips=12098, time=0.4s
+[] ADMM recon: 1.2047e+02
+[] Condition number 8.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.5280e+01
+[-pairswap] round 1: flips=12872, recon=9.5232e+01, time=0.1s
+[-pairswap] round 2: flips=9077, recon=9.5203e+01, time=0.2s
+[-pairswap] round 3: flips=6210, recon=9.5182e+01, time=0.2s
+[-pairswap] round 4: flips=5259, recon=9.5165e+01, time=0.3s
+[-pairswap] round 5: flips=5253, recon=9.5151e+01, time=0.4s
+[-pairswap] FINAL: recon=9.5151e+01, total_flips=38671, time=0.4s
+[] ADMM recon: 9.5151e+01
+[] ADMM recon: 1.6780e+04
+[] ADMM recon: 2.8666e+04
+[] ADMM recon: 2.7928e+04
+[] ADMM recon: 8.0810e+00
+[] ADMM recon: 8.2707e+00
+[] ADMM recon: 8.2445e+00
+[] ADMM recon: 2.1568e+04
+[] ADMM recon: 2.3041e+04
+[] ADMM recon: 2.3041e+04
+[] ADMM recon: 9.3806e+01
+[] ADMM recon: 9.8704e+01
+[] ADMM recon: 9.6907e+01
+[] Condition number 5.27e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.8624e+04
+[-pairswap] round 1: flips=173, recon=2.8615e+04, time=0.0s
+[-pairswap] round 2: flips=168, recon=2.8606e+04, time=0.1s
+[-pairswap] round 3: flips=122, recon=2.8602e+04, time=0.1s
+[-pairswap] round 4: flips=107, recon=2.8598e+04, time=0.1s
+[-pairswap] round 5: flips=42, recon=2.8596e+04, time=0.1s
+[-pairswap] FINAL: recon=2.8596e+04, total_flips=612, time=0.1s
+[] ADMM recon: 2.8596e+04
+[] Condition number 5.27e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.9739e+04
+[-pairswap] round 1: flips=355, recon=2.9719e+04, time=0.0s
+[-pairswap] round 2: flips=104, recon=2.9715e+04, time=0.1s
+[-pairswap] round 3: flips=48, recon=2.9712e+04, time=0.1s
+[-pairswap] round 4: flips=67, recon=2.9709e+04, time=0.1s
+[-pairswap] round 5: flips=60, recon=2.9706e+04, time=0.1s
+[-pairswap] FINAL: recon=2.9706e+04, total_flips=634, time=0.1s
+[] ADMM recon: 2.9706e+04
+[] Condition number 5.27e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.7899e+04
+[-pairswap] round 1: flips=388, recon=2.7876e+04, time=0.0s
+[-pairswap] round 2: flips=118, recon=2.7871e+04, time=0.1s
+[-pairswap] round 3: flips=92, recon=2.7867e+04, time=0.1s
+[-pairswap] round 4: flips=85, recon=2.7864e+04, time=0.1s
+[-pairswap] round 5: flips=100, recon=2.7860e+04, time=0.1s
+[-pairswap] FINAL: recon=2.7860e+04, total_flips=783, time=0.1s
+[] ADMM recon: 2.7860e+04
+[] Condition number 1.25e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2538e+02
+[-pairswap] round 1: flips=9658, recon=2.2528e+02, time=0.1s
+[-pairswap] round 2: flips=10357, recon=2.2519e+02, time=0.2s
+[-pairswap] round 3: flips=7594, recon=2.2513e+02, time=0.2s
+[-pairswap] round 4: flips=7741, recon=2.2507e+02, time=0.3s
+[-pairswap] round 5: flips=9050, recon=2.2500e+02, time=0.4s
+[-pairswap] FINAL: recon=2.2500e+02, total_flips=44400, time=0.4s
+[] ADMM recon: 2.2500e+02
+[] Condition number 1.25e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.3395e+02
+[-pairswap] round 1: flips=11147, recon=2.3384e+02, time=0.1s
+[-pairswap] round 2: flips=10122, recon=2.3375e+02, time=0.2s
+[-pairswap] round 3: flips=7494, recon=2.3368e+02, time=0.2s
+[-pairswap] round 4: flips=8293, recon=2.3362e+02, time=0.3s
+[-pairswap] round 5: flips=8034, recon=2.3356e+02, time=0.4s
+[-pairswap] FINAL: recon=2.3356e+02, total_flips=45090, time=0.4s
+[] ADMM recon: 2.3356e+02
+[] Condition number 1.25e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2947e+02
+[-pairswap] round 1: flips=11235, recon=2.2936e+02, time=0.1s
+[-pairswap] round 2: flips=8495, recon=2.2928e+02, time=0.2s
+[-pairswap] round 3: flips=9376, recon=2.2921e+02, time=0.2s
+[-pairswap] round 4: flips=7754, recon=2.2914e+02, time=0.3s
+[-pairswap] round 5: flips=8519, recon=2.2908e+02, time=0.4s
+[-pairswap] FINAL: recon=2.2908e+02, total_flips=45379, time=0.4s
+[] ADMM recon: 2.2908e+02
+[] ADMM recon: 1.6794e+04
+[] ADMM recon: 1.9509e+04
+[] ADMM recon: 1.9509e+04
+[] ADMM recon: 1.2138e+01
+[] ADMM recon: 1.2512e+01
+[] ADMM recon: 1.2485e+01
+[] ADMM recon: 1.1908e+05
+[] ADMM recon: 1.2090e+05
+[] ADMM recon: 1.2203e+05
+[] ADMM recon: 1.1972e+02
+[] ADMM recon: 1.2421e+02
+[] ADMM recon: 1.5160e+02
+[] ADMM recon: 2.6071e+04
+[] ADMM recon: 2.7859e+04
+[] ADMM recon: 2.6068e+04
+[] ADMM recon: 3.7256e+02
+[] ADMM recon: 5.6697e+02
+[] ADMM recon: 5.6236e+02
+[] ADMM recon: 2.2161e+04
+[] ADMM recon: 3.8133e+04
+[] ADMM recon: 3.7599e+04
+[] ADMM recon: 1.4260e+01
+[] ADMM recon: 1.4475e+01
+[] ADMM recon: 1.4498e+01
+[] ADMM recon: 1.2743e+05
+[] ADMM recon: 1.3097e+05
+[] ADMM recon: 1.3176e+05
+[] ADMM recon: 2.0527e+02
+[] ADMM recon: 2.2129e+02
+[] ADMM recon: 2.1623e+02
+[] ADMM recon: 5.6780e+03
+[] ADMM recon: 6.0222e+03
+[] ADMM recon: 5.7600e+03
+[] ADMM recon: 7.4416e+02
+[] ADMM recon: 5.3044e+02
+[] ADMM recon: 5.1483e+02
+[] ADMM recon: 3.9023e+04
+[] ADMM recon: 5.8902e+04
+[] ADMM recon: 5.7853e+04
+[] ADMM recon: 3.0209e+01
+[] ADMM recon: 3.1238e+01
+[] ADMM recon: 3.1104e+01
+[] ADMM recon: 3.2924e+04
+[] ADMM recon: 3.5567e+04
+[] ADMM recon: 3.5567e+04
+[] ADMM recon: 7.0145e+01
+[] ADMM recon: 7.3602e+01
+[] ADMM recon: 7.3602e+01
+[] ADMM recon: 7.5169e+03
+[] ADMM recon: 7.9754e+03
+[] ADMM recon: 7.6295e+03
+[] ADMM recon: 9.5527e+02
+[] ADMM recon: 1.0215e+03
+[] ADMM recon: 6.4712e+02
+[] ADMM recon: 4.3509e+04
+[] ADMM recon: 6.5395e+04
+[] ADMM recon: 6.3608e+04
+[] ADMM recon: 3.0784e+01
+[] ADMM recon: 3.1330e+01
+[] ADMM recon: 3.1271e+01
+[] ADMM recon: 3.5646e+04
+[] ADMM recon: 3.8491e+04
+[] ADMM recon: 3.8491e+04
+[] ADMM recon: 4.8028e+02
+[] ADMM recon: 4.1812e+02
+[] ADMM recon: 4.9441e+02
+[] ADMM recon: 4.5440e+04
+[] ADMM recon: 4.8225e+04
+[] ADMM recon: 4.6135e+04
+[] ADMM recon: 1.2903e+03
+[] ADMM recon: 9.2273e+02
+[] ADMM recon: 9.0403e+02
+[] ADMM recon: 3.7341e+04
+[] ADMM recon: 5.5011e+04
+[] ADMM recon: 5.4078e+04
+[] ADMM recon: 9.9459e+01
+[] ADMM recon: 1.0241e+02
+[] ADMM recon: 1.0086e+02
+[] ADMM recon: 4.0054e+04
+[] ADMM recon: 4.3071e+04
+[] ADMM recon: 4.2830e+04
+[] ADMM recon: 1.7988e+02
+[] ADMM recon: 1.9674e+02
+[] ADMM recon: 1.9571e+02
+[] ADMM recon: 5.2389e+04
+[] ADMM recon: 5.3949e+04
+[] ADMM recon: 5.1967e+04
+[] ADMM recon: 1.3019e+03
+[] ADMM recon: 1.3407e+03
+[] ADMM recon: 1.3080e+03
+[] ADMM recon: 2.2653e+04
+[] ADMM recon: 2.8146e+04
+[] ADMM recon: 2.7841e+04
+[] ADMM recon: 2.4780e+01
+[] ADMM recon: 2.5712e+01
+[] ADMM recon: 2.5679e+01
+[] ADMM recon: 1.5344e+05
+[] ADMM recon: 1.5825e+05
+[] ADMM recon: 1.5615e+05
+[] ADMM recon: 9.4754e+02
+[] ADMM recon: 9.8112e+02
+[] ADMM recon: 9.5682e+02
+[] ADMM recon: 6.3974e+04
+[] ADMM recon: 6.5532e+04
+[] ADMM recon: 7.5475e+04
+[] ADMM recon: 2.9795e+03
+[] ADMM recon: 3.1013e+03
+[] ADMM recon: 2.0773e+03
+[] ADMM recon: 2.0120e+05
+[] ADMM recon: 1.5799e+05
+[] ADMM recon: 1.5949e+05
+[] ADMM recon: 1.4114e+02
+[] ADMM recon: 1.4518e+02
+[] ADMM recon: 1.4134e+02
+[] ADMM recon: 1.3927e+05
+[] ADMM recon: 1.1787e+05
+[] ADMM recon: 1.1656e+05
+[] ADMM recon: 1.7306e+03
+[] ADMM recon: 1.6514e+03
+[] ADMM recon: 1.6142e+03
+[] ADMM recon: 1.8690e+04
+[] ADMM recon: 1.9470e+04
+[] ADMM recon: 1.9044e+04
+[] ADMM recon: 4.0639e+03
+[] ADMM recon: 4.1606e+03
+[] ADMM recon: 3.8381e+03
+Evaluando perplejidad en WikiText-2...
+Evaluando perplejidad en WikiText-2...
+v3 {'git': {'commit': '91266b8', 'dirty': True}, 'bits': 2.6624362144941167, 'kl_val': 0.24296641070395708, 'ppl_val': 35.55442810058594, 'ppl_test': 34.11187744140625, 'per_matrix_summary': {'n': 72, 'ratio_vs_actual_median': 0.7923775474843, 'better': 56, 'best_stage': {'final_admmh': 5, 'joint': 1, 'joint_refit': 56, 'naive': 10}, 'ratio_median_by_bits': {2: 0.7309878059781522, 3: 1.0147916960722043, 4: 0.9204225348061335, 5: 0.7661569912065509}}}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 40709.36it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5021e+05
+[] ADMM recon: 5.0344e+02
+[] ADMM recon: 3.0199e+04
+[] ADMM recon: 3.9971e+01
+[] ADMM recon: 2.7038e+03
+[] Condition number 1.07e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4478e+02
+[-pairswap] round 1: flips=806, recon=1.4461e+02, time=0.1s
+[-pairswap] round 2: flips=412, recon=1.4458e+02, time=0.2s
+[-pairswap] round 3: flips=265, recon=1.4455e+02, time=0.2s
+[-pairswap] round 4: flips=353, recon=1.4453e+02, time=0.3s
+[-pairswap] round 5: flips=274, recon=1.4452e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4452e+02, total_flips=2110, time=0.4s
+[] ADMM recon: 1.4452e+02
+[] ADMM recon: 5.4794e+04
+[] ADMM recon: 1.9441e+02
+[] ADMM recon: 4.8883e+04
+[] ADMM recon: 3.5379e+01
+[] ADMM recon: 5.4189e+03
+[] ADMM recon: 1.9412e+02
+[] ADMM recon: 1.1787e+04
+[] ADMM recon: 6.8473e+00
+[] ADMM recon: 1.6590e+04
+[] ADMM recon: 4.7328e+01
+[] Condition number 5.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.6933e+03
+[-pairswap] round 1: flips=514, recon=5.6878e+03, time=0.0s
+[-pairswap] round 2: flips=82, recon=5.6871e+03, time=0.1s
+[-pairswap] round 3: flips=84, recon=5.6864e+03, time=0.1s
+[-pairswap] round 4: flips=161, recon=5.6854e+03, time=0.1s
+[-pairswap] round 5: flips=67, recon=5.6849e+03, time=0.1s
+[-pairswap] FINAL: recon=5.6849e+03, total_flips=908, time=0.1s
+[] ADMM recon: 5.6849e+03
+[] Condition number 1.98e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7061e+02
+[-pairswap] round 1: flips=3554, recon=1.6927e+02, time=0.1s
+[-pairswap] round 2: flips=2830, recon=1.6883e+02, time=0.2s
+[-pairswap] round 3: flips=2577, recon=1.6848e+02, time=0.2s
+[-pairswap] round 4: flips=1916, recon=1.6818e+02, time=0.3s
+[-pairswap] round 5: flips=3033, recon=1.6791e+02, time=0.4s
+[-pairswap] FINAL: recon=1.6791e+02, total_flips=13910, time=0.4s
+[] ADMM recon: 1.6791e+02
+[] ADMM recon: 8.0110e+03
+[] ADMM recon: 4.2419e+00
+[] ADMM recon: 1.5600e+04
+[] ADMM recon: 5.5825e+01
+[] Condition number 5.15e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7975e+04
+[-pairswap] round 1: flips=345, recon=1.7964e+04, time=0.0s
+[-pairswap] round 2: flips=241, recon=1.7959e+04, time=0.1s
+[-pairswap] round 3: flips=193, recon=1.7955e+04, time=0.1s
+[-pairswap] round 4: flips=88, recon=1.7953e+04, time=0.1s
+[-pairswap] round 5: flips=224, recon=1.7947e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7947e+04, total_flips=1091, time=0.1s
+[] ADMM recon: 1.7947e+04
+[] Condition number 1.67e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3472e+02
+[-pairswap] round 1: flips=2782, recon=1.3392e+02, time=0.1s
+[-pairswap] round 2: flips=1850, recon=1.3345e+02, time=0.2s
+[-pairswap] round 3: flips=1992, recon=1.3309e+02, time=0.2s
+[-pairswap] round 4: flips=2116, recon=1.3281e+02, time=0.3s
+[-pairswap] round 5: flips=2098, recon=1.3256e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3256e+02, total_flips=10838, time=0.4s
+[] ADMM recon: 1.3256e+02
+[] ADMM recon: 1.7222e+04
+[] ADMM recon: 8.2007e+00
+[] ADMM recon: 2.2672e+04
+[] ADMM recon: 9.0034e+01
+[] ADMM recon: 3.0386e+04
+[] Condition number 1.12e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.5635e+02
+[-pairswap] round 1: flips=8669, recon=2.5624e+02, time=0.1s
+[-pairswap] round 2: flips=10237, recon=2.5616e+02, time=0.2s
+[-pairswap] round 3: flips=9311, recon=2.5607e+02, time=0.2s
+[-pairswap] round 4: flips=8104, recon=2.5600e+02, time=0.3s
+[-pairswap] round 5: flips=6409, recon=2.5595e+02, time=0.4s
+[-pairswap] FINAL: recon=2.5595e+02, total_flips=42730, time=0.4s
+[] ADMM recon: 2.5595e+02
+[] ADMM recon: 1.7471e+04
+[] ADMM recon: 1.2484e+01
+[] ADMM recon: 1.2611e+05
+[] ADMM recon: 1.2233e+02
+[] ADMM recon: 2.7251e+04
+[] ADMM recon: 4.2245e+02
+[] ADMM recon: 2.1569e+04
+[] ADMM recon: 1.4156e+01
+[] ADMM recon: 1.3445e+05
+[] ADMM recon: 2.0196e+02
+[] ADMM recon: 6.0025e+03
+[] ADMM recon: 5.0006e+02
+[] ADMM recon: 3.8781e+04
+[] ADMM recon: 3.0168e+01
+[] ADMM recon: 3.4432e+04
+[] ADMM recon: 6.0772e+01
+[] ADMM recon: 7.9348e+03
+[] ADMM recon: 6.3184e+02
+[] ADMM recon: 4.3623e+04
+[] ADMM recon: 3.1018e+01
+[] ADMM recon: 3.7630e+04
+[] ADMM recon: 3.8543e+02
+[] ADMM recon: 4.7669e+04
+[] ADMM recon: 1.0363e+03
+[] ADMM recon: 3.6249e+04
+[] ADMM recon: 1.0162e+02
+[] ADMM recon: 4.1866e+04
+[] ADMM recon: 1.7023e+02
+[] ADMM recon: 5.5141e+04
+[] ADMM recon: 1.2791e+03
+[] ADMM recon: 2.3621e+04
+[] ADMM recon: 2.5828e+01
+[] ADMM recon: 1.6078e+05
+[] ADMM recon: 8.4817e+02
+[] ADMM recon: 6.7282e+04
+[] ADMM recon: 2.0792e+03
+[] ADMM recon: 2.0244e+05
+[] ADMM recon: 1.4637e+02
+[] ADMM recon: 1.2376e+05
+[] ADMM recon: 1.6896e+03
+[] ADMM recon: 1.9865e+04
+[] ADMM recon: 4.2196e+03
+Evaluando perplejidad en WikiText-2...
+Evaluando perplejidad en WikiText-2...
+actual#k1 {'git': {'commit': '91266b8', 'dirty': True}, 'bits': 2.6638120721887657, 'kl_val': 0.24461618345230818, 'ppl_val': 35.82181167602539, 'ppl_test': 34.41301345825195, 'per_matrix_summary': {}}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 31540.94it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5021e+05
+[] ADMM recon: 1.4271e+05
+[] ADMM recon: 1.4188e+05
+[] ADMM recon: 5.0344e+02
+[] ADMM recon: 4.8940e+02
+[] ADMM recon: 4.8686e+02
+[] ADMM recon: 3.0199e+04
+[] ADMM recon: 3.0349e+04
+[] ADMM recon: 3.0325e+04
+[] ADMM recon: 3.9217e+01
+[] ADMM recon: 3.6463e+01
+[] ADMM recon: 3.3375e+01
+[] ADMM recon: 2.7131e+03
+[] ADMM recon: 2.6432e+03
+[] ADMM recon: 2.6432e+03
+[] Condition number 1.21e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4487e+02
+[-pairswap] round 1: flips=717, recon=1.4473e+02, time=0.1s
+[-pairswap] round 2: flips=354, recon=1.4470e+02, time=0.2s
+[-pairswap] round 3: flips=280, recon=1.4467e+02, time=0.2s
+[-pairswap] round 4: flips=384, recon=1.4465e+02, time=0.3s
+[-pairswap] round 5: flips=254, recon=1.4464e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4464e+02, total_flips=1989, time=0.4s
+[] ADMM recon: 1.4464e+02
+[] Condition number 1.21e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4238e+02
+[-pairswap] round 1: flips=724, recon=1.4223e+02, time=0.1s
+[-pairswap] round 2: flips=354, recon=1.4219e+02, time=0.2s
+[-pairswap] round 3: flips=262, recon=1.4217e+02, time=0.2s
+[-pairswap] round 4: flips=190, recon=1.4215e+02, time=0.3s
+[-pairswap] round 5: flips=176, recon=1.4213e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4213e+02, total_flips=1706, time=0.4s
+[] ADMM recon: 1.4213e+02
+[] Condition number 1.21e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4047e+02
+[-pairswap] round 1: flips=715, recon=1.4031e+02, time=0.1s
+[-pairswap] round 2: flips=716, recon=1.3996e+02, time=0.2s
+[-pairswap] round 3: flips=266, recon=1.3994e+02, time=0.2s
+[-pairswap] round 4: flips=335, recon=1.3992e+02, time=0.3s
+[-pairswap] round 5: flips=547, recon=1.3990e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3990e+02, total_flips=2579, time=0.4s
+[] ADMM recon: 1.3990e+02
+[] ADMM recon: 5.4131e+04
+[] ADMM recon: 5.2019e+04
+[] ADMM recon: 5.1846e+04
+[] ADMM recon: 1.9196e+02
+[] ADMM recon: 1.9877e+02
+[] ADMM recon: 1.9720e+02
+[] ADMM recon: 4.8237e+04
+[] ADMM recon: 4.7433e+04
+[] ADMM recon: 4.7620e+04
+[] ADMM recon: 3.3904e+01
+[] ADMM recon: 3.2212e+01
+[] ADMM recon: 3.1381e+01
+[] ADMM recon: 5.3702e+03
+[] ADMM recon: 5.4670e+03
+[] ADMM recon: 5.1618e+03
+[] ADMM recon: 1.9218e+02
+[] ADMM recon: 1.9774e+02
+[] ADMM recon: 1.7930e+02
+[] ADMM recon: 1.1440e+04
+[] ADMM recon: 1.3400e+04
+[] ADMM recon: 1.3400e+04
+[] ADMM recon: 6.6980e+00
+[] ADMM recon: 6.9723e+00
+[] ADMM recon: 6.8431e+00
+[] ADMM recon: 1.6083e+04
+[] ADMM recon: 1.7584e+04
+[] ADMM recon: 1.7584e+04
+[] ADMM recon: 4.5411e+01
+[] ADMM recon: 4.7517e+01
+[] ADMM recon: 4.6331e+01
+[] Condition number 5.46e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.4893e+03
+[-pairswap] round 1: flips=338, recon=5.4840e+03, time=0.0s
+[-pairswap] round 2: flips=248, recon=5.4823e+03, time=0.1s
+[-pairswap] round 3: flips=130, recon=5.4809e+03, time=0.1s
+[-pairswap] round 4: flips=47, recon=5.4802e+03, time=0.1s
+[-pairswap] round 5: flips=229, recon=5.4790e+03, time=0.1s
+[-pairswap] FINAL: recon=5.4790e+03, total_flips=992, time=0.1s
+[] ADMM recon: 5.4790e+03
+[] Condition number 5.46e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.9067e+03
+[-pairswap] round 1: flips=646, recon=4.9018e+03, time=0.0s
+[-pairswap] round 2: flips=137, recon=4.9005e+03, time=0.1s
+[-pairswap] round 3: flips=199, recon=4.8994e+03, time=0.1s
+[-pairswap] round 4: flips=120, recon=4.8987e+03, time=0.1s
+[-pairswap] round 5: flips=104, recon=4.8982e+03, time=0.1s
+[-pairswap] FINAL: recon=4.8982e+03, total_flips=1206, time=0.1s
+[] ADMM recon: 4.8982e+03
+[] Condition number 5.46e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.6373e+03
+[-pairswap] round 1: flips=430, recon=4.6341e+03, time=0.0s
+[-pairswap] round 2: flips=78, recon=4.6333e+03, time=0.1s
+[-pairswap] round 3: flips=206, recon=4.6323e+03, time=0.1s
+[-pairswap] round 4: flips=92, recon=4.6317e+03, time=0.1s
+[-pairswap] round 5: flips=67, recon=4.6313e+03, time=0.1s
+[-pairswap] FINAL: recon=4.6313e+03, total_flips=873, time=0.1s
+[] ADMM recon: 4.6313e+03
+[] Condition number 1.85e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.6579e+02
+[-pairswap] round 1: flips=2984, recon=1.6479e+02, time=0.1s
+[-pairswap] round 2: flips=3479, recon=1.6435e+02, time=0.2s
+[-pairswap] round 3: flips=2565, recon=1.6406e+02, time=0.2s
+[-pairswap] round 4: flips=2297, recon=1.6380e+02, time=0.3s
+[-pairswap] round 5: flips=3574, recon=1.6358e+02, time=0.4s
+[-pairswap] FINAL: recon=1.6358e+02, total_flips=14899, time=0.4s
+[] ADMM recon: 1.6358e+02
+[] Condition number 1.85e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7330e+02
+[-pairswap] round 1: flips=3419, recon=1.7195e+02, time=0.1s
+[-pairswap] round 2: flips=2852, recon=1.7145e+02, time=0.2s
+[-pairswap] round 3: flips=2743, recon=1.7107e+02, time=0.2s
+[-pairswap] round 4: flips=2285, recon=1.7073e+02, time=0.3s
+[-pairswap] round 5: flips=2237, recon=1.7044e+02, time=0.4s
+[-pairswap] FINAL: recon=1.7044e+02, total_flips=13536, time=0.4s
+[] ADMM recon: 1.7044e+02
+[] Condition number 1.85e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3353e+02
+[-pairswap] round 1: flips=9059, recon=1.3346e+02, time=0.1s
+[-pairswap] round 2: flips=8695, recon=1.3340e+02, time=0.2s
+[-pairswap] round 3: flips=9274, recon=1.3334e+02, time=0.2s
+[-pairswap] round 4: flips=7608, recon=1.3330e+02, time=0.3s
+[-pairswap] round 5: flips=6057, recon=1.3326e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3326e+02, total_flips=40693, time=0.4s
+[] ADMM recon: 1.3326e+02
+[] ADMM recon: 7.7093e+03
+[] ADMM recon: 8.3579e+03
+[] ADMM recon: 8.3579e+03
+[] ADMM recon: 4.0600e+00
+[] ADMM recon: 4.1396e+00
+[] ADMM recon: 4.1396e+00
+[] ADMM recon: 1.4988e+04
+[] ADMM recon: 1.5887e+04
+[] ADMM recon: 1.5887e+04
+[] ADMM recon: 5.6003e+01
+[] ADMM recon: 5.9078e+01
+[] ADMM recon: 5.8332e+01
+[] Condition number 5.18e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7242e+04
+[-pairswap] round 1: flips=303, recon=1.7234e+04, time=0.0s
+[-pairswap] round 2: flips=265, recon=1.7226e+04, time=0.1s
+[-pairswap] round 3: flips=149, recon=1.7224e+04, time=0.1s
+[-pairswap] round 4: flips=160, recon=1.7221e+04, time=0.1s
+[-pairswap] round 5: flips=84, recon=1.7218e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7218e+04, total_flips=961, time=0.1s
+[] ADMM recon: 1.7218e+04
+[] Condition number 5.18e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7349e+04
+[-pairswap] round 1: flips=362, recon=1.7337e+04, time=0.0s
+[-pairswap] round 2: flips=266, recon=1.7331e+04, time=0.1s
+[-pairswap] round 3: flips=133, recon=1.7327e+04, time=0.1s
+[-pairswap] round 4: flips=112, recon=1.7324e+04, time=0.1s
+[-pairswap] round 5: flips=150, recon=1.7321e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7321e+04, total_flips=1023, time=0.1s
+[] ADMM recon: 1.7321e+04
+[] Condition number 5.18e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5931e+04
+[-pairswap] round 1: flips=416, recon=1.5917e+04, time=0.0s
+[-pairswap] round 2: flips=189, recon=1.5913e+04, time=0.1s
+[-pairswap] round 3: flips=226, recon=1.5909e+04, time=0.1s
+[-pairswap] round 4: flips=67, recon=1.5907e+04, time=0.1s
+[-pairswap] round 5: flips=118, recon=1.5905e+04, time=0.1s
+[-pairswap] FINAL: recon=1.5905e+04, total_flips=1016, time=0.1s
+[] ADMM recon: 1.5905e+04
+[] Condition number 8.30e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.3072e+01
+[-pairswap] round 1: flips=11501, recon=9.3029e+01, time=0.1s
+[-pairswap] round 2: flips=8290, recon=9.3000e+01, time=0.2s
+[-pairswap] round 3: flips=7092, recon=9.2976e+01, time=0.2s
+[-pairswap] round 4: flips=6601, recon=9.2957e+01, time=0.3s
+[-pairswap] round 5: flips=4760, recon=9.2941e+01, time=0.4s
+[-pairswap] FINAL: recon=9.2941e+01, total_flips=38244, time=0.4s/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CUDA extension not installed.
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 45277.98it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 46160.78it/s]
+ya está, se saltea: actual
+ya está, se saltea: v3
+ya está, se saltea: actual#k1
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 46096.40it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[checkpoint] se retoma desde el bloque 8: checkpoints/cascade_v3_v3_k1.pt
+[] ADMM recon: 4.3123e+04
+[] ADMM recon: 6.4705e+04
+[] ADMM recon: 6.2730e+04
+[] ADMM recon: 3.0108e+01
+[] ADMM recon: 3.0751e+01
+[] ADMM recon: 3.0634e+01
+[] ADMM recon: 3.5527e+04
+[] ADMM recon: 3.8354e+04
+[] ADMM recon: 3.8354e+04
+[] ADMM recon: 3.9719e+02
+[] ADMM recon: 4.1265e+02
+[] ADMM recon: 4.0747e+02
+[] ADMM recon: 4.5284e+04
+[] ADMM recon: 3.9967e+04
+[] ADMM recon: 4.5897e+04
+[] ADMM recon: 8.7816e+02
+[] ADMM recon: 9.1213e+02
+[] ADMM recon: 8.9416e+02
+[] ADMM recon: 3.6995e+04
+[] ADMM recon: 5.3903e+04
+[] ADMM recon: 5.3172e+04
+[] ADMM recon: 9.8678e+01
+[] ADMM recon: 1.0158e+02
+[] ADMM recon: 1.0034e+02
+[] ADMM recon: 4.0002e+04
+[] ADMM recon: 4.3057e+04
+[] ADMM recon: 4.2843e+04
+[] ADMM recon: 1.8080e+02
+[] ADMM recon: 1.9757e+02
+[] ADMM recon: 1.9660e+02
+[] ADMM recon: 5.2232e+04
+[] ADMM recon: 5.3794e+04
+[] ADMM recon: 5.1783e+04
+[] ADMM recon: 1.2995e+03
+[] ADMM recon: 1.3412e+03
+[] ADMM recon: 1.3074e+03
+[] ADMM recon: 2.2514e+04
+[] ADMM recon: 2.7823e+04
+[] ADMM recon: 2.7479e+04
+[] ADMM recon: 2.4673e+01
+[] ADMM recon: 2.5497e+01
+[] ADMM recon: 2.5483e+01
+[] ADMM recon: 1.5275e+05
+[] ADMM recon: 1.5754e+05
+[] ADMM recon: 1.5594e+05
+[] ADMM recon: 8.0558e+02
+[] ADMM recon: 9.9003e+02
+[] ADMM recon: 8.1446e+02
+[] ADMM recon: 6.3609e+04
+[] ADMM recon: 6.5109e+04
+[] ADMM recon: 6.3521e+04
+[] ADMM recon: 2.0811e+03
+[] ADMM recon: 2.1319e+03
+[] ADMM recon: 2.0735e+03
+[] ADMM recon: 1.9779e+05
+[] ADMM recon: 1.5613e+05
+[] ADMM recon: 1.5733e+05
+[] ADMM recon: 1.3997e+02
+[] ADMM recon: 1.4378e+02
+[] ADMM recon: 1.3995e+02
+[] ADMM recon: 1.3845e+05
+[] ADMM recon: 1.1718e+05
+[] ADMM recon: 1.1591e+05
+[] ADMM recon: 1.7386e+03
+[] ADMM recon: 1.6576e+03
+[] ADMM recon: 1.6296e+03
+[] ADMM recon: 1.8405e+04
+[] ADMM recon: 1.9499e+04
+[] ADMM recon: 1.8878e+04
+[] ADMM recon: 4.0387e+03
+[] ADMM recon: 4.1394e+03
+[] ADMM recon: 3.8140e+03
+Evaluando perplejidad en WikiText-2...
+Evaluando perplejidad en WikiText-2...
+v3#k1 {'git': {'commit': '91266b8', 'dirty': True}, 'bits': 2.662443019725658, 'kl_val': 0.2478712983429432, 'ppl_val': 35.995426177978516, 'ppl_test': 34.48366165161133, 'per_matrix_summary': {'n': 24, 'ratio_vs_actual_median': 0.802826197877609, 'better': 20, 'best_stage': {'joint_refit': 22, 'naive': 1, 'final_admmh': 1}, 'ratio_median_by_bits': {2: 0.764765473730491, 3: 1.0241423866610144, 4: 0.923315112516649, 5: 0.7426948463283631}}}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 31305.52it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5025e+05
+[] ADMM recon: 5.0445e+02
+[] ADMM recon: 3.0203e+04
+[] ADMM recon: 4.0040e+01
+[] ADMM recon: 2.7042e+03
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4592e+02
+[-pairswap] round 1: flips=705, recon=1.4578e+02, time=0.1s
+[-pairswap] round 2: flips=318, recon=1.4575e+02, time=0.2s
+[-pairswap] round 3: flips=287, recon=1.4573e+02, time=0.2s
+[-pairswap] round 4: flips=388, recon=1.4571e+02, time=0.3s
+[-pairswap] round 5: flips=270, recon=1.4569e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4569e+02, total_flips=1968, time=0.4s
+[] ADMM recon: 1.4569e+02
+[] ADMM recon: 5.4823e+04
+[] ADMM recon: 1.9414e+02
+[] ADMM recon: 4.8681e+04
+[] ADMM recon: 3.5519e+01
+[] ADMM recon: 5.4110e+03
+[] ADMM recon: 1.9376e+02
+[] ADMM recon: 1.1796e+04
+[] ADMM recon: 6.9250e+00
+[] ADMM recon: 1.6578e+04
+[] ADMM recon: 4.7476e+01
+[] Condition number 5.24e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.6970e+03
+[-pairswap] round 1: flips=468, recon=5.6924e+03, time=0.0s
+[-pairswap] round 2: flips=69, recon=5.6913e+03, time=0.1s
+[-pairswap] round 3: flips=78, recon=5.6903e+03, time=0.1s
+[-pairswap] round 4: flips=152, recon=5.6889e+03, time=0.1s
+[-pairswap] round 5: flips=46, recon=5.6881e+03, time=0.1s
+[-pairswap] FINAL: recon=5.6881e+03, total_flips=813, time=0.1s
+[] ADMM recon: 5.6881e+03
+[] Condition number 1.96e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7131e+02
+[-pairswap] round 1: flips=3703, recon=1.7004e+02, time=0.1s
+[-pairswap] round 2: flips=2512, recon=1.6960e+02, time=0.2s
+[-pairswap] round 3: flips=2673, recon=1.6922e+02, time=0.2s
+[-pairswap] round 4: flips=3136, recon=1.6893e+02, time=0.3s
+[-pairswap] round 5: flips=1992, recon=1.6862e+02, time=0.4s
+[-pairswap] FINAL: recon=1.6862e+02, total_flips=14016, time=0.4s
+[] ADMM recon: 1.6862e+02
+[] ADMM recon: 8.0381e+03
+[] ADMM recon: 4.2130e+00
+[] ADMM recon: 1.5610e+04
+[] ADMM recon: 5.6062e+01
+[] Condition number 5.03e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8016e+04
+[-pairswap] round 1: flips=377, recon=1.8000e+04, time=0.0s
+[-pairswap] round 2: flips=238, recon=1.7994e+04, time=0.1s
+[-pairswap] round 3: flips=217, recon=1.7991e+04, time=0.1s
+[-pairswap] round 4: flips=106, recon=1.7988e+04, time=0.1s
+[-pairswap] round 5: flips=204, recon=1.7983e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7983e+04, total_flips=1142, time=0.1s
+[] ADMM recon: 1.7983e+04
+[] Condition number 1.67e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0721e+02
+[-pairswap] round 1: flips=10494, recon=1.0716e+02, time=0.1s
+[-pairswap] round 2: flips=9278, recon=1.0713e+02, time=0.2s
+[-pairswap] round 3: flips=7546, recon=1.0711e+02, time=0.2s
+[-pairswap] round 4: flips=5457, recon=1.0708e+02, time=0.3s
+[-pairswap] round 5: flips=4664, recon=1.0707e+02, time=0.4s
+[-pairswap] FINAL: recon=1.0707e+02, total_flips=37439, time=0.4s
+[] ADMM recon: 1.0707e+02
+[] ADMM recon: 1.7311e+04
+[] ADMM recon: 8.2711e+00
+[] ADMM recon: 2.2767e+04
+[] ADMM recon: 8.8576e+01
+[] ADMM recon: 3.0494e+04
+[] Condition number 1.15e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.5455e+02
+[-pairswap] round 1: flips=9350, recon=2.5445e+02, time=0.1s
+[-pairswap] round 2: flips=9286, recon=2.5437e+02, time=0.2s
+[-pairswap] round 3: flips=8438, recon=2.5428e+02, time=0.2s
+[-pairswap] round 4: flips=8309, recon=2.5421e+02, time=0.3s
+[-pairswap] round 5: flips=6554, recon=2.5415e+02, time=0.4s
+[-pairswap] FINAL: recon=2.5415e+02, total_flips=41937, time=0.4s
+[] ADMM recon: 2.5415e+02
+[] ADMM recon: 1.7493e+04
+[] ADMM recon: 1.2521e+01
+[] ADMM recon: 1.2614e+05
+[] ADMM recon: 1.2176e+02
+[] ADMM recon: 2.7317e+04
+[] ADMM recon: 4.2270e+02
+[] ADMM recon: 2.1628e+04
+[] ADMM recon: 1.4123e+01
+[] ADMM recon: 1.3529e+05
+[] ADMM recon: 2.0193e+02
+[] ADMM recon: 6.0102e+03
+[] ADMM recon: 4.9845e+02
+[] ADMM recon: 3.9271e+04
+[] ADMM recon: 3.0592e+01
+[] ADMM recon: 3.4560e+04
+[] ADMM recon: 6.1098e+01
+[] ADMM recon: 7.9423e+03
+[] ADMM recon: 6.3218e+02
+[] ADMM recon: 4.3933e+04
+[] ADMM recon: 3.1274e+01
+[] ADMM recon: 3.7649e+04
+[] ADMM recon: 4.5536e+02
+[] ADMM recon: 4.8056e+04
+[] ADMM recon: 1.0467e+03
+[] ADMM recon: 3.6420e+04
+[] ADMM recon: 1.0236e+02
+[] ADMM recon: 4.2328e+04
+[] ADMM recon: 1.6857e+02
+[] ADMM recon: 5.5552e+04
+[] ADMM recon: 1.2778e+03
+[] ADMM recon: 2.3755e+04
+[] ADMM recon: 2.6080e+01
+[] ADMM recon: 1.6260e+05
+[] ADMM recon: 1.0110e+03
+[] ADMM recon: 6.8153e+04
+[] ADMM recon: 2.0971e+03
+[] ADMM recon: 2.0508e+05
+[] ADMM recon: 1.4790e+02
+[] ADMM recon: 1.2547e+05
+[] ADMM recon: 1.6904e+03
+[] ADMM recon: 2.0116e+04
+[] ADMM recon: 4.2472e+03
+Evaluando perplejidad en WikiText-2...
+Evaluando perplejidad en WikiText-2...
+actual#k2 {'git': {'commit': '91266b8', 'dirty': True}, 'bits': 2.663838045096692, 'kl_val': 0.24072886537760496, 'ppl_val': 36.0634880065918, 'ppl_test': 34.63021469116211, 'per_matrix_summary': {}}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 40194.48it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5025e+05
+[] ADMM recon: 1.4273e+05
+[] ADMM recon: 1.4221e+05
+[] ADMM recon: 5.0445e+02
+[] ADMM recon: 4.8914e+02
+[] ADMM recon: 4.8813e+02
+[] ADMM recon: 3.0203e+04
+[] ADMM recon: 3.0356e+04
+[] ADMM recon: 3.0319e+04
+[] ADMM recon: 3.9588e+01
+[] ADMM recon: 3.6673e+01
+[] ADMM recon: 3.3631e+01
+[] ADMM recon: 2.7116e+03
+[] ADMM recon: 2.6423e+03
+[] ADMM recon: 2.6364e+03
+[] Condition number 1.20e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4522e+02
+[-pairswap] round 1: flips=704, recon=1.4497e+02, time=0.1s
+[-pairswap] round 2: flips=363, recon=1.4494e+02, time=0.2s
+[-pairswap] round 3: flips=307, recon=1.4491e+02, time=0.2s
+[-pairswap] round 4: flips=409, recon=1.4489e+02, time=0.3s
+[-pairswap] round 5: flips=207, recon=1.4488e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4488e+02, total_flips=1990, time=0.4s
+[] ADMM recon: 1.4488e+02
+[] Condition number 1.20e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4208e+02
+[-pairswap] round 1: flips=713, recon=1.4195e+02, time=0.1s
+[-pairswap] round 2: flips=317, recon=1.4190e+02, time=0.2s
+[-pairswap] round 3: flips=328, recon=1.4188e+02, time=0.2s
+[-pairswap] round 4: flips=162, recon=1.4186e+02, time=0.3s
+[-pairswap] round 5: flips=196, recon=1.4185e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4185e+02, total_flips=1716, time=0.4s
+[] ADMM recon: 1.4185e+02
+[] Condition number 1.20e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4049e+02
+[-pairswap] round 1: flips=559, recon=1.4010e+02, time=0.1s
+[-pairswap] round 2: flips=701, recon=1.3975e+02, time=0.2s
+[-pairswap] round 3: flips=284, recon=1.3973e+02, time=0.2s
+[-pairswap] round 4: flips=307, recon=1.3971e+02, time=0.3s
+[-pairswap] round 5: flips=532, recon=1.3968e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3968e+02, total_flips=2383, time=0.4s
+[] ADMM recon: 1.3968e+02
+[] ADMM recon: 5.4045e+04
+[] ADMM recon: 5.1853e+04
+[] ADMM recon: 5.1713e+04
+[] ADMM recon: 1.9151e+02
+[] ADMM recon: 1.9872e+02
+[] ADMM recon: 1.9685e+02
+[] ADMM recon: 4.8109e+04
+[] ADMM recon: 4.7241e+04
+[] ADMM recon: 4.7345e+04
+[] ADMM recon: 3.2937e+01
+[] ADMM recon: 3.1159e+01
+[] ADMM recon: 3.0406e+01
+[] ADMM recon: 5.3895e+03
+[] ADMM recon: 5.4917e+03
+[] ADMM recon: 5.1871e+03
+[] ADMM recon: 1.9332e+02
+[] ADMM recon: 1.9942e+02
+[] ADMM recon: 1.8101e+02
+[] ADMM recon: 1.1401e+04
+[] ADMM recon: 1.3349e+04
+[] ADMM recon: 1.3349e+04
+[] ADMM recon: 6.6911e+00
+[] ADMM recon: 6.9611e+00
+[] ADMM recon: 6.8305e+00
+[] ADMM recon: 1.6077e+04
+[] ADMM recon: 1.7579e+04
+[] ADMM recon: 1.7579e+04
+[] ADMM recon: 4.5209e+01
+[] ADMM recon: 4.7231e+01
+[] ADMM recon: 4.6006e+01
+[] Condition number 5.29e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.4976e+03
+[-pairswap] round 1: flips=352, recon=5.4939e+03, time=0.0s
+[-pairswap] round 2: flips=310, recon=5.4918e+03, time=0.1s
+[-pairswap] round 3: flips=122, recon=5.4909e+03, time=0.1s
+[-pairswap] round 4: flips=59, recon=5.4898e+03, time=0.1s
+[-pairswap] round 5: flips=212, recon=5.4889e+03, time=0.1s
+[-pairswap] FINAL: recon=5.4889e+03, total_flips=1055, time=0.1s
+[] ADMM recon: 5.4889e+03
+[] Condition number 5.29e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.9166e+03
+[-pairswap] round 1: flips=629, recon=4.9122e+03, time=0.0s
+[-pairswap] round 2: flips=130, recon=4.9111e+03, time=0.1s
+[-pairswap] round 3: flips=233, recon=4.9098e+03, time=0.1s
+[-pairswap] round 4: flips=158, recon=4.9090e+03, time=0.1s
+[-pairswap] round 5: flips=99, recon=4.9084e+03, time=0.1s
+[-pairswap] FINAL: recon=4.9084e+03, total_flips=1249, time=0.1s
+[] ADMM recon: 4.9084e+03
+[] Condition number 5.29e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.6452e+03
+[-pairswap] round 1: flips=428, recon=4.6417e+03, time=0.0s
+[-pairswap] round 2: flips=87, recon=4.6410e+03, time=0.1s
+[-pairswap] round 3: flips=189, recon=4.6401e+03, time=0.1s
+[-pairswap] round 4: flips=75, recon=4.6395e+03, time=0.1s
+[-pairswap] round 5: flips=92, recon=4.6389e+03, time=0.1s
+[-pairswap] FINAL: recon=4.6389e+03, total_flips=871, time=0.1s
+[] ADMM recon: 4.6389e+03
+[] Condition number 1.84e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.6687e+02
+[-pairswap] round 1: flips=3565, recon=1.6566e+02, time=0.1s
+[-pairswap] round 2: flips=2508, recon=1.6514e+02, time=0.2s
+[-pairswap] round 3: flips=2642, recon=1.6479e+02, time=0.2s
+[-pairswap] round 4: flips=1959, recon=1.6449e+02, time=0.3s
+[-pairswap] round 5: flips=2579, recon=1.6423e+02, time=0.4s
+[-pairswap] FINAL: recon=1.6423e+02, total_flips=13253, time=0.4s
+[] ADMM recon: 1.6423e+02
+[] Condition number 1.84e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7103e+02
+[-pairswap] round 1: flips=3248, recon=1.6984e+02, time=0.1s
+[-pairswap] round 2: flips=2344, recon=1.6941e+02, time=0.2s
+[-pairswap] round 3: flips=2558, recon=1.6908e+02, time=0.2s
+[-pairswap] round 4: flips=2999, recon=1.6881e+02, time=0.3s
+[-pairswap] round 5: flips=2542, recon=1.6855e+02, time=0.4s
+[-pairswap] FINAL: recon=1.6855e+02, total_flips=13691, time=0.4s
+[] ADMM recon: 1.6855e+02
+[] Condition number 1.84e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8751e+02
+[-pairswap] round 1: flips=8481, recon=1.8740e+02, time=0.1s
+[-pairswap] round 2: flips=8602, recon=1.8731e+02, time=0.2s
+[-pairswap] round 3: flips=8870, recon=1.8722e+02, time=0.2s
+[-pairswap] round 4: flips=8323, recon=1.8715e+02, time=0.3s
+[-pairswap] round 5: flips=6322, recon=1.8709e+02, time=0.4s
+[-pairswap] FINAL: recon=1.8709e+02, total_flips=40598, time=0.4s
+[] ADMM recon: 1.8709e+02
+[] ADMM recon: 7.7012e+03
+[] ADMM recon: 8.3481e+03
+[] ADMM recon: 8.3481e+03
+[] ADMM recon: 4.0568e+00
+[] ADMM recon: 4.1326e+00
+[] ADMM recon: 4.1326e+00
+[] ADMM recon: 1.4980e+04
+[] ADMM recon: 1.5882e+04
+[] ADMM recon: 1.5882e+04
+[] ADMM recon: 5.6088e+01
+[] ADMM recon: 5.9196e+01
+[] ADMM recon: 5.8028e+01
+[] Condition number 5.14e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7298e+04
+[-pairswap] round 1: flips=219, recon=1.7285e+04, time=0.0s
+[-pairswap] round 2: flips=304, recon=1.7275e+04, time=0.1s
+[-pairswap] round 3: flips=160, recon=1.7272e+04, time=0.1s
+[-pairswap] round 4: flips=171, recon=1.7269e+04, time=0.1s
+[-pairswap] round 5: flips=97, recon=1.7266e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7266e+04, total_flips=951, time=0.1s
+[] ADMM recon: 1.7266e+04
+[] Condition number 5.14e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7374e+04
+[-pairswap] round 1: flips=422, recon=1.7360e+04, time=0.0s
+[-pairswap] round 2: flips=227, recon=1.7354e+04, time=0.1s
+[-pairswap] round 3: flips=115, recon=1.7351e+04, time=0.1s
+[-pairswap] round 4: flips=161, recon=1.7348e+04, time=0.1s
+[-pairswap] round 5: flips=195, recon=1.7344e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7344e+04, total_flips=1120, time=0.1s
+[] ADMM recon: 1.7344e+04
+[] Condition number 5.14e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5964e+04
+[-pairswap] round 1: flips=412, recon=1.5951e+04, time=0.0s
+[-pairswap] round 2: flips=167, recon=1.5947e+04, time=0.1s
+[-pairswap] round 3: flips=208, recon=1.5942e+04, time=0.1s
+[-pairswap] round 4: flips=54, recon=1.5941e+04, time=0.1s
+[-pairswap] round 5: flips=117, recon=1.5938e+04, time=0.1s
+[-pairswap] FINAL: recon=1.5938e+04, total_flips=958, time=0.1s
+[] ADMM recon: 1.5938e+04
+[] Condition number 8.43e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.2153e+01
+[-pairswap] round 1: flips=11205, recon=9.2111e+01, time=0.1s
+[-pairswap] round 2: flips=9039, recon=9.2081e+01, time=0.2s
+[-pairswap] round 3: flips=7617, recon=9.2058e+01, time=0.2s
+[-pairswap] round 4: flips=7698, recon=9.2038e+01, time=0.3s
+[-pairswap] round 5: flips=4744, recon=9.2023e+01, time=0.4s
+[-pairswap] FINAL: recon=9.2023e+01, total_flips=40303, time=0.4s
+[] ADMM recon: 9.2023e+01
+[] Condition number 8.43e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.6981e+01
+[-pairswap] round 1: flips=12162, recon=9.6934e+01, time=0.1s
+[-pairswap] round 2: flips=9386, recon=9.6902e+01, time=0.2s
+[-pairswap] round 3: flips=7441, recon=9.6877e+01, time=0.2s
+[-pairswap] round 4: flips=6528, recon=9.6858e+01, time=0.3s
+[-pairswap] round 5: flips=5079, recon=9.6843e+01, time=0.4s
+[-pairswap] FINAL: recon=9.6843e+01, total_flips=40596, time=0.4s
+[] ADMM recon: 9.6843e+01
+[] Condition number 8.43e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.4266e+01
+[-pairswap] round 1: flips=13179, recon=9.4217e+01, time=0.1s
+[-pairswap] round 2: flips=8062, recon=9.4189e+01, time=0.2s
+[-pairswap] round 3: flips=7279, recon=9.4166e+01, time=0.2s
+[-pairswap] round 4: flips=5648, recon=9.4148e+01, time=0.3s
+[-pairswap] round 5: flips=5748, recon=9.4134e+01, time=0.4s
+[-pairswap] FINAL: recon=9.4134e+01, total_flips=39916, time=0.4s
+[] ADMM recon: 9.4134e+01
+[] ADMM recon: 1.6518e+04
+[] ADMM recon: 2.7763e+04
+[] ADMM recon: 2.7231e+04
+[] ADMM recon: 8.0413e+00
+[] ADMM recon: 8.2809e+00
+[] ADMM recon: 8.2180e+00
+[] ADMM recon: 2.1586e+04
+[] ADMM recon: 2.3087e+04
+[] ADMM recon: 2.3087e+04
+[] ADMM recon: 9.2783e+01
+[] ADMM recon: 9.7799e+01
+[] ADMM recon: 9.5922e+01
+[] Condition number 5.09e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.8560e+04
+[-pairswap] round 1: flips=178, recon=2.8550e+04, time=0.0s
+[-pairswap] round 2: flips=157, recon=2.8543e+04, time=0.1s
+[-pairswap] round 3: flips=120, recon=2.8539e+04, time=0.1s
+[-pairswap] round 4: flips=103, recon=2.8534e+04, time=0.1s
+[-pairswap] round 5: flips=43, recon=2.8532e+04, time=0.1s
+[-pairswap] FINAL: recon=2.8532e+04, total_flips=601, time=0.1s
+[] ADMM recon: 2.8532e+04
+[] Condition number 5.09e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.9678e+04
+[-pairswap] round 1: flips=341, recon=2.9660e+04, time=0.0s
+[-pairswap] round 2: flips=123, recon=2.9654e+04, time=0.1s
+[-pairswap] round 3: flips=38, recon=2.9652e+04, time=0.1s
+[-pairswap] round 4: flips=72, recon=2.9649e+04, time=0.1s
+[-pairswap] round 5: flips=68, recon=2.9646e+04, time=0.1s
+[-pairswap] FINAL: recon=2.9646e+04, total_flips=642, time=0.1s
+[] ADMM recon: 2.9646e+04
+[] Condition number 5.09e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.7727e+04
+[-pairswap] round 1: flips=377, recon=2.7707e+04, time=0.0s
+[-pairswap] round 2: flips=113, recon=2.7703e+04, time=0.1s
+[-pairswap] round 3: flips=78, recon=2.7699e+04, time=0.1s
+[-pairswap] round 4: flips=87, recon=2.7696e+04, time=0.1s
+[-pairswap] round 5: flips=104, recon=2.7693e+04, time=0.1s
+[-pairswap] FINAL: recon=2.7693e+04, total_flips=759, time=0.1s
+[] ADMM recon: 2.7693e+04
+[] Condition number 1.14e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2414e+02
+[-pairswap] round 1: flips=9436, recon=2.2404e+02, time=0.1s
+[-pairswap] round 2: flips=9823, recon=2.2396e+02, time=0.2s
+[-pairswap] round 3: flips=6119, recon=2.2390e+02, time=0.2s
+[-pairswap] round 4: flips=8963, recon=2.2383e+02, time=0.3s
+[-pairswap] round 5: flips=8813, recon=2.2377e+02, time=0.4s
+[-pairswap] FINAL: recon=2.2377e+02, total_flips=43154, time=0.4s
+[] ADMM recon: 2.2377e+02
+[] Condition number 1.14e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.3314e+02
+[-pairswap] round 1: flips=10798, recon=2.3303e+02, time=0.1s
+[-pairswap] round 2: flips=10711, recon=2.3293e+02, time=0.2s
+[-pairswap] round 3: flips=7180, recon=2.3287e+02, time=0.2s
+[-pairswap] round 4: flips=7885, recon=2.3281e+02, time=0.3s
+[-pairswap] round 5: flips=7517, recon=2.3274e+02, time=0.4s
+[-pairswap] FINAL: recon=2.3274e+02, total_flips=44091, time=0.4s
+[] ADMM recon: 2.3274e+02
+[] Condition number 1.14e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2743e+02
+[-pairswap] round 1: flips=11081, recon=2.2732e+02, time=0.1s
+[-pairswap] round 2: flips=8885, recon=2.2724e+02, time=0.2s
+[-pairswap] round 3: flips=9748, recon=2.2717e+02, time=0.2s
+[-pairswap] round 4: flips=7945, recon=2.2710e+02, time=0.3s
+[-pairswap] round 5: flips=7679, recon=2.2704e+02, time=0.4s
+[-pairswap] FINAL: recon=2.2704e+02, total_flips=45338, time=0.4s
+[] ADMM recon: 2.2704e+02
+[] ADMM recon: 1.6718e+04
+[] ADMM recon: 1.9500e+04
+[] ADMM recon: 1.9500e+04
+[] ADMM recon: 1.2076e+01
+[] ADMM recon: 1.2479e+01
+[] ADMM recon: 1.2461e+01
+[] ADMM recon: 1.1939e+05
+[] ADMM recon: 1.2058e+05
+[] ADMM recon: 1.2150e+05
+[] ADMM recon: 1.2128e+02
+[] ADMM recon: 1.5665e+02
+[] ADMM recon: 1.5325e+02
+[] ADMM recon: 2.6019e+04
+[] ADMM recon: 2.7812e+04
+[] ADMM recon: 2.6003e+04
+[] ADMM recon: 3.7254e+02
+[] ADMM recon: 3.8999e+02
+[] ADMM recon: 3.7819e+02
+[] ADMM recon: 2.2054e+04
+[] ADMM recon: 3.7574e+04
+[] ADMM recon: 3.7048e+04
+[] ADMM recon: 1.4144e+01
+[] ADMM recon: 1.4386e+01
+[] ADMM recon: 1.4382e+01
+[] ADMM recon: 1.2785e+05
+[] ADMM recon: 1.3163e+05
+[] ADMM recon: 1.3292e+05
+[] ADMM recon: 2.1102e+02
+[] ADMM recon: 1.7339e+02
+[] ADMM recon: 2.2245e+02
+[] ADMM recon: 5.6498e+03
+[] ADMM recon: 5.9926e+03
+[] ADMM recon: 5.7286e+03
+[] ADMM recon: 5.0501e+02
+[] ADMM recon: 5.2985e+02
+[] ADMM recon: 5.1323e+02
+[] ADMM recon: 3.8820e+04
+[] ADMM recon: 5.8712e+04
+[] ADMM recon: 5.7836e+04
+[] ADMM recon: 2.9894e+01
+[] ADMM recon: 3.0883e+01
+[] ADMM recon: 3.0779e+01
+[] ADMM recon: 3.2853e+04
+[] ADMM recon: 3.5581e+04
+[] ADMM recon: 3.5581e+04
+[] ADMM recon: 6.9197e+01
+[] ADMM recon: 7.2602e+01
+[] ADMM recon: 7.2602e+01
+[] ADMM recon: 7.4831e+03
+[] ADMM recon: 7.9414e+03
+[] ADMM recon: 7.5907e+03
+[] ADMM recon: 6.2957e+02
+[] ADMM recon: 6.5473e+02
+[] ADMM recon: 9.7395e+02
+[] ADMM recon: 4.3136e+04
+[] ADMM recon: 6.4716e+04
+[] ADMM recon: 6.2925e+04
+[] ADMM recon: 3.0306e+01
+[] ADMM recon: 3.0865e+01
+[] ADMM recon: 3.0776e+01
+[] ADMM recon: 3.5453e+04
+[] ADMM recon: 3.8167e+04
+[] ADMM recon: 3.8167e+04
+[] ADMM recon: 4.8342e+02
+[] ADMM recon: 4.2131e+02
+[] ADMM recon: 4.9925e+02
+[] ADMM recon: 4.5230e+04
+[] ADMM recon: 4.8025e+04
+[] ADMM recon: 4.5936e+04
+[] ADMM recon: 8.8256e+02
+[] ADMM recon: 9.1552e+02
+[] ADMM recon: 8.9717e+02
+[] ADMM recon: 3.7173e+04
+[] ADMM recon: 5.4483e+04
+[] ADMM recon: 5.3355e+04
+[] ADMM recon: 9.8947e+01
+[] ADMM recon: 1.0195e+02
+[] ADMM recon: 1.0057e+02
+[] ADMM recon: 3.9847e+04
+[] ADMM recon: 4.2805e+04
+[] ADMM recon: 4.2609e+04
+[] ADMM recon: 1.8126e+02
+[] ADMM recon: 1.9859e+02
+[] ADMM recon: 1.9735e+02
+[] ADMM recon: 5.2120e+04
+[] ADMM recon: 5.3646e+04
+[] ADMM recon: 5.1754e+04
+[] ADMM recon: 1.2917e+03
+[] ADMM recon: 1.3325e+03
+[] ADMM recon: 1.2988e+03
+[] ADMM recon: 2.2538e+04
+[] ADMM recon: 2.7930e+04
+[] ADMM recon: 2.7569e+04
+[] ADMM recon: 2.4732e+01
+[] ADMM recon: 2.5574e+01
+[] ADMM recon: 2.5476e+01
+[] ADMM recon: 1.5263e+05
+[] ADMM recon: 1.2835e+05
+[] ADMM recon: 1.5553e+05
+[] ADMM recon: 9.5586e+02
+[] ADMM recon: 9.9299e+02
+[] ADMM recon: 9.6905e+02
+[] ADMM recon: 6.3504e+04
+[] ADMM recon: 6.5046e+04
+[] ADMM recon: 6.3455e+04
+[] ADMM recon: 2.0828e+03
+[] ADMM recon: 2.1362e+03
+[] ADMM recon: 2.0752e+03
+[] ADMM recon: 1.9925e+05
+[] ADMM recon: 1.5623e+05
+[] ADMM recon: 1.5648e+05
+[] ADMM recon: 1.4014e+02
+[] ADMM recon: 1.4421e+02
+[] ADMM recon: 1.4064e+02
+[] ADMM recon: 1.3819e+05
+[] ADMM recon: 1.1696e+05
+[] ADMM recon: 1.1564e+05
+[] ADMM recon: 1.7704e+03
+[] ADMM recon: 1.6897e+03
+[] ADMM recon: 1.6559e+03
+[] ADMM recon: 1.8410e+04
+[] ADMM recon: 1.9472e+04
+[] ADMM recon: 1.8978e+04
+[] ADMM recon: 4.0284e+03
+[] ADMM recon: 4.1335e+03
+[] ADMM recon: 3.8134e+03
+Evaluando perplejidad en WikiText-2...
+Evaluando perplejidad en WikiText-2...
+v3#k2 {'git': {'commit': '91266b8', 'dirty': True}, 'bits': 2.6624309163034696, 'kl_val': 0.250331892631948, 'ppl_val': 35.92864227294922, 'ppl_test': 34.37174987792969, 'per_matrix_summary': {'n': 72, 'ratio_vs_actual_median': 0.7958770683739698, 'better': 56, 'best_stage': {'joint_refit': 57, 'final_admmh': 5, 'naive': 10}, 'ratio_median_by_bits': {2: 0.7395172299454282, 3: 1.020544471894862, 4: 0.9217565052352152, 5: 0.7738771047424404}}}

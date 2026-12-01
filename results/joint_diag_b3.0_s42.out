@@ -1,0 +1,87 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CUDA extension not installed.
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 48970.42it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 46083.54it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=16, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 6.5466e+04
+[] ADMM recon: 4.1326e+02
+[] ADMM recon: 2.0290e+04
+[] ADMM recon: 3.0410e+01
+[] ADMM recon: 2.3911e+03
+[] Condition number 1.23e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4095e+02
+[-pairswap] round 1: flips=722, recon=1.4070e+02, time=0.1s
+[-pairswap] round 2: flips=527, recon=1.4067e+02, time=0.2s
+[-pairswap] round 3: flips=361, recon=1.4065e+02, time=0.2s
+[-pairswap] round 4: flips=205, recon=1.4063e+02, time=0.3s
+[-pairswap] round 5: flips=255, recon=1.4061e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4061e+02, total_flips=2070, time=0.4s
+[] ADMM recon: 1.4061e+02
+[joint] init recon=2.3041e+03
+[joint] round 1: flips=1043, recon=2.2669e+03, time=0.1s
+[joint] round 2: flips=392, recon=2.2616e+03, time=0.2s
+[joint] round 3: flips=228, recon=2.2589e+03, time=0.2s
+[joint] round 4: flips=316, recon=2.2559e+03, time=0.3s
+[joint] round 5: flips=228, recon=2.2537e+03, time=0.4s
+[joint] FINAL: recon=2.2537e+03, total_flips=2207, time=0.4s
+[joint] init recon=1.4082e+02
+[joint] round 1: flips=770, recon=1.4066e+02, time=0.1s
+[joint] round 2: flips=393, recon=1.4062e+02, time=0.2s
+[joint] round 3: flips=336, recon=1.4059e+02, time=0.3s
+[joint] round 4: flips=284, recon=1.4057e+02, time=0.4s
+[joint] round 5: flips=382, recon=1.4055e+02, time=0.4s
+[joint] FINAL: recon=1.4055e+02, total_flips=2165, time=0.4s
+[joint] init recon=5.8129e+02
+[joint] round 1: flips=10047, recon=3.0633e+02, time=0.1s
+[joint] round 2: flips=2743, recon=2.7438e+02, time=0.2s
+[joint] round 3: flips=2528, recon=2.5769e+02, time=0.2s
+[joint] round 4: flips=2718, recon=2.4675e+02, time=0.3s
+[joint] round 5: flips=3690, recon=2.3898e+02, time=0.4s
+[joint] FINAL: recon=2.3898e+02, total_flips=21726, time=0.4s
+[joint] init recon=1.4082e+02
+[joint] round 1: flips=852, recon=1.4024e+02, time=0.1s
+[joint] round 2: flips=379, recon=1.4020e+02, time=0.2s
+[joint] round 3: flips=315, recon=1.4018e+02, time=0.2s
+[joint] round 4: flips=295, recon=1.4016e+02, time=0.3s
+[joint] round 5: flips=266, recon=1.4014e+02, time=0.4s
+[joint] FINAL: recon=1.4014e+02, total_flips=2107, time=0.4s
+[joint] init recon=5.4620e+02
+[joint] round 1: flips=9914, recon=2.8192e+02, time=0.1s
+[joint] round 2: flips=3970, recon=2.5716e+02, time=0.2s
+[joint] round 3: flips=3527, recon=2.4452e+02, time=0.2s
+[joint] round 4: flips=2317, recon=2.3694e+02, time=0.3s
+[joint] round 5: flips=3715, recon=2.3168e+02, time=0.4s
+[joint] FINAL: recon=2.3168e+02, total_flips=23443, time=0.4s
+[joint] init recon=1.4090e+02
+[joint] round 1: flips=745, recon=1.4075e+02, time=0.1s
+[joint] round 2: flips=356, recon=1.4070e+02, time=0.2s
+[joint] round 3: flips=284, recon=1.4068e+02, time=0.2s
+[joint] round 4: flips=249, recon=1.4066e+02, time=0.3s
+[joint] round 5: flips=228, recon=1.4065e+02, time=0.4s
+[joint] FINAL: recon=1.4065e+02, total_flips=1862, time=0.4s
+[] ADMM recon: 2.9664e+04
+[] ADMM recon: 1.5979e+02
+[] ADMM recon: 3.3149e+04
+[] ADMM recon: 3.1401e+01
+[] ADMM recon: 4.6378e+03
+[] ADMM recon: 1.7207e+02
+orig {"n": 12, "phase_better": 0, "phase_ratio_median": 5.6548642321378075, "phase_ratio_min": 1.3057185183030147, "best_ratio_median": 1.0, "best_stage": {"init": 12}, "proj_gap_median": 6.076242552178604, "cont_vs_init_median": 0.9308788022253119}
+orig_qonly {"n": 12, "phase_better": 0, "phase_ratio_median": 1.211463346617314, "phase_ratio_min": 1.066012492654741, "best_ratio_median": 1.0, "best_stage": {"init": 12}, "proj_gap_median": 1.0, "cont_vs_init_median": 1.2114633084601696}
+orig_rho10 {"n": 12, "phase_better": 0, "phase_ratio_median": 5.461382760659685, "phase_ratio_min": 1.22707281904325, "best_ratio_median": 1.0, "best_stage": {"init": 11, "polish": 1}, "proj_gap_median": 5.862008965566103, "cont_vs_init_median": 0.9036305309716735}
+admmq_qonly {"n": 12, "phase_better": 3, "phase_ratio_median": 1.0014418544754844, "phase_ratio_min": 0.8585287739033556, "best_ratio_median": 1.0, "best_stage": {"init": 8, "polish": 1, "joint": 2, "polish_ps": 1}, "proj_gap_median": 1.0, "cont_vs_init_median": 1.0014418191436554}
+admmq_joint {"n": 12, "phase_better": 0, "phase_ratio_median": 5.921460457016178, "phase_ratio_min": 1.2334761402189924, "best_ratio_median": 1.0, "best_stage": {"init": 8, "polish": 3, "polish_ps": 1}, "proj_gap_median": 7.488453470788188, "cont_vs_init_median": 0.7749419246528302}
+admmq_joint_q0 {"n": 12, "phase_better": 0, "phase_ratio_median": 5.977380171405699, "phase_ratio_min": 1.2169297463374618, "best_ratio_median": 1.0, "best_stage": {"init": 7, "polish": 5}, "proj_gap_median": 7.540756862843997, "cont_vs_init_median": 0.7753039392420682}
+escrito results/joint_diag_b3.0_s42.json 649 s

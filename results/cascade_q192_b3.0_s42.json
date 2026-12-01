@@ -1,0 +1,203 @@
+{
+  "model": "facebook/opt-125m",
+  "budget": 3.0,
+  "seed": 42,
+  "eps": 1e-05,
+  "arm_cfgs": {
+    "actual": {
+      "mode": "tube",
+      "wbits": 3,
+      "r": 0,
+      "sparsity": 0.0025,
+      "groupsize": 256,
+      "l_bits": 3,
+      "s_val_bits": 4,
+      "s_index": "rowcount",
+      "alpha_min": 0.7,
+      "quantizer": "admm_h",
+      "grid": "search",
+      "true_sequential": true
+    },
+    "q192": {
+      "mode": "tube",
+      "wbits": 3,
+      "r": 0,
+      "sparsity": 0.0,
+      "groupsize": 192,
+      "l_bits": 3,
+      "s_val_bits": 4,
+      "s_index": "rowcount",
+      "alpha_min": 0.7,
+      "quantizer": "admm_h",
+      "grid": "search",
+      "true_sequential": true,
+      "joint": "hw"
+    }
+  },
+  "bit_map": {
+    "0.self_attn.k_proj": 2,
+    "0.self_attn.v_proj": 3,
+    "0.self_attn.q_proj": 3,
+    "0.self_attn.out_proj": 2,
+    "0.fc1": 3,
+    "0.fc2": 2,
+    "1.self_attn.k_proj": 2,
+    "1.self_attn.v_proj": 3,
+    "1.self_attn.q_proj": 2,
+    "1.self_attn.out_proj": 2,
+    "1.fc1": 3,
+    "1.fc2": 2,
+    "2.self_attn.k_proj": 3,
+    "2.self_attn.v_proj": 5,
+    "2.self_attn.q_proj": 3,
+    "2.self_attn.out_proj": 2,
+    "2.fc1": 3,
+    "2.fc2": 2,
+    "3.self_attn.k_proj": 3,
+    "3.self_attn.v_proj": 5,
+    "3.self_attn.q_proj": 3,
+    "3.self_attn.out_proj": 2,
+    "3.fc1": 2,
+    "3.fc2": 2,
+    "4.self_attn.k_proj": 3,
+    "4.self_attn.v_proj": 5,
+    "4.self_attn.q_proj": 3,
+    "4.self_attn.out_proj": 2,
+    "4.fc1": 2,
+    "4.fc2": 2,
+    "5.self_attn.k_proj": 3,
+    "5.self_attn.v_proj": 5,
+    "5.self_attn.q_proj": 2,
+    "5.self_attn.out_proj": 2,
+    "5.fc1": 2,
+    "5.fc2": 2,
+    "6.self_attn.k_proj": 3,
+    "6.self_attn.v_proj": 5,
+    "6.self_attn.q_proj": 2,
+    "6.self_attn.out_proj": 2,
+    "6.fc1": 3,
+    "6.fc2": 2,
+    "7.self_attn.k_proj": 3,
+    "7.self_attn.v_proj": 5,
+    "7.self_attn.q_proj": 3,
+    "7.self_attn.out_proj": 3,
+    "7.fc1": 3,
+    "7.fc2": 2,
+    "8.self_attn.k_proj": 3,
+    "8.self_attn.v_proj": 5,
+    "8.self_attn.q_proj": 3,
+    "8.self_attn.out_proj": 2,
+    "8.fc1": 2,
+    "8.fc2": 2,
+    "9.self_attn.k_proj": 3,
+    "9.self_attn.v_proj": 4,
+    "9.self_attn.q_proj": 3,
+    "9.self_attn.out_proj": 3,
+    "9.fc1": 2,
+    "9.fc2": 2,
+    "10.self_attn.k_proj": 3,
+    "10.self_attn.v_proj": 5,
+    "10.self_attn.q_proj": 2,
+    "10.self_attn.out_proj": 2,
+    "10.fc1": 2,
+    "10.fc2": 2,
+    "11.self_attn.k_proj": 2,
+    "11.self_attn.v_proj": 4,
+    "11.self_attn.q_proj": 2,
+    "11.self_attn.out_proj": 2,
+    "11.fc1": 3,
+    "11.fc2": 2
+  },
+  "arms": {
+    "actual": {
+      "git": {
+        "commit": "fe7b827",
+        "dirty": false
+      },
+      "bits": 2.66385351581338,
+      "kl_val": 0.24726116470992565,
+      "ppl_val": 36.12416458129883,
+      "ppl_test": 34.69888687133789,
+      "per_matrix_summary": {}
+    },
+    "q192": {
+      "git": {
+        "commit": "fe7b827",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 0.27088550198823214,
+      "ppl_val": 36.07156753540039,
+      "ppl_test": 34.50339126586914,
+      "per_matrix_summary": {
+        "n": 72,
+        "ratio_vs_tube_q_median": 0.7141971857363602,
+        "better": 72,
+        "best_stage": {
+          "joint": 20,
+          "joint_refit": 52
+        }
+      }
+    },
+    "actual#k1": {
+      "git": {
+        "commit": "fe7b827",
+        "dirty": false
+      },
+      "bits": 2.6638120721887657,
+      "kl_val": 0.24461618345230818,
+      "ppl_val": 35.82181167602539,
+      "ppl_test": 34.41301345825195,
+      "per_matrix_summary": {}
+    },
+    "q192#k1": {
+      "git": {
+        "commit": "fe7b827",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 0.2577382577583194,
+      "ppl_val": 35.895294189453125,
+      "ppl_test": 34.319522857666016,
+      "per_matrix_summary": {
+        "n": 72,
+        "ratio_vs_tube_q_median": 0.7092322084971334,
+        "better": 72,
+        "best_stage": {
+          "joint": 18,
+          "joint_refit": 54
+        }
+      }
+    },
+    "actual#k2": {
+      "git": {
+        "commit": "fe7b827",
+        "dirty": false
+      },
+      "bits": 2.663838045096692,
+      "kl_val": 0.24072886537760496,
+      "ppl_val": 36.0634880065918,
+      "ppl_test": 34.63021469116211,
+      "per_matrix_summary": {}
+    },
+    "q192#k2": {
+      "git": {
+        "commit": "fe7b827",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 0.2652280926704407,
+      "ppl_val": 35.919437408447266,
+      "ppl_test": 34.35401153564453,
+      "per_matrix_summary": {
+        "n": 72,
+        "ratio_vs_tube_q_median": 0.7141544671956528,
+        "better": 72,
+        "best_stage": {
+          "joint": 17,
+          "joint_refit": 55
+        }
+      }
+    }
+  }
+}

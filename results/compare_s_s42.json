@@ -1,0 +1,4026 @@
+{
+  "git": {
+    "commit": "3b50415",
+    "dirty": false
+  },
+  "seed": 42,
+  "by_bits": {
+    "2": {
+      "git": {
+        "commit": "3b50415",
+        "dirty": false
+      },
+      "seconds": 1577.528149843216,
+      "summary": {
+        "n": 72,
+        "bits_mean": {
+          "full": 2.276280709254889,
+          "noS": 2.27734375
+        },
+        "bits_S_median": 0.04022216796875,
+        "full_vs_noS": {
+          "median": 0.9460675335380608,
+          "below_1": 72,
+          "min": 0.87179013119431,
+          "max": 0.989584651875435
+        },
+        "full_start_vs_tube": {
+          "median": 1.0,
+          "below_1": 9,
+          "min": 0.9889407287228047,
+          "max": 1.0068753480556838
+        },
+        "full_vs_tube": {
+          "median": 0.7463586336779287,
+          "below_1": 72,
+          "min": 0.22831306386321673,
+          "max": 0.9106891218463471
+        },
+        "by_type": {
+          "fc1": 0.9369144995389256,
+          "fc2": 0.9353002716374852,
+          "k_proj": 0.9424784429006807,
+          "out_proj": 0.9492111443729143,
+          "q_proj": 0.9527803330959128,
+          "v_proj": 0.9636651936284492
+        }
+      },
+      "per_matrix": [
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 176.56954956054688,
+          "f_full": 135.3889923095703,
+          "f_full_start": 176.56954956054688,
+          "stage_full": "joint",
+          "f_noS": 149.53907775878906,
+          "stage_noS": "joint_refit",
+          "seconds": 3.338991403579712
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.042826334635416664,
+          "bits": {
+            "full": 2.2945624457465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 5.560493469238281,
+          "f_full": 3.8652915954589844,
+          "f_full_start": 5.560493469238281,
+          "stage_full": "joint_refit",
+          "f_noS": 4.085530757904053,
+          "stage_noS": "joint",
+          "seconds": 3.2010979652404785
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 221.98367309570312,
+          "f_full": 172.42190551757812,
+          "f_full_start": 221.98367309570312,
+          "stage_full": "joint_refit",
+          "f_noS": 189.3448486328125,
+          "stage_noS": "joint",
+          "seconds": 3.243352174758911
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.0452880859375,
+          "bits": {
+            "full": 2.297024197048611,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 3.6469552516937256,
+          "f_full": 2.5439000129699707,
+          "f_full_start": 3.6469552516937256,
+          "stage_full": "joint",
+          "f_noS": 2.8561739921569824,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1623852252960205
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.0454160902235243,
+          "bits": {
+            "full": 2.248975118001302,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 115.20956420898438,
+          "f_full": 94.32217407226562,
+          "f_full_start": 115.20956420898438,
+          "stage_full": "joint_refit",
+          "f_noS": 102.54266357421875,
+          "stage_noS": "joint_refit",
+          "seconds": 10.340890645980835
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040690104166666664,
+          "bits": {
+            "full": 2.244249131944444,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 44.98155212402344,
+          "f_full": 35.72853088378906,
+          "f_full_start": 44.98291778564453,
+          "stage_full": "joint_refit",
+          "f_noS": 39.213985443115234,
+          "stage_noS": "joint_refit",
+          "seconds": 99.79421281814575
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 95.25269317626953,
+          "f_full": 69.15008544921875,
+          "f_full_start": 95.25269317626953,
+          "stage_full": "joint_refit",
+          "f_noS": 72.9163589477539,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1482138633728027
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 2.2932603624131946,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 3.0319132804870605,
+          "f_full": 2.3464510440826416,
+          "f_full_start": 3.0319132804870605,
+          "stage_full": "joint_refit",
+          "f_noS": 2.445265293121338,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0356204509735107
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04010348849826389,
+          "bits": {
+            "full": 2.291839599609375,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 99.60801696777344,
+          "f_full": 70.27254486083984,
+          "f_full_start": 99.60801696777344,
+          "stage_full": "joint_refit",
+          "f_noS": 75.06808471679688,
+          "stage_noS": "joint_refit",
+          "seconds": 3.157850742340088
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.040734185112847224,
+          "bits": {
+            "full": 2.2924702962239585,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 6.987941741943359,
+          "f_full": 4.837096214294434,
+          "f_full_start": 6.987941741943359,
+          "stage_full": "joint_refit",
+          "f_noS": 5.397268295288086,
+          "stage_noS": "joint",
+          "seconds": 3.2976582050323486
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.041468302408854164,
+          "bits": {
+            "full": 2.2450273301866317,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 38.93107223510742,
+          "f_full": 30.208602905273438,
+          "f_full_start": 38.93107223510742,
+          "stage_full": "joint_refit",
+          "f_noS": 32.39104080200195,
+          "stage_noS": "joint_refit",
+          "seconds": 10.320486545562744
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.04155137803819445,
+          "bits": {
+            "full": 2.2451104058159723,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 117.82047271728516,
+          "f_full": 72.8553466796875,
+          "f_full_start": 117.82047271728516,
+          "stage_full": "joint_refit",
+          "f_noS": 79.1849594116211,
+          "stage_noS": "joint",
+          "seconds": 59.07105350494385
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04017469618055555,
+          "bits": {
+            "full": 2.2919108072916665,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 53.05557632446289,
+          "f_full": 40.179298400878906,
+          "f_full_start": 53.055572509765625,
+          "stage_full": "joint_refit",
+          "f_noS": 42.40070343017578,
+          "stage_noS": "joint_refit",
+          "seconds": 3.222031831741333
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 1.6722893714904785,
+          "f_full": 1.452057123184204,
+          "f_full_start": 1.6722893714904785,
+          "stage_full": "joint_refit",
+          "f_noS": 1.5004607439041138,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1779534816741943
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.040150960286458336,
+          "bits": {
+            "full": 2.2918870713975696,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 48.03657150268555,
+          "f_full": 37.14335250854492,
+          "f_full_start": 48.03657150268555,
+          "stage_full": "joint_refit",
+          "f_noS": 38.991825103759766,
+          "stage_noS": "joint_refit",
+          "seconds": 3.103792905807495
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.044104682074652776,
+          "bits": {
+            "full": 2.295840793185764,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 4.711575508117676,
+          "f_full": 3.3704099655151367,
+          "f_full_start": 4.711575508117676,
+          "stage_full": "joint",
+          "f_noS": 3.684659481048584,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2044434547424316
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.041726006401909724,
+          "bits": {
+            "full": 2.2452850341796875,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 60.47895812988281,
+          "f_full": 43.27465057373047,
+          "f_full_start": 60.47945022583008,
+          "stage_full": "joint",
+          "f_noS": 47.320579528808594,
+          "stage_noS": "joint_refit",
+          "seconds": 12.860583782196045
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.0418701171875,
+          "bits": {
+            "full": 2.2454291449652777,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 132.40286254882812,
+          "f_full": 69.20829772949219,
+          "f_full_start": 130.93858337402344,
+          "stage_full": "joint",
+          "f_noS": 73.85916137695312,
+          "stage_noS": "joint",
+          "seconds": 74.78651547431946
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.03873019748263889,
+          "bits": {
+            "full": 2.29046630859375,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 47.99188995361328,
+          "f_full": 36.18157196044922,
+          "f_full_start": 47.99188995361328,
+          "stage_full": "joint_refit",
+          "f_noS": 36.75221633911133,
+          "stage_noS": "joint_refit",
+          "seconds": 3.150792121887207
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 2.320594310760498,
+          "f_full": 2.068009853363037,
+          "f_full_start": 2.320594310760498,
+          "stage_full": "joint_refit",
+          "f_noS": 2.155649423599243,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1971333026885986
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038848876953125,
+          "bits": {
+            "full": 2.290584988064236,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 44.060638427734375,
+          "f_full": 34.0145263671875,
+          "f_full_start": 44.060638427734375,
+          "stage_full": "joint_refit",
+          "f_noS": 35.04368591308594,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2771337032318115
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.040198432074652776,
+          "bits": {
+            "full": 2.291934543185764,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 8.387834548950195,
+          "f_full": 5.918338775634766,
+          "f_full_start": 8.387834548950195,
+          "stage_full": "joint_refit",
+          "f_noS": 6.30843448638916,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1498916149139404
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.042058308919270836,
+          "bits": {
+            "full": 2.2456173366970487,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 51.86404037475586,
+          "f_full": 42.07618713378906,
+          "f_full_start": 51.86772155761719,
+          "stage_full": "joint",
+          "f_noS": 46.0870361328125,
+          "stage_noS": "joint_refit",
+          "seconds": 12.850545167922974
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.041327582465277776,
+          "bits": {
+            "full": 2.2448866102430554,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 142.86386108398438,
+          "f_full": 97.447998046875,
+          "f_full_start": 143.84609985351562,
+          "stage_full": "joint_refit",
+          "f_noS": 103.7607421875,
+          "stage_noS": "joint",
+          "seconds": 68.47882580757141
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038872612847222224,
+          "bits": {
+            "full": 2.2906087239583335,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 88.61954498291016,
+          "f_full": 29.43646240234375,
+          "f_full_start": 88.61954498291016,
+          "stage_full": "joint_refit",
+          "f_noS": 31.02865982055664,
+          "stage_noS": "joint_refit",
+          "seconds": 3.32102370262146
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 0.526871919631958,
+          "f_full": 0.47483423352241516,
+          "f_full_start": 0.526871919631958,
+          "stage_full": "joint_refit",
+          "f_noS": 0.5041021108627319,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2067949771881104
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.03889634874131945,
+          "bits": {
+            "full": 2.290632459852431,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 58.017189025878906,
+          "f_full": 45.9605712890625,
+          "f_full_start": 58.017189025878906,
+          "stage_full": "joint_refit",
+          "f_noS": 46.930599212646484,
+          "stage_noS": "joint_refit",
+          "seconds": 3.230289936065674
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.040198432074652776,
+          "bits": {
+            "full": 2.291934543185764,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 8.012275695800781,
+          "f_full": 5.864724159240723,
+          "f_full_start": 8.012275695800781,
+          "stage_full": "joint_refit",
+          "f_noS": 6.174274921417236,
+          "stage_noS": "joint_refit",
+          "seconds": 3.075819969177246
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.042449951171875,
+          "bits": {
+            "full": 2.2460089789496527,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 71.78451538085938,
+          "f_full": 58.976016998291016,
+          "f_full_start": 71.7878189086914,
+          "stage_full": "joint",
+          "f_noS": 63.08816146850586,
+          "stage_noS": "joint_refit",
+          "seconds": 12.80675745010376
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.04167344835069445,
+          "bits": {
+            "full": 2.2452324761284723,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 123.59324645996094,
+          "f_full": 77.21105194091797,
+          "f_full_start": 123.34247589111328,
+          "stage_full": "joint_refit",
+          "f_noS": 82.16967010498047,
+          "stage_noS": "joint_refit",
+          "seconds": 88.76373481750488
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 82.9115219116211,
+          "f_full": 60.32142639160156,
+          "f_full_start": 82.9115219116211,
+          "stage_full": "joint_refit",
+          "f_noS": 61.78263854980469,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2725653648376465
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.03889634874131945,
+          "bits": {
+            "full": 2.290632459852431,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 3.0025999546051025,
+          "f_full": 2.2332205772399902,
+          "f_full_start": 3.0025999546051025,
+          "stage_full": "joint_refit",
+          "f_noS": 2.283874034881592,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1448137760162354
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 78.69804382324219,
+          "f_full": 61.53450012207031,
+          "f_full_start": 78.69803619384766,
+          "stage_full": "joint",
+          "f_noS": 62.98809051513672,
+          "stage_noS": "joint_refit",
+          "seconds": 3.236994981765747
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 8.0530366897583,
+          "f_full": 5.91021728515625,
+          "f_full_start": 8.053035736083984,
+          "stage_full": "joint_refit",
+          "f_noS": 6.23523473739624,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0043933391571045
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040201822916666664,
+          "bits": {
+            "full": 2.243760850694444,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 73.80857849121094,
+          "f_full": 55.51701354980469,
+          "f_full_start": 73.80857849121094,
+          "stage_full": "joint",
+          "f_noS": 58.60617446899414,
+          "stage_noS": "joint",
+          "seconds": 10.1442129611969
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.04155137803819445,
+          "bits": {
+            "full": 2.2451104058159723,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 90.96148681640625,
+          "f_full": 63.80209732055664,
+          "f_full_start": 90.96148681640625,
+          "stage_full": "joint",
+          "f_noS": 67.44107055664062,
+          "stage_noS": "joint",
+          "seconds": 64.14772415161133
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 113.09868621826172,
+          "f_full": 43.603759765625,
+          "f_full_start": 113.09868621826172,
+          "stage_full": "joint_refit",
+          "f_noS": 46.061458587646484,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2338759899139404
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 0.7483696341514587,
+          "f_full": 0.681532084941864,
+          "f_full_start": 0.7483696341514587,
+          "stage_full": "joint_refit",
+          "f_noS": 0.6948207020759583,
+          "stage_noS": "joint_refit",
+          "seconds": 3.154236078262329
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 88.11780548095703,
+          "f_full": 67.93624114990234,
+          "f_full_start": 88.11780548095703,
+          "stage_full": "joint_refit",
+          "f_noS": 68.6512680053711,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1020801067352295
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 10.967216491699219,
+          "f_full": 8.017274856567383,
+          "f_full_start": 10.967215538024902,
+          "stage_full": "joint_refit",
+          "f_noS": 8.328670501708984,
+          "stage_noS": "joint",
+          "seconds": 3.161712646484375
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 2.243772718641493,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 72.286376953125,
+          "f_full": 54.42145538330078,
+          "f_full_start": 72.286376953125,
+          "stage_full": "joint_refit",
+          "f_noS": 57.776031494140625,
+          "stage_noS": "joint_refit",
+          "seconds": 10.204759120941162
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.04153781467013889,
+          "bits": {
+            "full": 2.2450968424479165,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 85.03536224365234,
+          "f_full": 59.802669525146484,
+          "f_full_start": 85.03536224365234,
+          "stage_full": "joint",
+          "f_noS": 63.9931640625,
+          "stage_noS": "joint",
+          "seconds": 63.66645383834839
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.03889634874131945,
+          "bits": {
+            "full": 2.290632459852431,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 121.9781494140625,
+          "f_full": 27.849205017089844,
+          "f_full_start": 121.9781494140625,
+          "stage_full": "joint_refit",
+          "f_noS": 30.266204833984375,
+          "stage_noS": "joint_refit",
+          "seconds": 3.304783344268799
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 0.5889289379119873,
+          "f_full": 0.47988632321357727,
+          "f_full_start": 0.5889289379119873,
+          "stage_full": "joint_refit",
+          "f_noS": 0.501348614692688,
+          "stage_noS": "joint_refit",
+          "seconds": 3.251582384109497
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 101.09101104736328,
+          "f_full": 73.19442749023438,
+          "f_full_start": 101.09100341796875,
+          "stage_full": "joint",
+          "f_noS": 77.63018798828125,
+          "stage_noS": "joint_refit",
+          "seconds": 3.05604887008667
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 8.405325889587402,
+          "f_full": 5.980697154998779,
+          "f_full_start": 8.405325889587402,
+          "stage_full": "joint_refit",
+          "f_noS": 6.270997524261475,
+          "stage_noS": "joint_refit",
+          "seconds": 3.104743242263794
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 2.243772718641493,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 83.44574737548828,
+          "f_full": 62.440452575683594,
+          "f_full_start": 83.44574737548828,
+          "stage_full": "joint",
+          "f_noS": 66.43315124511719,
+          "stage_noS": "joint_refit",
+          "seconds": 10.294362306594849
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.042121039496527776,
+          "bits": {
+            "full": 2.2456800672743054,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 91.34042358398438,
+          "f_full": 65.73347473144531,
+          "f_full_start": 91.34042358398438,
+          "stage_full": "joint_refit",
+          "f_noS": 69.43402862548828,
+          "stage_noS": "joint_refit",
+          "seconds": 63.57665491104126
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 104.2651596069336,
+          "f_full": 36.029232025146484,
+          "f_full_start": 104.26515197753906,
+          "stage_full": "joint",
+          "f_noS": 41.32787322998047,
+          "stage_noS": "joint_refit",
+          "seconds": 3.262775182723999
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 0.6607679128646851,
+          "f_full": 0.5863522291183472,
+          "f_full_start": 0.6607679128646851,
+          "stage_full": "joint_refit",
+          "f_noS": 0.5976598858833313,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1634817123413086
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 113.91055297851562,
+          "f_full": 82.79823303222656,
+          "f_full_start": 113.91055297851562,
+          "stage_full": "joint_refit",
+          "f_noS": 88.62678527832031,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2207465171813965
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 2.2932603624131946,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 11.554311752319336,
+          "f_full": 9.255491256713867,
+          "f_full_start": 11.554311752319336,
+          "stage_full": "joint",
+          "f_noS": 9.6300048828125,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1698737144470215
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 2.243772718641493,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 95.14384460449219,
+          "f_full": 71.40821838378906,
+          "f_full_start": 95.14382934570312,
+          "stage_full": "joint_refit",
+          "f_noS": 76.0462875366211,
+          "stage_noS": "joint",
+          "seconds": 10.226918458938599
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.04185655381944445,
+          "bits": {
+            "full": 2.2454155815972223,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 98.04363250732422,
+          "f_full": 72.57125854492188,
+          "f_full_start": 98.04364013671875,
+          "stage_full": "joint_refit",
+          "f_noS": 77.7406005859375,
+          "stage_noS": "joint_refit",
+          "seconds": 62.963239431381226
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 97.23505401611328,
+          "f_full": 33.71928024291992,
+          "f_full_start": 97.23505401611328,
+          "stage_full": "joint_refit",
+          "f_noS": 37.6201171875,
+          "stage_noS": "joint_refit",
+          "seconds": 3.287325143814087
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 0.7889509201049805,
+          "f_full": 0.7023534178733826,
+          "f_full_start": 0.7889509201049805,
+          "stage_full": "joint_refit",
+          "f_noS": 0.7208432555198669,
+          "stage_noS": "joint_refit",
+          "seconds": 3.214541435241699
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 120.56793212890625,
+          "f_full": 88.0374755859375,
+          "f_full_start": 120.56793212890625,
+          "stage_full": "joint_refit",
+          "f_noS": 92.3824691772461,
+          "stage_noS": "joint",
+          "seconds": 3.128415584564209
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 14.358909606933594,
+          "f_full": 10.689364433288574,
+          "f_full_start": 14.358909606933594,
+          "stage_full": "joint",
+          "f_noS": 11.161351203918457,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1127729415893555
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 2.243772718641493,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 97.64533996582031,
+          "f_full": 78.83348846435547,
+          "f_full_start": 97.64533996582031,
+          "stage_full": "joint",
+          "f_noS": 83.18571472167969,
+          "stage_noS": "joint_refit",
+          "seconds": 10.276350259780884
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.042256673177083336,
+          "bits": {
+            "full": 2.245815700954861,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 105.0222396850586,
+          "f_full": 80.43257904052734,
+          "f_full_start": 105.0222396850586,
+          "stage_full": "joint_refit",
+          "f_noS": 85.92453002929688,
+          "stage_noS": "joint",
+          "seconds": 62.79988360404968
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 78.75946044921875,
+          "f_full": 39.54587936401367,
+          "f_full_start": 78.75946044921875,
+          "stage_full": "joint_refit",
+          "f_noS": 42.923683166503906,
+          "stage_noS": "joint",
+          "seconds": 3.0790560245513916
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.040198432074652776,
+          "bits": {
+            "full": 2.291934543185764,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 1.144010305404663,
+          "f_full": 1.0015263557434082,
+          "f_full_start": 1.144010305404663,
+          "stage_full": "joint_refit",
+          "f_noS": 1.0290344953536987,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1606762409210205
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 110.43370056152344,
+          "f_full": 80.30973815917969,
+          "f_full_start": 110.43370819091797,
+          "stage_full": "joint_refit",
+          "f_noS": 84.23395538330078,
+          "stage_noS": "joint",
+          "seconds": 3.175203323364258
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.042826334635416664,
+          "bits": {
+            "full": 2.2945624457465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 22.42522430419922,
+          "f_full": 16.34383773803711,
+          "f_full_start": 22.42522430419922,
+          "stage_full": "joint",
+          "f_noS": 17.230195999145508,
+          "stage_noS": "joint",
+          "seconds": 3.115286350250244
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 2.243772718641493,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 103.44635009765625,
+          "f_full": 83.32352447509766,
+          "f_full_start": 103.44635009765625,
+          "stage_full": "joint_refit",
+          "f_noS": 88.03135681152344,
+          "stage_noS": "joint_refit",
+          "seconds": 10.259522914886475
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.04252794053819445,
+          "bits": {
+            "full": 2.2460869683159723,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 97.38572692871094,
+          "f_full": 74.66433715820312,
+          "f_full_start": 97.38572692871094,
+          "stage_full": "joint",
+          "f_noS": 80.83766174316406,
+          "stage_noS": "joint_refit",
+          "seconds": 63.247912645339966
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 89.6511459350586,
+          "f_full": 42.56556701660156,
+          "f_full_start": 89.6511459350586,
+          "stage_full": "joint",
+          "f_noS": 45.3638916015625,
+          "stage_noS": "joint_refit",
+          "seconds": 3.175812005996704
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 2.2906561957465277,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 1.2749111652374268,
+          "f_full": 1.0127333402633667,
+          "f_full_start": 1.2749111652374268,
+          "stage_full": "joint_refit",
+          "f_noS": 1.0646052360534668,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1106014251708984
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 2.291958279079861,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 84.75062561035156,
+          "f_full": 68.51201629638672,
+          "f_full_start": 84.75062561035156,
+          "stage_full": "joint_refit",
+          "f_noS": 72.73277282714844,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1612844467163086
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "bits_S": 0.045430501302083336,
+          "bits": {
+            "full": 2.2971666124131946,
+            "noS": 2.2934027777777777
+          },
+          "f_tube": 24.28529167175293,
+          "f_full": 18.17255401611328,
+          "f_full_start": 24.28529167175293,
+          "stage_full": "joint_refit",
+          "f_noS": 19.057472229003906,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1232972145080566
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.038899739583333336,
+          "bits": {
+            "full": 2.242458767361111,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 89.71133422851562,
+          "f_full": 72.921875,
+          "f_full_start": 89.71134185791016,
+          "stage_full": "joint_refit",
+          "f_noS": 78.6919937133789,
+          "stage_noS": "joint",
+          "seconds": 10.347336530685425
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "bits_S": 0.040886773003472224,
+          "bits": {
+            "full": 2.24444580078125,
+            "noS": 2.245225694444444
+          },
+          "f_tube": 120.59849548339844,
+          "f_full": 65.30928039550781,
+          "f_full_start": 120.59849548339844,
+          "stage_full": "joint_refit",
+          "f_noS": 72.15788269042969,
+          "stage_noS": "joint",
+          "seconds": 63.064186334609985
+        }
+      ]
+    },
+    "3": {
+      "git": {
+        "commit": "3b50415",
+        "dirty": false
+      },
+      "seconds": 1568.6256432533264,
+      "summary": {
+        "n": 72,
+        "bits_mean": {
+          "full": 3.2763465481039917,
+          "noS": 3.27734375
+        },
+        "bits_S_median": 0.04022216796875,
+        "full_vs_noS": {
+          "median": 0.9313696150229376,
+          "below_1": 72,
+          "min": 0.85041169060989,
+          "max": 0.9808852245380707
+        },
+        "full_start_vs_tube": {
+          "median": 1.0,
+          "below_1": 6,
+          "min": 0.9858895329199142,
+          "max": 1.0039003517931184
+        },
+        "full_vs_tube": {
+          "median": 0.8758135413693011,
+          "below_1": 72,
+          "min": 0.4361805895451213,
+          "max": 0.9363412040474713
+        },
+        "by_type": {
+          "fc1": 0.9111658858101555,
+          "fc2": 0.9139528045158449,
+          "k_proj": 0.9491856487398282,
+          "out_proj": 0.9306118404976237,
+          "q_proj": 0.9516909255536452,
+          "v_proj": 0.9411428369509662
+        }
+      },
+      "per_matrix": [
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 43.19189453125,
+          "f_full": 38.060325622558594,
+          "f_full_start": 43.19189453125,
+          "stage_full": "joint_refit",
+          "f_noS": 41.248695373535156,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2038393020629883
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 3.2932603624131946,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.1808302402496338,
+          "f_full": 1.0539230108261108,
+          "f_full_start": 1.1808302402496338,
+          "stage_full": "joint_refit",
+          "f_noS": 1.1280536651611328,
+          "stage_noS": "joint_refit",
+          "seconds": 3.127617835998535
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 53.983863830566406,
+          "f_full": 48.01622009277344,
+          "f_full_start": 53.983863830566406,
+          "stage_full": "joint",
+          "f_noS": 51.71105194091797,
+          "stage_noS": "joint_refit",
+          "seconds": 3.178431749343872
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.045359293619791664,
+          "bits": {
+            "full": 3.2970954047309027,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.8017886877059937,
+          "f_full": 0.7091785669326782,
+          "f_full_start": 0.8017886877059937,
+          "stage_full": "joint",
+          "f_noS": 0.7975132465362549,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0193705558776855
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.0454160902235243,
+          "bits": {
+            "full": 3.248975118001302,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 29.673641204833984,
+          "f_full": 27.06299591064453,
+          "f_full_start": 29.673643112182617,
+          "stage_full": "joint",
+          "f_noS": 30.451019287109375,
+          "stage_noS": "joint_refit",
+          "seconds": 10.229652404785156
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.042338053385416664,
+          "bits": {
+            "full": 3.245897081163194,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 12.292275428771973,
+          "f_full": 10.974580764770508,
+          "f_full_start": 12.29172134399414,
+          "stage_full": "joint_refit",
+          "f_noS": 12.491291046142578,
+          "stage_noS": "joint",
+          "seconds": 99.87536287307739
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 21.551612854003906,
+          "f_full": 18.98117446899414,
+          "f_full_start": 21.551612854003906,
+          "stage_full": "joint_refit",
+          "f_noS": 19.88458251953125,
+          "stage_noS": "joint_refit",
+          "seconds": 3.135586738586426
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.6794095039367676,
+          "f_full": 0.6191191673278809,
+          "f_full_start": 0.6794095039367676,
+          "stage_full": "joint_refit",
+          "f_noS": 0.6516947150230408,
+          "stage_noS": "joint_refit",
+          "seconds": 2.991065740585327
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 22.931873321533203,
+          "f_full": 19.730018615722656,
+          "f_full_start": 22.931873321533203,
+          "stage_full": "joint_refit",
+          "f_noS": 20.95850372314453,
+          "stage_noS": "joint_refit",
+          "seconds": 3.059281349182129
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04116482204861111,
+          "bits": {
+            "full": 3.2929009331597223,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.5389742851257324,
+          "f_full": 1.3493516445159912,
+          "f_full_start": 1.5389742851257324,
+          "stage_full": "joint_refit",
+          "f_noS": 1.5867040157318115,
+          "stage_noS": "joint_refit",
+          "seconds": 3.136657238006592
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04150390625,
+          "bits": {
+            "full": 3.2450629340277777,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 9.01984977722168,
+          "f_full": 8.153332710266113,
+          "f_full_start": 9.01984977722168,
+          "stage_full": "joint_refit",
+          "f_noS": 8.993953704833984,
+          "stage_noS": "joint_refit",
+          "seconds": 9.936524629592896
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.041876898871527776,
+          "bits": {
+            "full": 3.2454359266493054,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 26.802001953125,
+          "f_full": 21.45997428894043,
+          "f_full_start": 26.802001953125,
+          "stage_full": "joint",
+          "f_noS": 23.819786071777344,
+          "stage_noS": "joint_refit",
+          "seconds": 57.528958797454834
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 11.167604446411133,
+          "f_full": 9.560481071472168,
+          "f_full_start": 11.167604446411133,
+          "stage_full": "joint_refit",
+          "f_noS": 10.108227729797363,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1052749156951904
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.4157862663269043,
+          "f_full": 0.3644115924835205,
+          "f_full_start": 0.4157862663269043,
+          "stage_full": "joint_refit",
+          "f_noS": 0.38769322633743286,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1231398582458496
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 10.360113143920898,
+          "f_full": 9.094398498535156,
+          "f_full_start": 10.360113143920898,
+          "stage_full": "joint_refit",
+          "f_noS": 9.567870140075684,
+          "stage_noS": "joint_refit",
+          "seconds": 3.09763503074646
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04412841796875,
+          "bits": {
+            "full": 3.295864529079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.0229045152664185,
+          "f_full": 0.9335411190986633,
+          "f_full_start": 1.022904396057129,
+          "stage_full": "joint_refit",
+          "f_noS": 1.0352182388305664,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0677661895751953
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.043574015299479164,
+          "bits": {
+            "full": 3.2471330430772567,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 13.83203125,
+          "f_full": 12.222545623779297,
+          "f_full_start": 13.832902908325195,
+          "stage_full": "joint_refit",
+          "f_noS": 13.92825698852539,
+          "stage_noS": "joint_refit",
+          "seconds": 12.693455696105957
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04218885633680555,
+          "bits": {
+            "full": 3.245747884114583,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 28.48249053955078,
+          "f_full": 20.816577911376953,
+          "f_full_start": 28.080589294433594,
+          "stage_full": "joint_refit",
+          "f_noS": 22.506664276123047,
+          "stage_noS": "joint_refit",
+          "seconds": 74.34989929199219
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 9.363591194152832,
+          "f_full": 7.961205005645752,
+          "f_full_start": 9.363591194152832,
+          "stage_full": "joint_refit",
+          "f_noS": 8.189310073852539,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1586356163024902
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.5695610046386719,
+          "f_full": 0.5200657844543457,
+          "f_full_start": 0.5695610046386719,
+          "stage_full": "joint_refit",
+          "f_noS": 0.541020393371582,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1066153049468994
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.03889634874131945,
+          "bits": {
+            "full": 3.290632459852431,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 8.976736068725586,
+          "f_full": 7.856326103210449,
+          "f_full_start": 8.976736068725586,
+          "stage_full": "joint_refit",
+          "f_noS": 8.097055435180664,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1789119243621826
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 3.2932603624131946,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.7791063785552979,
+          "f_full": 1.6243116855621338,
+          "f_full_start": 1.7791063785552979,
+          "stage_full": "joint_refit",
+          "f_noS": 1.774388313293457,
+          "stage_noS": "joint",
+          "seconds": 3.078312635421753
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.042432149251302086,
+          "bits": {
+            "full": 3.24599117702908,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 12.935356140136719,
+          "f_full": 11.577308654785156,
+          "f_full_start": 12.937816619873047,
+          "stage_full": "joint_refit",
+          "f_noS": 13.10887622833252,
+          "stage_noS": "joint_refit",
+          "seconds": 12.746795415878296
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04182264539930555,
+          "bits": {
+            "full": 3.245381673177083,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 47.34199142456055,
+          "f_full": 31.845504760742188,
+          "f_full_start": 47.526641845703125,
+          "stage_full": "joint",
+          "f_noS": 34.48558044433594,
+          "stage_noS": "joint",
+          "seconds": 67.4767804145813
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 11.020757675170898,
+          "f_full": 6.710320472717285,
+          "f_full_start": 11.020757675170898,
+          "stage_full": "joint_refit",
+          "f_noS": 6.910767555236816,
+          "stage_noS": "joint_refit",
+          "seconds": 3.066267967224121
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.13956955075263977,
+          "f_full": 0.11574755609035492,
+          "f_full_start": 0.13956955075263977,
+          "stage_full": "joint_refit",
+          "f_noS": 0.1284486949443817,
+          "stage_noS": "joint_refit",
+          "seconds": 3.129382371902466
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 12.13370132446289,
+          "f_full": 10.67704963684082,
+          "f_full_start": 12.133702278137207,
+          "stage_full": "joint_refit",
+          "f_noS": 11.088786125183105,
+          "stage_noS": "joint_refit",
+          "seconds": 3.185394287109375
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.7351396083831787,
+          "f_full": 1.5932796001434326,
+          "f_full_start": 1.7351396083831787,
+          "stage_full": "joint_refit",
+          "f_noS": 1.7104730606079102,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1246321201324463
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.042639838324652776,
+          "bits": {
+            "full": 3.2461988661024304,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 18.089584350585938,
+          "f_full": 16.21788787841797,
+          "f_full_start": 18.092926025390625,
+          "stage_full": "joint_refit",
+          "f_noS": 17.84442901611328,
+          "stage_noS": "joint_refit",
+          "seconds": 12.729090690612793
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04184299045138889,
+          "bits": {
+            "full": 3.2454020182291665,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 34.451416015625,
+          "f_full": 24.042734146118164,
+          "f_full_start": 34.45879364013672,
+          "stage_full": "joint_refit",
+          "f_noS": 25.817577362060547,
+          "stage_noS": "joint_refit",
+          "seconds": 91.72886729240417
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 16.951887130737305,
+          "f_full": 13.950828552246094,
+          "f_full_start": 16.951887130737305,
+          "stage_full": "joint_refit",
+          "f_noS": 14.363794326782227,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0663793087005615
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.040198432074652776,
+          "bits": {
+            "full": 3.291934543185764,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.8205247521400452,
+          "f_full": 0.5694419145584106,
+          "f_full_start": 0.8205247521400452,
+          "stage_full": "joint_refit",
+          "f_noS": 0.5933153629302979,
+          "stage_noS": "joint_refit",
+          "seconds": 3.083761692047119
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 16.694265365600586,
+          "f_full": 14.477097511291504,
+          "f_full_start": 16.694265365600586,
+          "stage_full": "joint",
+          "f_noS": 14.836233139038086,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0693047046661377
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.7706873416900635,
+          "f_full": 1.6117777824401855,
+          "f_full_start": 1.7706873416900635,
+          "stage_full": "joint_refit",
+          "f_noS": 1.7204890251159668,
+          "stage_noS": "joint_refit",
+          "seconds": 3.086076021194458
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 3.243772718641493,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 16.877981185913086,
+          "f_full": 15.025986671447754,
+          "f_full_start": 16.877981185913086,
+          "stage_full": "joint_refit",
+          "f_noS": 16.314735412597656,
+          "stage_noS": "joint_refit",
+          "seconds": 10.010223150253296
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04161241319444445,
+          "bits": {
+            "full": 3.2451714409722223,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 27.11722183227539,
+          "f_full": 20.358348846435547,
+          "f_full_start": 27.11722183227539,
+          "stage_full": "joint_refit",
+          "f_noS": 22.005325317382812,
+          "stage_noS": "joint",
+          "seconds": 63.380831718444824
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 17.351749420166016,
+          "f_full": 10.10628604888916,
+          "f_full_start": 17.351749420166016,
+          "stage_full": "joint_refit",
+          "f_noS": 10.404390335083008,
+          "stage_noS": "joint",
+          "seconds": 3.168881416320801
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.1989625096321106,
+          "f_full": 0.1690092235803604,
+          "f_full_start": 0.1989625096321106,
+          "stage_full": "joint_refit",
+          "f_noS": 0.17970603704452515,
+          "stage_noS": "joint_refit",
+          "seconds": 3.087613344192505
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 18.569881439208984,
+          "f_full": 16.18537139892578,
+          "f_full_start": 18.569881439208984,
+          "stage_full": "joint_refit",
+          "f_noS": 16.50078010559082,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0063397884368896
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 2.358804225921631,
+          "f_full": 2.1645724773406982,
+          "f_full_start": 2.358804225921631,
+          "stage_full": "joint",
+          "f_noS": 2.3034040927886963,
+          "stage_noS": "joint",
+          "seconds": 3.0912222862243652
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 3.243772718641493,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 16.51679801940918,
+          "f_full": 14.782638549804688,
+          "f_full_start": 16.51679801940918,
+          "stage_full": "joint_refit",
+          "f_noS": 16.076093673706055,
+          "stage_noS": "joint_refit",
+          "seconds": 10.212550401687622
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.041619194878472224,
+          "bits": {
+            "full": 3.24517822265625,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 25.58510971069336,
+          "f_full": 19.2507381439209,
+          "f_full_start": 25.58510971069336,
+          "stage_full": "joint",
+          "f_noS": 20.979496002197266,
+          "stage_noS": "joint",
+          "seconds": 63.77344036102295
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 14.788827896118164,
+          "f_full": 6.450599670410156,
+          "f_full_start": 14.788827896118164,
+          "stage_full": "joint_refit",
+          "f_noS": 6.771860122680664,
+          "stage_noS": "joint_refit",
+          "seconds": 3.102322816848755
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.15949276089668274,
+          "f_full": 0.12350958585739136,
+          "f_full_start": 0.15949276089668274,
+          "stage_full": "joint_refit",
+          "f_noS": 0.13157600164413452,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1996216773986816
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 20.904525756835938,
+          "f_full": 17.90237045288086,
+          "f_full_start": 20.904525756835938,
+          "stage_full": "joint_refit",
+          "f_noS": 18.694923400878906,
+          "stage_noS": "joint_refit",
+          "seconds": 3.013296365737915
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 1.8148634433746338,
+          "f_full": 1.6504545211791992,
+          "f_full_start": 1.8148634433746338,
+          "stage_full": "joint",
+          "f_noS": 1.7455012798309326,
+          "stage_noS": "joint_refit",
+          "seconds": 3.042102575302124
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.040207756890190974,
+          "bits": {
+            "full": 3.2437667846679688,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 18.946895599365234,
+          "f_full": 16.917116165161133,
+          "f_full_start": 18.946895599365234,
+          "stage_full": "joint",
+          "f_noS": 18.51935577392578,
+          "stage_noS": "joint_refit",
+          "seconds": 10.242274284362793
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04222276475694445,
+          "bits": {
+            "full": 3.2457817925347223,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 27.16893768310547,
+          "f_full": 20.898059844970703,
+          "f_full_start": 27.1689395904541,
+          "stage_full": "joint",
+          "f_noS": 22.555931091308594,
+          "stage_noS": "joint",
+          "seconds": 63.314138650894165
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 18.870386123657227,
+          "f_full": 9.167829513549805,
+          "f_full_start": 18.870386123657227,
+          "stage_full": "joint_refit",
+          "f_noS": 9.853477478027344,
+          "stage_noS": "joint_refit",
+          "seconds": 3.2359397411346436
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.17132839560508728,
+          "f_full": 0.14992207288742065,
+          "f_full_start": 0.17132839560508728,
+          "stage_full": "joint_refit",
+          "f_noS": 0.15871837735176086,
+          "stage_noS": "joint_refit",
+          "seconds": 3.130481243133545
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 24.402984619140625,
+          "f_full": 20.91338539123535,
+          "f_full_start": 24.402984619140625,
+          "stage_full": "joint",
+          "f_noS": 21.947843551635742,
+          "stage_noS": "joint_refit",
+          "seconds": 3.012582540512085
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 3.2932603624131946,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 2.7397284507751465,
+          "f_full": 2.5104622840881348,
+          "f_full_start": 2.7397282123565674,
+          "stage_full": "joint_refit",
+          "f_noS": 2.6785402297973633,
+          "stage_noS": "joint_refit",
+          "seconds": 3.124624729156494
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 3.243772718641493,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 21.29587173461914,
+          "f_full": 19.325828552246094,
+          "f_full_start": 21.29587173461914,
+          "stage_full": "joint_refit",
+          "f_noS": 21.082595825195312,
+          "stage_noS": "joint_refit",
+          "seconds": 10.257638692855835
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04220920138888889,
+          "bits": {
+            "full": 3.2457682291666665,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 28.637310028076172,
+          "f_full": 22.582839965820312,
+          "f_full_start": 28.637310028076172,
+          "stage_full": "joint_refit",
+          "f_noS": 24.80791473388672,
+          "stage_noS": "joint_refit",
+          "seconds": 63.00038027763367
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 15.892596244812012,
+          "f_full": 8.657999038696289,
+          "f_full_start": 15.892595291137695,
+          "stage_full": "joint_refit",
+          "f_noS": 9.302910804748535,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1691055297851562
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.19992288947105408,
+          "f_full": 0.17808103561401367,
+          "f_full_start": 0.19992288947105408,
+          "stage_full": "joint_refit",
+          "f_noS": 0.1887856125831604,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1315689086914062
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 26.163330078125,
+          "f_full": 22.8917236328125,
+          "f_full_start": 26.163330078125,
+          "stage_full": "joint_refit",
+          "f_noS": 24.133014678955078,
+          "stage_noS": "joint_refit",
+          "seconds": 3.052597999572754
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 3.2932603624131946,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 3.128396987915039,
+          "f_full": 2.8679800033569336,
+          "f_full_start": 3.128397226333618,
+          "stage_full": "joint",
+          "f_noS": 3.0493786334991455,
+          "stage_noS": "joint_refit",
+          "seconds": 3.07051157951355
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.040207756890190974,
+          "bits": {
+            "full": 3.2437667846679688,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 23.447181701660156,
+          "f_full": 21.262056350708008,
+          "f_full_start": 23.447181701660156,
+          "stage_full": "joint_refit",
+          "f_noS": 23.011608123779297,
+          "stage_noS": "joint_refit",
+          "seconds": 10.180296897888184
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.042277018229166664,
+          "bits": {
+            "full": 3.245836046006944,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 29.078641891479492,
+          "f_full": 24.31232452392578,
+          "f_full_start": 29.07863998413086,
+          "stage_full": "joint",
+          "f_noS": 26.755163192749023,
+          "stage_noS": "joint",
+          "seconds": 62.985589265823364
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 13.643641471862793,
+          "f_full": 10.32436466217041,
+          "f_full_start": 13.643641471862793,
+          "stage_full": "joint",
+          "f_noS": 11.09006118774414,
+          "stage_noS": "joint",
+          "seconds": 3.065255641937256
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 3.291958279079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.3266441226005554,
+          "f_full": 0.25348734855651855,
+          "f_full_start": 0.3266441226005554,
+          "stage_full": "joint_refit",
+          "f_noS": 0.2691492438316345,
+          "stage_noS": "joint_refit",
+          "seconds": 3.095822811126709
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 24.773193359375,
+          "f_full": 21.58892059326172,
+          "f_full_start": 24.773193359375,
+          "stage_full": "joint",
+          "f_noS": 22.7629337310791,
+          "stage_noS": "joint",
+          "seconds": 3.140839099884033
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.042826334635416664,
+          "bits": {
+            "full": 3.2945624457465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 4.832122325897217,
+          "f_full": 4.410638809204102,
+          "f_full_start": 4.832122325897217,
+          "stage_full": "joint_refit",
+          "f_noS": 4.7556257247924805,
+          "stage_noS": "joint_refit",
+          "seconds": 3.058972120285034
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 3.243772718641493,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 24.783042907714844,
+          "f_full": 22.51506805419922,
+          "f_full_start": 24.783042907714844,
+          "stage_full": "joint",
+          "f_noS": 24.340015411376953,
+          "stage_noS": "joint_refit",
+          "seconds": 10.20698595046997
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04227023654513889,
+          "bits": {
+            "full": 3.2458292643229165,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 26.648326873779297,
+          "f_full": 22.528013229370117,
+          "f_full_start": 26.648326873779297,
+          "stage_full": "joint_refit",
+          "f_noS": 25.18377685546875,
+          "stage_noS": "joint",
+          "seconds": 63.53490495681763
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 15.889726638793945,
+          "f_full": 11.317910194396973,
+          "f_full_start": 15.889726638793945,
+          "stage_full": "joint_refit",
+          "f_noS": 12.095720291137695,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1333365440368652
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 0.3543803095817566,
+          "f_full": 0.2630466818809509,
+          "f_full_start": 0.3543803095817566,
+          "stage_full": "joint_refit",
+          "f_noS": 0.281613826751709,
+          "stage_noS": "joint_refit",
+          "seconds": 3.079594612121582
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 3.2906561957465277,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 20.759845733642578,
+          "f_full": 18.700618743896484,
+          "f_full_start": 20.759845733642578,
+          "stage_full": "joint",
+          "f_noS": 19.945850372314453,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1347877979278564
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "bits_S": 0.04412841796875,
+          "bits": {
+            "full": 3.295864529079861,
+            "noS": 3.2934027777777777
+          },
+          "f_tube": 5.373695373535156,
+          "f_full": 5.031612396240234,
+          "f_full_start": 5.373695373535156,
+          "stage_full": "joint_refit",
+          "f_noS": 5.411855220794678,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1128766536712646
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.04019588894314236,
+          "bits": {
+            "full": 3.24375491672092,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 22.222867965698242,
+          "f_full": 20.174060821533203,
+          "f_full_start": 22.222867965698242,
+          "stage_full": "joint_refit",
+          "f_noS": 22.3416690826416,
+          "stage_noS": "joint_refit",
+          "seconds": 10.224093675613403
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "bits_S": 0.042609320746527776,
+          "bits": {
+            "full": 3.2461683485243054,
+            "noS": 3.245225694444444
+          },
+          "f_tube": 24.57699203491211,
+          "f_full": 20.093029022216797,
+          "f_full_start": 24.57699203491211,
+          "stage_full": "joint",
+          "f_noS": 22.809131622314453,
+          "stage_noS": "joint_refit",
+          "seconds": 61.88052678108215
+        }
+      ]
+    },
+    "4": {
+      "git": {
+        "commit": "3b50415",
+        "dirty": false
+      },
+      "seconds": 1561.2608904838562,
+      "summary": {
+        "n": 72,
+        "bits_mean": {
+          "full": 4.276480686517409,
+          "noS": 4.27734375
+        },
+        "bits_S_median": 0.04022216796875,
+        "full_vs_noS": {
+          "median": 0.9233838302038412,
+          "below_1": 72,
+          "min": 0.8417342311751,
+          "max": 0.993898707367501
+        },
+        "full_start_vs_tube": {
+          "median": 1.0,
+          "below_1": 11,
+          "min": 0.9890299569378176,
+          "max": 1.0051907548895416
+        },
+        "full_vs_tube": {
+          "median": 0.8842630333247042,
+          "below_1": 72,
+          "min": 0.49911825878585964,
+          "max": 0.946203746691007
+        },
+        "by_type": {
+          "fc1": 0.9013077367072011,
+          "fc2": 0.9014313262373914,
+          "k_proj": 0.963478226937127,
+          "out_proj": 0.9244776106475406,
+          "q_proj": 0.9581387395622996,
+          "v_proj": 0.9219965083434682
+        }
+      },
+      "per_matrix": [
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 11.483199119567871,
+          "f_full": 10.537256240844727,
+          "f_full_start": 11.483199119567871,
+          "stage_full": "joint",
+          "f_noS": 10.96218490600586,
+          "stage_noS": "joint_refit",
+          "seconds": 3.219947576522827
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 4.293260362413194,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.3147057592868805,
+          "f_full": 0.2860158085823059,
+          "f_full_start": 0.3147057592868805,
+          "stage_full": "joint_refit",
+          "f_noS": 0.3035441040992737,
+          "stage_noS": "joint_refit",
+          "seconds": 3.122365713119507
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 14.194358825683594,
+          "f_full": 13.013869285583496,
+          "f_full_start": 14.194358825683594,
+          "stage_full": "joint",
+          "f_noS": 13.836593627929688,
+          "stage_noS": "joint_refit",
+          "seconds": 3.147780179977417
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.045359293619791664,
+          "bits": {
+            "full": 4.297095404730903,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.21891342103481293,
+          "f_full": 0.19895142316818237,
+          "f_full_start": 0.21891343593597412,
+          "stage_full": "joint_refit",
+          "f_noS": 0.21489045023918152,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0067291259765625
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04539828830295139,
+          "bits": {
+            "full": 4.2489573160807295,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 8.008089065551758,
+          "f_full": 7.491340637207031,
+          "f_full_start": 8.008089065551758,
+          "stage_full": "joint",
+          "f_noS": 8.419950485229492,
+          "stage_noS": "joint",
+          "seconds": 10.168553590774536
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04245334201388889,
+          "bits": {
+            "full": 4.246012369791667,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 3.561330795288086,
+          "f_full": 3.233142852783203,
+          "f_full_start": 3.5609307289123535,
+          "stage_full": "joint_refit",
+          "f_noS": 3.702697992324829,
+          "stage_noS": "joint_refit",
+          "seconds": 99.63244867324829
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 5.699558258056641,
+          "f_full": 5.144642353057861,
+          "f_full_start": 5.699557781219482,
+          "stage_full": "joint_refit",
+          "f_noS": 5.278108596801758,
+          "stage_noS": "joint_refit",
+          "seconds": 3.091554641723633
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 4.293260362413194,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.19192880392074585,
+          "f_full": 0.16139523684978485,
+          "f_full_start": 0.19192878901958466,
+          "stage_full": "joint_refit",
+          "f_noS": 0.16950267553329468,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0052225589752197
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 6.033616542816162,
+          "f_full": 5.404609680175781,
+          "f_full_start": 6.033616542816162,
+          "stage_full": "joint_refit",
+          "f_noS": 5.667285919189453,
+          "stage_noS": "joint_refit",
+          "seconds": 3.062056303024292
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.041876898871527776,
+          "bits": {
+            "full": 4.293613009982638,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.4304530620574951,
+          "f_full": 0.38415539264678955,
+          "f_full_start": 0.4304530620574951,
+          "stage_full": "joint_refit",
+          "f_noS": 0.45638561248779297,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0446057319641113
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.041480170355902776,
+          "bits": {
+            "full": 4.24503919813368,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 2.706813335418701,
+          "f_full": 2.145382881164551,
+          "f_full_start": 2.706813335418701,
+          "stage_full": "joint",
+          "f_noS": 2.429941415786743,
+          "stage_noS": "joint",
+          "seconds": 9.902666807174683
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.041985405815972224,
+          "bits": {
+            "full": 4.24554443359375,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.181360244750977,
+          "f_full": 6.110722541809082,
+          "f_full_start": 7.181360244750977,
+          "stage_full": "joint",
+          "f_noS": 6.912178039550781,
+          "stage_noS": "joint",
+          "seconds": 56.58339715003967
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 2.948030948638916,
+          "f_full": 2.497558832168579,
+          "f_full_start": 2.948030948638916,
+          "stage_full": "joint_refit",
+          "f_noS": 2.6103098392486572,
+          "stage_noS": "joint_refit",
+          "seconds": 3.07641863822937
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.1288030743598938,
+          "f_full": 0.09322646260261536,
+          "f_full_start": 0.1288030743598938,
+          "stage_full": "joint_refit",
+          "f_noS": 0.1000726968050003,
+          "stage_noS": "joint_refit",
+          "seconds": 3.115063428878784
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 2.760258197784424,
+          "f_full": 2.410142183303833,
+          "f_full_start": 2.760258197784424,
+          "stage_full": "joint_refit",
+          "f_noS": 2.5221383571624756,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0332682132720947
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.042778862847222224,
+          "bits": {
+            "full": 4.294514973958333,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.2716827690601349,
+          "f_full": 0.25329625606536865,
+          "f_full_start": 0.2716827392578125,
+          "stage_full": "joint_refit",
+          "f_noS": 0.2831825613975525,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0681376457214355
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04355027940538195,
+          "bits": {
+            "full": 4.24710930718316,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 3.7556402683258057,
+          "f_full": 3.3532333374023438,
+          "f_full_start": 3.7558846473693848,
+          "stage_full": "joint",
+          "f_noS": 3.85018253326416,
+          "stage_noS": "joint",
+          "seconds": 12.67192006111145
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.041998969184027776,
+          "bits": {
+            "full": 4.245557996961805,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.6154985427856445,
+          "f_full": 6.028614044189453,
+          "f_full_start": 7.531956195831299,
+          "stage_full": "joint",
+          "f_noS": 6.583611488342285,
+          "stage_noS": "joint",
+          "seconds": 73.35062551498413
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 2.4513466358184814,
+          "f_full": 2.0678834915161133,
+          "f_full_start": 2.4513463973999023,
+          "stage_full": "joint_refit",
+          "f_noS": 2.10977840423584,
+          "stage_noS": "joint_refit",
+          "seconds": 3.110630989074707
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.17397814989089966,
+          "f_full": 0.13642153143882751,
+          "f_full_start": 0.17397814989089966,
+          "stage_full": "joint_refit",
+          "f_noS": 0.14225131273269653,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0978243350982666
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.03889634874131945,
+          "bits": {
+            "full": 4.29063245985243,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 2.3759336471557617,
+          "f_full": 2.057628870010376,
+          "f_full_start": 2.3759336471557617,
+          "stage_full": "joint_refit",
+          "f_noS": 2.110543727874756,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1427106857299805
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04150051540798611,
+          "bits": {
+            "full": 4.293236626519096,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.4654025137424469,
+          "f_full": 0.43499499559402466,
+          "f_full_start": 0.4654025137424469,
+          "stage_full": "joint_refit",
+          "f_noS": 0.4822501540184021,
+          "stage_noS": "joint_refit",
+          "seconds": 3.055051803588867
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.0426576402452257,
+          "bits": {
+            "full": 4.246216668023004,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 3.3717448711395264,
+          "f_full": 3.0872249603271484,
+          "f_full_start": 3.3721301555633545,
+          "stage_full": "joint",
+          "f_noS": 3.534691333770752,
+          "stage_noS": "joint",
+          "seconds": 12.65809440612793
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.042229546440972224,
+          "bits": {
+            "full": 4.24578857421875,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 12.694517135620117,
+          "f_full": 9.860954284667969,
+          "f_full_start": 12.760411262512207,
+          "stage_full": "joint",
+          "f_noS": 10.813264846801758,
+          "stage_noS": "joint_refit",
+          "seconds": 67.54857730865479
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 2.3814210891723633,
+          "f_full": 1.7621525526046753,
+          "f_full_start": 2.3814210891723633,
+          "stage_full": "joint_refit",
+          "f_noS": 1.7729699611663818,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0333688259124756
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.043646205216646194,
+          "f_full": 0.03107573464512825,
+          "f_full_start": 0.043646205216646194,
+          "stage_full": "joint_refit",
+          "f_noS": 0.03385806083679199,
+          "stage_noS": "joint_refit",
+          "seconds": 3.045217514038086
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 3.2010550498962402,
+          "f_full": 2.793802499771118,
+          "f_full_start": 3.2010555267333984,
+          "stage_full": "joint_refit",
+          "f_noS": 2.852348804473877,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1020560264587402
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.4434731602668762,
+          "f_full": 0.41951292753219604,
+          "f_full_start": 0.4434731602668762,
+          "stage_full": "joint_refit",
+          "f_noS": 0.4544471800327301,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0813896656036377
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.042645772298177086,
+          "bits": {
+            "full": 4.2462048000759545,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 4.782106399536133,
+          "f_full": 4.344799518585205,
+          "f_full_start": 4.782764434814453,
+          "stage_full": "joint",
+          "f_noS": 4.813361167907715,
+          "stage_noS": "joint",
+          "seconds": 12.618754386901855
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04190402560763889,
+          "bits": {
+            "full": 4.245463053385417,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 8.763423919677734,
+          "f_full": 7.155832290649414,
+          "f_full_start": 8.740927696228027,
+          "stage_full": "joint",
+          "f_noS": 7.771528720855713,
+          "stage_noS": "joint_refit",
+          "seconds": 92.41154670715332
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 4.332033157348633,
+          "f_full": 3.6064987182617188,
+          "f_full_start": 4.332033157348633,
+          "stage_full": "joint_refit",
+          "f_noS": 3.684203863143921,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0722169876098633
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.2183258831501007,
+          "f_full": 0.14575478434562683,
+          "f_full_start": 0.2183258831501007,
+          "stage_full": "joint_refit",
+          "f_noS": 0.1553579568862915,
+          "stage_noS": "joint_refit",
+          "seconds": 3.022264003753662
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 4.26037073135376,
+          "f_full": 3.728748321533203,
+          "f_full_start": 4.26037073135376,
+          "stage_full": "joint_refit",
+          "f_noS": 3.7896881103515625,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0466346740722656
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.4538354277610779,
+          "f_full": 0.42500174045562744,
+          "f_full_start": 0.4538354277610779,
+          "stage_full": "joint_refit",
+          "f_noS": 0.456275999546051,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0722873210906982
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.040207756890190974,
+          "bits": {
+            "full": 4.243766784667969,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 4.413918495178223,
+          "f_full": 3.9627671241760254,
+          "f_full_start": 4.413918495178223,
+          "stage_full": "joint",
+          "f_noS": 4.334320068359375,
+          "stage_noS": "joint",
+          "seconds": 9.958644151687622
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04161241319444445,
+          "bits": {
+            "full": 4.245171440972222,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.182834148406982,
+          "f_full": 6.17879581451416,
+          "f_full_start": 7.182834148406982,
+          "stage_full": "joint",
+          "f_noS": 6.813019275665283,
+          "stage_noS": "joint",
+          "seconds": 62.72476315498352
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 3.645021438598633,
+          "f_full": 2.611377239227295,
+          "f_full_start": 3.6450212001800537,
+          "stage_full": "joint_refit",
+          "f_noS": 2.672913074493408,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0582592487335205
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.061892248690128326,
+          "f_full": 0.04518017917871475,
+          "f_full_start": 0.061892248690128326,
+          "stage_full": "joint_refit",
+          "f_noS": 0.048915375024080276,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0610835552215576
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 4.827622890472412,
+          "f_full": 4.224932670593262,
+          "f_full_start": 4.827622890472412,
+          "stage_full": "joint_refit",
+          "f_noS": 4.270294666290283,
+          "stage_noS": "joint_refit",
+          "seconds": 3.025053024291992
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.6153165698051453,
+          "f_full": 0.5724599361419678,
+          "f_full_start": 0.6153165698051453,
+          "stage_full": "joint_refit",
+          "f_noS": 0.613113284111023,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1013827323913574
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.040201822916666664,
+          "bits": {
+            "full": 4.243760850694445,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 4.3187947273254395,
+          "f_full": 3.880375862121582,
+          "f_full_start": 4.318794250488281,
+          "stage_full": "joint",
+          "f_noS": 4.269655227661133,
+          "stage_noS": "joint",
+          "seconds": 9.99838137626648
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.041619194878472224,
+          "bits": {
+            "full": 4.24517822265625,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 6.761933326721191,
+          "f_full": 5.853068828582764,
+          "f_full_start": 6.761933326721191,
+          "stage_full": "joint",
+          "f_noS": 6.49188232421875,
+          "stage_noS": "joint",
+          "seconds": 63.143479108810425
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 2.632206916809082,
+          "f_full": 1.6636381149291992,
+          "f_full_start": 2.632206916809082,
+          "stage_full": "joint_refit",
+          "f_noS": 1.7226927280426025,
+          "stage_noS": "joint_refit",
+          "seconds": 3.092909336090088
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.049393683671951294,
+          "f_full": 0.03191839158535004,
+          "f_full_start": 0.049393683671951294,
+          "stage_full": "joint_refit",
+          "f_noS": 0.03470360487699509,
+          "stage_noS": "joint_refit",
+          "seconds": 3.148574113845825
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 5.457609176635742,
+          "f_full": 4.692367076873779,
+          "f_full_start": 5.4576096534729,
+          "stage_full": "joint_refit",
+          "f_noS": 4.846879959106445,
+          "stage_noS": "joint_refit",
+          "seconds": 3.047541379928589
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.4673568308353424,
+          "f_full": 0.4357333183288574,
+          "f_full_start": 0.4673568308353424,
+          "stage_full": "joint_refit",
+          "f_noS": 0.46674492955207825,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0782530307769775
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.040201822916666664,
+          "bits": {
+            "full": 4.243760850694445,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 4.918248176574707,
+          "f_full": 4.446732997894287,
+          "f_full_start": 4.918248176574707,
+          "stage_full": "joint",
+          "f_noS": 4.941025733947754,
+          "stage_noS": "joint",
+          "seconds": 10.004018783569336
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04191758897569445,
+          "bits": {
+            "full": 4.245476616753472,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.1046600341796875,
+          "f_full": 6.305764198303223,
+          "f_full_start": 7.1046600341796875,
+          "stage_full": "joint",
+          "f_noS": 6.949529647827148,
+          "stage_noS": "joint",
+          "seconds": 63.04448175430298
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 3.6121606826782227,
+          "f_full": 2.376401901245117,
+          "f_full_start": 3.6121606826782227,
+          "stage_full": "joint_refit",
+          "f_noS": 2.556656837463379,
+          "stage_noS": "joint_refit",
+          "seconds": 3.084169864654541
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.051486536860466,
+          "f_full": 0.03914076089859009,
+          "f_full_start": 0.051486536860466,
+          "stage_full": "joint_refit",
+          "f_noS": 0.04252796992659569,
+          "stage_noS": "joint",
+          "seconds": 3.121345281600952
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 6.25760555267334,
+          "f_full": 5.4452314376831055,
+          "f_full_start": 6.25760555267334,
+          "stage_full": "joint_refit",
+          "f_noS": 5.668085098266602,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0120606422424316
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 4.293260362413194,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.7025167942047119,
+          "f_full": 0.6586188077926636,
+          "f_full_start": 0.7025167942047119,
+          "stage_full": "joint_refit",
+          "f_noS": 0.7137986421585083,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1378514766693115
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 4.243772718641493,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 5.5251874923706055,
+          "f_full": 5.071755409240723,
+          "f_full_start": 5.5251874923706055,
+          "stage_full": "joint",
+          "f_noS": 5.6059770584106445,
+          "stage_noS": "joint",
+          "seconds": 10.184585332870483
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04220920138888889,
+          "bits": {
+            "full": 4.245768229166667,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.653955459594727,
+          "f_full": 6.742926597595215,
+          "f_full_start": 7.653955459594727,
+          "stage_full": "joint",
+          "f_noS": 7.507510185241699,
+          "stage_noS": "joint",
+          "seconds": 62.80096364021301
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 3.2406704425811768,
+          "f_full": 2.27850604057312,
+          "f_full_start": 3.2406704425811768,
+          "stage_full": "joint_refit",
+          "f_noS": 2.4095988273620605,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0417277812957764
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.056894656270742416,
+          "f_full": 0.04654347896575928,
+          "f_full_start": 0.056894656270742416,
+          "stage_full": "joint_refit",
+          "f_noS": 0.050702862441539764,
+          "stage_noS": "joint",
+          "seconds": 3.1061816215515137
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.038920084635416664,
+          "bits": {
+            "full": 4.290656195746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 6.699888229370117,
+          "f_full": 5.958383560180664,
+          "f_full_start": 6.699888229370117,
+          "stage_full": "joint_refit",
+          "f_noS": 6.286861419677734,
+          "stage_noS": "joint",
+          "seconds": 3.1074559688568115
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.041524251302083336,
+          "bits": {
+            "full": 4.293260362413194,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.8044420480728149,
+          "f_full": 0.7549440264701843,
+          "f_full_start": 0.8044421076774597,
+          "stage_full": "joint_refit",
+          "f_noS": 0.8107826113700867,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0331475734710693
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 4.243772718641493,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 6.0059661865234375,
+          "f_full": 5.600607872009277,
+          "f_full_start": 6.0059661865234375,
+          "stage_full": "joint",
+          "f_noS": 6.124218463897705,
+          "stage_noS": "joint_refit",
+          "seconds": 10.171369791030884
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.042277018229166664,
+          "bits": {
+            "full": 4.245836046006945,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.870321273803711,
+          "f_full": 7.1104326248168945,
+          "f_full_start": 7.870321273803711,
+          "stage_full": "joint",
+          "f_noS": 7.889395713806152,
+          "stage_noS": "joint",
+          "seconds": 62.36689257621765
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 3.3865551948547363,
+          "f_full": 2.730097770690918,
+          "f_full_start": 3.3865551948547363,
+          "stage_full": "joint_refit",
+          "f_noS": 2.867435932159424,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0677950382232666
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.10742510855197906,
+          "f_full": 0.06572043895721436,
+          "f_full_start": 0.10742510855197906,
+          "stage_full": "joint_refit",
+          "f_noS": 0.07194605469703674,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1081929206848145
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 6.373118877410889,
+          "f_full": 5.732597827911377,
+          "f_full_start": 6.373119354248047,
+          "stage_full": "joint",
+          "f_noS": 6.013481140136719,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0973618030548096
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.042826334635416664,
+          "bits": {
+            "full": 4.294562445746528,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 1.2359685897827148,
+          "f_full": 1.1572802066802979,
+          "f_full_start": 1.2359685897827148,
+          "stage_full": "joint_refit",
+          "f_noS": 1.2877602577209473,
+          "stage_noS": "joint",
+          "seconds": 3.0876376628875732
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.040213690863715276,
+          "bits": {
+            "full": 4.243772718641493,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 6.356936931610107,
+          "f_full": 5.910906791687012,
+          "f_full_start": 6.356936931610107,
+          "stage_full": "joint",
+          "f_noS": 6.47044563293457,
+          "stage_noS": "joint_refit",
+          "seconds": 10.135345697402954
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.042277018229166664,
+          "bits": {
+            "full": 4.245836046006945,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 7.195902347564697,
+          "f_full": 6.541226387023926,
+          "f_full_start": 7.195901870727539,
+          "stage_full": "joint",
+          "f_noS": 7.426906585693359,
+          "stage_noS": "joint",
+          "seconds": 62.72274851799011
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 3.76434326171875,
+          "f_full": 3.038712501525879,
+          "f_full_start": 3.76434326171875,
+          "stage_full": "joint_refit",
+          "f_noS": 3.203792095184326,
+          "stage_noS": "joint_refit",
+          "seconds": 3.153432846069336
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 0.13790154457092285,
+          "f_full": 0.06882917881011963,
+          "f_full_start": 0.13790154457092285,
+          "stage_full": "joint_refit",
+          "f_noS": 0.07652340829372406,
+          "stage_noS": "joint_refit",
+          "seconds": 3.087184429168701
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.04022216796875,
+          "bits": {
+            "full": 4.291958279079861,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 5.422210693359375,
+          "f_full": 4.988740921020508,
+          "f_full_start": 5.422211170196533,
+          "stage_full": "joint",
+          "f_noS": 5.347378730773926,
+          "stage_noS": "joint_refit",
+          "seconds": 3.1196184158325195
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "bits_S": 0.045430501302083336,
+          "bits": {
+            "full": 4.297166612413194,
+            "noS": 4.293402777777778
+          },
+          "f_tube": 1.4368910789489746,
+          "f_full": 1.3595917224884033,
+          "f_full_start": 1.4368910789489746,
+          "stage_full": "joint",
+          "f_noS": 1.4640612602233887,
+          "stage_noS": "joint_refit",
+          "seconds": 3.0304200649261475
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04018402099609375,
+          "bits": {
+            "full": 4.243743048773871,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 5.7593793869018555,
+          "f_full": 5.356675148010254,
+          "f_full_start": 5.7593793869018555,
+          "stage_full": "joint",
+          "f_noS": 6.049251556396484,
+          "stage_noS": "joint",
+          "seconds": 10.166770458221436
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "bits_S": 0.04214816623263889,
+          "bits": {
+            "full": 4.245707194010417,
+            "noS": 4.245225694444445
+          },
+          "f_tube": 6.4875264167785645,
+          "f_full": 5.849643707275391,
+          "f_full_start": 6.487525939941406,
+          "stage_full": "joint",
+          "f_noS": 6.711399078369141,
+          "stage_noS": "joint",
+          "seconds": 62.399144649505615
+        }
+      ]
+    }
+  }
+}

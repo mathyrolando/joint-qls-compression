@@ -23,7 +23,7 @@ bl matriz         Qa     bL     tL     bS     tS    bLS    tLS  rangoL          
 [OK] bloque 11 en 61.4s
 
 Δbits ponderado por parámetros: Qa +0.002 | tL +0.068 | tS +0.056 | tLS +0.074 | bcd Q+L -0.007 | bcd Q+S +0.012 | bcd Q+L+S -0.020
-[OK] Resultados en ./experiments/43_quantized_oats_qslr_bipartite/results/tube_r16.json
+[OK] Resultados en experiments/43_quantized_oats_qslr_bipartite/results/tube_r16.json
 === r=8
 bl matriz         Qa     bL     tL     bS     tS    bLS    tLS  rangoL          modelo
 0  k_proj     +0.002 +0.262 +0.267 +0.207 +0.206 +0.258 +0.357   0.831    28.9    20.5
@@ -49,7 +49,7 @@ bl matriz         Qa     bL     tL     bS     tS    bLS    tLS  rangoL          
 [OK] bloque 11 en 62.8s
 
 Δbits ponderado por parámetros: Qa +0.002 | tL +0.052 | tS +0.056 | tLS +0.072 | bcd Q+L -0.007 | bcd Q+S +0.012 | bcd Q+L+S -0.020
-[OK] Resultados en ./experiments/43_quantized_oats_qslr_bipartite/results/tube_r8.json
+[OK] Resultados en experiments/43_quantized_oats_qslr_bipartite/results/tube_r8.json
 === r=4
 bl matriz         Qa     bL     tL     bS     tS    bLS    tLS  rangoL          modelo
 0  k_proj     +0.002 +0.262 +0.157 +0.207 +0.206 +0.258 +0.293   0.902    38.5    27.5
@@ -75,4 +75,4 @@ bl matriz         Qa     bL     tL     bS     tS    bLS    tLS  rangoL          
 [OK] bloque 11 en 62.3s
 
 Δbits ponderado por parámetros: Qa +0.002 | tL +0.037 | tS +0.056 | tLS +0.067 | bcd Q+L -0.007 | bcd Q+S +0.012 | bcd Q+L+S -0.020
-[OK] Resultados en ./experiments/43_quantized_oats_qslr_bipartite/results/tube_r4.json
+[OK] Resultados en experiments/43_quantized_oats_qslr_bipartite/results/tube_r4.json

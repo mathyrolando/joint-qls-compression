@@ -1,0 +1,783 @@
+CUDA extension not installed.
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 45878.84it/s]
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 44044.66it/s]
+[best] cascada: bits 2.7607, KL val 0.1868 (referencia previa None)  335 s
+[] ADMM recon: 6.5797e+04
+[] ADMM recon: 6.5797e+04
+[] ADMM recon: 3.7346e+02
+[] ADMM recon: 3.7346e+02
+[] ADMM recon: 3.7418e+03
+[] ADMM recon: 3.7418e+03
+[best] control a = 0: {'0.self_attn.k_proj': 0.0, '5.fc2': 0.0, '11.fc2': 0.0}
+[best] por matriz best / ADMM-H: mediana 0.746, mejor en 72 de 72, por bits {'2': 0.7299202192169097, '3': 0.8726816461007068, '4': 0.6840363359708788, '5': 0.5550797134730227}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 47121.64it/s]
+Traceback (most recent call last):
+  File "viab_best.py", line 265, in <module>
+    main()
+  File "viab_best.py", line 179, in main
+    R = [r_of(make(si)) for si in range(40)]
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "viab_best.py", line 179, in <listcomp>
+    R = [r_of(make(si)) for si in range(40)]
+         ^^^^^^^^^^^^^^
+  File "viab_best.py", line 174, in r_of
+    _, dz = jvp(lambda ps: functional_call(model, ps, (sq.b,), {"use_cache": False}).logits.float(),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/_functorch/eager_transforms.py", line 1042, in jvp
+    return _jvp_with_argnums(
+           ^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/_functorch/eager_transforms.py", line 1101, in _jvp_with_argnums
+    result_duals = func(*duals)
+                   ^^^^^^^^^^^^
+  File "viab_best.py", line 174, in <lambda>
+    _, dz = jvp(lambda ps: functional_call(model, ps, (sq.b,), {"use_cache": False}).logits.float(),
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/_functorch/functional_call.py", line 153, in functional_call
+    return nn.utils.stateless._functional_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/utils/stateless.py", line 282, in _functional_call
+    return module(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/models/opt/modeling_opt.py", line 499, in forward
+    outputs: BaseModelOutputWithPast = self.model.decoder(
+                                       ^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/utils/output_capturing.py", line 286, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/models/opt/modeling_opt.py", line 378, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/modeling_layers.py", line 109, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/models/opt/modeling_opt.py", line 218, in forward
+    hidden_states, _ = self.self_attn(
+                       ^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/models/opt/modeling_opt.py", line 167, in forward
+    attn_output, attn_weights = attention_interface(
+                                ^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py", line 158, in sdpa_attention_forward
+    attn_output = torch.nn.functional.scaled_dot_product_attention(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NotImplementedError: Trying to use forward AD with _scaled_dot_product_efficient_attention that does not support it because it has not been implemented yet.
+Please file an issue to PyTorch at https://github.com/pytorch/pytorch/issues/new?template=feature-request.yml so that we can prioritize its implementation or submit a PR adding the implementation to derivatives.yaml
+CUDA extension not installed.
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 47340.32it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 43857.64it/s]
+[best] cascada: bits 2.7607, KL val 0.1868 (referencia previa None)  389 s
+[] ADMM recon: 6.5797e+04
+[] ADMM recon: 6.5797e+04
+[] ADMM recon: 3.7346e+02
+[] ADMM recon: 3.7346e+02
+[] ADMM recon: 3.7418e+03
+[] ADMM recon: 3.7418e+03
+[best] control a = 0: {'0.self_attn.k_proj': 0.0, '5.fc2': 0.0, '11.fc2': 0.0}
+[best] por matriz best / ADMM-H: mediana 0.746, mejor en 72 de 72, por bits {'2': 0.7299202192169097, '3': 0.8726816461007068, '4': 0.6840363359708788, '5': 0.5550797134730227}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 49280.01it/s]
+[best] daño base: ajuste 0.19247, no vista 0.19732
+[] ADMM recon: 6.4752e+04
+[] ADMM recon: 6.4752e+04
+[best] 1/72 0.self_attn.k_proj: a 1.33e+04, paso 0.018, Delta -9.46e-03 (sí)  757 s
+[] ADMM recon: 4.1807e+02
+[] ADMM recon: 4.1807e+02
+[best] 2/72 0.self_attn.v_proj: a 354, paso 0.022, Delta -1.18e-02 (sí)  950 s
+[] ADMM recon: 2.0128e+04
+[] ADMM recon: 2.0128e+04
+[best] 3/72 0.self_attn.q_proj: a 4.15e+03, paso 0.008, Delta -5.69e-03 (sí)  1146 s
+[] ADMM recon: 3.1735e+01
+[] ADMM recon: 3.1735e+01
+[best] 4/72 0.self_attn.out_proj: a 25.6, paso 0.099, Delta -1.53e-02 (sí)  1339 s
+[] ADMM recon: 2.3783e+03
+[] ADMM recon: 2.3783e+03
+[best] 5/72 0.fc1: a 26.1, paso 0.002, Delta -6.99e-03 (sí)  1536 s
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4833e+02
+[-pairswap] round 1: flips=757, recon=1.4812e+02, time=0.1s
+[-pairswap] round 2: flips=332, recon=1.4809e+02, time=0.2s
+[-pairswap] round 3: flips=255, recon=1.4807e+02, time=0.2s
+[-pairswap] round 4: flips=407, recon=1.4805e+02, time=0.3s
+[-pairswap] round 5: flips=252, recon=1.4803e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4803e+02, total_flips=2003, time=0.4s
+[] ADMM recon: 1.4803e+02
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4833e+02
+[-pairswap] round 1: flips=757, recon=1.4815e+02, time=0.1s
+[-pairswap] round 2: flips=305, recon=1.4811e+02, time=0.2s
+[-pairswap] round 3: flips=332, recon=1.4808e+02, time=0.2s
+[-pairswap] round 4: flips=206, recon=1.4806e+02, time=0.3s
+[-pairswap] round 5: flips=192, recon=1.4804e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4804e+02, total_flips=1792, time=0.4s
+[] ADMM recon: 1.4804e+02
+[best] 6/72 0.fc2: a 13.3, paso 0.018, Delta -8.03e-03 (sí)  1787 s
+[] ADMM recon: 3.0188e+04
+[] ADMM recon: 3.0188e+04
+[best] 7/72 1.self_attn.k_proj: a 1.33e+05, paso 0.096, Delta -8.07e-03 (sí)  1974 s
+[] ADMM recon: 1.6094e+02
+[] ADMM recon: 1.6094e+02
+[best] 8/72 1.self_attn.v_proj: a 2.47e+03, paso 0.106, Delta -1.52e-02 (sí)  2158 s
+[] ADMM recon: 3.3085e+04
+[] ADMM recon: 3.3085e+04
+[best] 9/72 1.self_attn.q_proj: a 9.38e+04, paso 0.073, Delta -5.54e-03 (sí)  2345 s
+[] ADMM recon: 2.9568e+01
+[] ADMM recon: 2.9568e+01
+[best] 10/72 1.self_attn.out_proj: a 40.9, paso 0.111, Delta -4.60e-03 (sí)  2528 s
+[] ADMM recon: 4.6281e+03
+[] ADMM recon: 4.6281e+03
+[best] 11/72 1.fc1: a 452, paso 0.004, Delta -2.02e-03 (sí)  2715 s
+[] ADMM recon: 1.7048e+02
+[] ADMM recon: 1.7048e+02
+[best] 12/72 1.fc2: a 54.8, paso 0.065, Delta -9.13e-03 (sí)  2932 s
+[] ADMM recon: 8.6317e+03
+[] ADMM recon: 8.6317e+03
+[best] 13/72 2.self_attn.k_proj: a 1.71e+04, paso 0.012, Delta -1.39e-03 (sí)  3109 s
+[] ADMM recon: 5.5483e+00
+[] ADMM recon: 5.5483e+00
+[best] 14/72 2.self_attn.v_proj: a 153, paso 0.013, Delta -1.31e-03 (sí)  3284 s
+[] ADMM recon: 1.3203e+04
+[] ADMM recon: 1.3203e+04
+[best] 15/72 2.self_attn.q_proj: a 5.08e+04, paso 0.022, Delta -1.92e-03 (sí)  3461 s
+[] ADMM recon: 3.8567e+01
+[] ADMM recon: 3.8567e+01
+[best] 16/72 2.self_attn.out_proj: a 129, paso 0.115, Delta -5.27e-03 (sí)  3635 s
+[] Condition number 5.52e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.3598e+03
+[-pairswap] round 1: flips=336, recon=4.3569e+03, time=0.0s
+[-pairswap] round 2: flips=340, recon=4.3550e+03, time=0.1s
+[-pairswap] round 3: flips=142, recon=4.3543e+03, time=0.1s
+[-pairswap] round 4: flips=136, recon=4.3536e+03, time=0.1s
+[-pairswap] round 5: flips=1342, recon=4.3499e+03, time=0.1s
+[-pairswap] FINAL: recon=4.3499e+03, total_flips=2296, time=0.1s
+[] ADMM recon: 4.3499e+03
+[] Condition number 5.52e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.3598e+03
+[-pairswap] round 1: flips=321, recon=4.3571e+03, time=0.0s
+[-pairswap] round 2: flips=227, recon=4.3556e+03, time=0.1s
+[-pairswap] round 3: flips=186, recon=4.3546e+03, time=0.1s
+[-pairswap] round 4: flips=96, recon=4.3539e+03, time=0.1s
+[-pairswap] round 5: flips=45, recon=4.3535e+03, time=0.1s
+[-pairswap] FINAL: recon=4.3535e+03, total_flips=875, time=0.1s
+[] ADMM recon: 4.3535e+03
+[best] 17/72 2.fc1: a 244, paso 0.002, Delta -5.37e-04 (sí)  3814 s
+[] Condition number 1.65e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7652e+02
+[-pairswap] round 1: flips=9860, recon=1.7642e+02, time=0.1s
+[-pairswap] round 2: flips=8644, recon=1.7634e+02, time=0.2s
+[-pairswap] round 3: flips=7021, recon=1.7627e+02, time=0.2s
+[-pairswap] round 4: flips=7209, recon=1.7621e+02, time=0.3s
+[-pairswap] round 5: flips=6015, recon=1.7616e+02, time=0.4s
+[-pairswap] FINAL: recon=1.7616e+02, total_flips=38749, time=0.4s
+[] ADMM recon: 1.7616e+02
+[] Condition number 1.65e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7652e+02
+[-pairswap] round 1: flips=10305, recon=1.7641e+02, time=0.1s
+[-pairswap] round 2: flips=8830, recon=1.7632e+02, time=0.2s
+[-pairswap] round 3: flips=7747, recon=1.7625e+02, time=0.2s
+[-pairswap] round 4: flips=8026, recon=1.7619e+02, time=0.3s
+[-pairswap] round 5: flips=6576, recon=1.7614e+02, time=0.4s
+[-pairswap] FINAL: recon=1.7614e+02, total_flips=41484, time=0.4s
+[] ADMM recon: 1.7614e+02
+[best] 18/72 2.fc2: a 46.6, paso 0.048, Delta -3.65e-03 (sí)  4030 s
+[] ADMM recon: 6.3757e+03
+[] ADMM recon: 6.3757e+03
+[best] 19/72 3.self_attn.k_proj: a 4.03e+04, paso 0.027, Delta -1.65e-03 (sí)  4197 s
+[] ADMM recon: 3.4286e+00
+[] ADMM recon: 3.4286e+00
+[best] 20/72 3.self_attn.v_proj: a 274, paso 0.030, Delta -2.23e-03 (sí)  4363 s
+[] ADMM recon: 1.2663e+04
+[] ADMM recon: 1.2663e+04
+[best] 21/72 3.self_attn.q_proj: a 3.53e+04, paso 0.014, Delta -1.13e-03 (sí)  4530 s
+[] ADMM recon: 4.7637e+01
+[] ADMM recon: 4.7637e+01
+[best] 22/72 3.self_attn.out_proj: a 169, paso 0.082, Delta -3.47e-03 (sí)  4695 s
+[] Condition number 5.36e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2786e+04
+[-pairswap] round 1: flips=249, recon=1.2781e+04, time=0.0s
+[-pairswap] round 2: flips=274, recon=1.2777e+04, time=0.1s
+[-pairswap] round 3: flips=179, recon=1.2774e+04, time=0.1s
+[-pairswap] round 4: flips=126, recon=1.2773e+04, time=0.1s
+[-pairswap] round 5: flips=885, recon=1.2769e+04, time=0.1s
+[-pairswap] FINAL: recon=1.2769e+04, total_flips=1713, time=0.1s
+[] ADMM recon: 1.2769e+04
+[] Condition number 5.36e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2786e+04
+[-pairswap] round 1: flips=316, recon=1.2780e+04, time=0.0s
+[-pairswap] round 2: flips=204, recon=1.2777e+04, time=0.1s
+[-pairswap] round 3: flips=123, recon=1.2776e+04, time=0.1s
+[-pairswap] round 4: flips=158, recon=1.2774e+04, time=0.1s
+[-pairswap] round 5: flips=117, recon=1.2772e+04, time=0.1s
+[-pairswap] FINAL: recon=1.2772e+04, total_flips=918, time=0.1s
+[] ADMM recon: 1.2772e+04
+[best] 23/72 3.fc1: a 1.61e+03, paso 0.008, Delta -5.60e-04 (sí)  4865 s
+[] Condition number 5.94e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.1624e+01
+[-pairswap] round 1: flips=10785, recon=9.1586e+01, time=0.1s
+[-pairswap] round 2: flips=9526, recon=9.1556e+01, time=0.2s
+[-pairswap] round 3: flips=9071, recon=9.1533e+01, time=0.2s
+[-pairswap] round 4: flips=6774, recon=9.1515e+01, time=0.3s
+[-pairswap] round 5: flips=5489, recon=9.1500e+01, time=0.4s
+[-pairswap] FINAL: recon=9.1500e+01, total_flips=41645, time=0.4s
+[] ADMM recon: 9.1500e+01
+[] Condition number 5.94e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.1624e+01
+[-pairswap] round 1: flips=12422, recon=9.1586e+01, time=0.1s
+[-pairswap] round 2: flips=8882, recon=9.1555e+01, time=0.2s
+[-pairswap] round 3: flips=7376, recon=9.1531e+01, time=0.2s
+[-pairswap] round 4: flips=7052, recon=9.1513e+01, time=0.3s
+[-pairswap] round 5: flips=5502, recon=9.1499e+01, time=0.4s
+[-pairswap] FINAL: recon=9.1499e+01, total_flips=41234, time=0.4s
+[] ADMM recon: 9.1499e+01
+[best] 24/72 3.fc2: a 56.6, paso 0.076, Delta -2.59e-03 (sí)  5066 s
+[] ADMM recon: 1.4809e+04
+[] ADMM recon: 1.4809e+04
+[best] 25/72 4.self_attn.k_proj: a 4.93e+04, paso 0.020, Delta -1.02e-03 (sí)  5225 s
+[] ADMM recon: 6.8122e+00
+[] ADMM recon: 6.8122e+00
+[best] 26/72 4.self_attn.v_proj: a 501, paso 0.014, Delta -1.35e-03 (sí)  5380 s
+[] ADMM recon: 1.8464e+04
+[] ADMM recon: 1.8464e+04
+[best] 27/72 4.self_attn.q_proj: a 3.89e+04, paso 0.010, Delta -4.65e-04 (sí)  5538 s
+[] ADMM recon: 7.2383e+01
+[] ADMM recon: 7.2383e+01
+[best] 28/72 4.self_attn.out_proj: a 103, paso 0.031, Delta -8.84e-04 (sí)  5694 s
+[] Condition number 5.23e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2283e+04
+[-pairswap] round 1: flips=317, recon=2.2274e+04, time=0.0s
+[-pairswap] round 2: flips=123, recon=2.2271e+04, time=0.1s
+[-pairswap] round 3: flips=76, recon=2.2269e+04, time=0.1s
+[-pairswap] round 4: flips=79, recon=2.2268e+04, time=0.1s
+[-pairswap] round 5: flips=686, recon=2.2259e+04, time=0.1s
+[-pairswap] FINAL: recon=2.2259e+04, total_flips=1281, time=0.1s
+[] ADMM recon: 2.2259e+04
+[] Condition number 5.23e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2283e+04
+[-pairswap] round 1: flips=196, recon=2.2276e+04, time=0.0s
+[-pairswap] round 2: flips=165, recon=2.2272e+04, time=0.1s
+[-pairswap] round 3: flips=88, recon=2.2270e+04, time=0.1s
+[-pairswap] round 4: flips=105, recon=2.2268e+04, time=0.1s
+[-pairswap] round 5: flips=44, recon=2.2267e+04, time=0.1s
+[-pairswap] FINAL: recon=2.2267e+04, total_flips=598, time=0.1s
+[] ADMM recon: 2.2267e+04
+[best] 29/72 4.fc1: a 1.25e+03, paso 0.005, Delta 1.53e-03 (no)  5854 s
+[] Condition number 1.15e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2824e+02
+[-pairswap] round 1: flips=8894, recon=2.2814e+02, time=0.1s
+[-pairswap] round 2: flips=9992, recon=2.2806e+02, time=0.2s
+[-pairswap] round 3: flips=8609, recon=2.2799e+02, time=0.2s
+[-pairswap] round 4: flips=8445, recon=2.2791e+02, time=0.3s
+[-pairswap] round 5: flips=6975, recon=2.2786e+02, time=0.4s
+[-pairswap] FINAL: recon=2.2786e+02, total_flips=42915, time=0.4s
+[] ADMM recon: 2.2786e+02
+[] Condition number 1.15e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2824e+02
+[-pairswap] round 1: flips=9300, recon=2.2815e+02, time=0.1s
+[-pairswap] round 2: flips=8644, recon=2.2807e+02, time=0.2s
+[-pairswap] round 3: flips=7998, recon=2.2799e+02, time=0.2s
+[-pairswap] round 4: flips=8749, recon=2.2792e+02, time=0.3s
+[-pairswap] round 5: flips=7538, recon=2.2786e+02, time=0.4s
+[-pairswap] FINAL: recon=2.2786e+02, total_flips=42229, time=0.4s
+[] ADMM recon: 2.2786e+02
+[best] 30/72 4.fc2: a 41.5, paso 0.029, Delta -9.18e-04 (sí)  6054 s
+[] ADMM recon: 1.4171e+04
+[] ADMM recon: 1.4171e+04
+[best] 31/72 5.self_attn.k_proj: a 4.13e+04, paso 0.014, Delta -7.05e-04 (sí)  6203 s
+[] ADMM recon: 1.0104e+01
+[] ADMM recon: 1.0104e+01
+[best] 32/72 5.self_attn.v_proj: a 593, paso 0.024, Delta -1.72e-03 (sí)  6349 s
+[] ADMM recon: 1.0926e+05
+[] ADMM recon: 1.0926e+05
+[best] 33/72 5.self_attn.q_proj: a 1.25e+05, paso 0.024, Delta -6.30e-04 (sí)  6498 s
+[] ADMM recon: 1.2009e+02
+[] ADMM recon: 1.2009e+02
+[best] 34/72 5.self_attn.out_proj: a 307, paso 0.054, Delta -1.78e-03 (sí)  6643 s
+[] ADMM recon: 2.2205e+04
+[] ADMM recon: 2.2205e+04
+[best] 35/72 5.fc1: a 1.9e+03, paso 0.009, Delta 1.32e-03 (no)  6792 s
+[] ADMM recon: 5.4309e+02
+[] ADMM recon: 5.4309e+02
+[best] 36/72 5.fc2: a 53.4, paso 0.018, Delta -6.02e-04 (sí)  6972 s
+[] ADMM recon: 2.0792e+04
+[] ADMM recon: 2.0792e+04
+[best] 37/72 6.self_attn.k_proj: a 9.28e+04, paso 0.025, Delta -1.04e-03 (sí)  7111 s
+[] ADMM recon: 1.1756e+01
+[] ADMM recon: 1.1756e+01
+[best] 38/72 6.self_attn.v_proj: a 1.17e+03, paso 0.023, Delta -1.91e-03 (sí)  7248 s
+[] ADMM recon: 1.1057e+05
+[] ADMM recon: 1.1057e+05
+[best] 39/72 6.self_attn.q_proj: a 4.83e+04, paso 0.009, Delta 2.09e-04 (no)  7387 s
+[] ADMM recon: 1.7537e+02
+[] ADMM recon: 1.7537e+02
+[best] 40/72 6.self_attn.out_proj: a 209, paso 0.033, Delta -1.02e-03 (sí)  7523 s
+[] ADMM recon: 4.9292e+03
+[] ADMM recon: 4.9292e+03
+[best] 41/72 6.fc1: a 555, paso 0.002, Delta 1.11e-03 (no)  7663 s
+[] ADMM recon: 5.1063e+02
+[] ADMM recon: 5.1063e+02
+[best] 42/72 6.fc2: a 89.8, paso 0.018, Delta 2.14e-04 (no)  7834 s
+[] ADMM recon: 3.1265e+04
+[] ADMM recon: 3.1265e+04
+[best] 43/72 7.self_attn.k_proj: a 1.95e+04, paso 0.005, Delta 9.14e-06 (no)  7964 s
+[] ADMM recon: 2.5964e+01
+[] ADMM recon: 2.5964e+01
+[best] 44/72 7.self_attn.v_proj: a 1.18e+03, paso 0.011, Delta -1.04e-03 (sí)  8092 s
+[] ADMM recon: 2.8485e+04
+[] ADMM recon: 2.8485e+04
+[best] 45/72 7.self_attn.q_proj: a 3.11e+04, paso 0.006, Delta -1.36e-04 (sí)  8222 s
+[] ADMM recon: 5.4158e+01
+[] ADMM recon: 5.4158e+01
+[best] 46/72 7.self_attn.out_proj: a 411, paso 0.038, Delta -1.57e-03 (sí)  8348 s
+[] ADMM recon: 6.5339e+03
+[] ADMM recon: 6.5339e+03
+[best] 47/72 7.fc1: a 746, paso 0.003, Delta 2.42e-04 (no)  8479 s
+[] ADMM recon: 6.4245e+02
+[] ADMM recon: 6.4245e+02
+[best] 48/72 7.fc2: a 61.4, paso 0.011, Delta 3.93e-04 (no)  8640 s
+[] ADMM recon: 3.6437e+04
+[] ADMM recon: 3.6437e+04
+[best] 49/72 8.self_attn.k_proj: a 1.35e+04, paso 0.005, Delta -3.44e-04 (sí)  8761 s
+[] ADMM recon: 2.6611e+01
+[] ADMM recon: 2.6611e+01
+[best] 50/72 8.self_attn.v_proj: a 1.06e+03, paso 0.007, Delta -6.77e-04 (sí)  8879 s
+[] ADMM recon: 3.1662e+04
+[] ADMM recon: 3.1662e+04
+[best] 51/72 8.self_attn.q_proj: a 1.82e+05, paso 0.024, Delta -1.19e-03 (sí)  8999 s
+[] ADMM recon: 3.8294e+02
+[] ADMM recon: 3.8294e+02
+[best] 52/72 8.self_attn.out_proj: a 274, paso 0.016, Delta 4.67e-04 (no)  9117 s
+[] ADMM recon: 3.9386e+04
+[] ADMM recon: 3.9386e+04
+[best] 53/72 8.fc1: a 1.33e+03, paso 0.003, Delta 3.29e-03 (no)  9238 s
+[] ADMM recon: 9.0127e+02
+[] ADMM recon: 9.0127e+02
+[best] 54/72 8.fc2: a 210, paso 0.021, Delta -3.01e-05 (sí)  9390 s
+[] ADMM recon: 3.0678e+04
+[] ADMM recon: 3.0678e+04
+[best] 55/72 9.self_attn.k_proj: a 1.07e+04, paso 0.004, Delta -4.42e-04 (sí)  9501 s
+[] ADMM recon: 8.1698e+01
+[] ADMM recon: 8.1698e+01
+[best] 56/72 9.self_attn.v_proj: a 1.2e+03, paso 0.007, Delta -5.70e-04 (sí)  9610 s
+[] ADMM recon: 3.2229e+04
+[] ADMM recon: 3.2229e+04
+[best] 57/72 9.self_attn.q_proj: a 8.62e+04, paso 0.012, Delta -4.62e-04 (sí)  9721 s
+[] ADMM recon: 1.5115e+02
+[] ADMM recon: 1.5115e+02
+[best] 58/72 9.self_attn.out_proj: a 675, paso 0.023, Delta -8.99e-04 (sí)  9828 s
+[] ADMM recon: 4.8620e+04
+[] ADMM recon: 4.8620e+04
+[best] 59/72 9.fc1: a 1.07e+04, paso 0.015, Delta 2.17e-04 (no)  9940 s
+[] ADMM recon: 1.3147e+03
+[] ADMM recon: 1.3147e+03
+[best] 60/72 9.fc2: a 363, paso 0.023, Delta -7.47e-04 (sí)  10082 s
+[] ADMM recon: 1.8419e+04
+[] ADMM recon: 1.8419e+04
+[best] 61/72 10.self_attn.k_proj: a 5.95e+04, paso 0.014, Delta -5.86e-04 (sí)  10183 s
+[] ADMM recon: 3.5128e+01
+[] ADMM recon: 3.5128e+01
+[best] 62/72 10.self_attn.v_proj: a 6.58e+03, paso 0.041, Delta -2.52e-03 (sí)  10283 s
+[] ADMM recon: 1.2393e+05
+[] ADMM recon: 1.2393e+05
+[best] 63/72 10.self_attn.q_proj: a 9.95e+04, paso 0.016, Delta -1.99e-04 (sí)  10384 s
+[] ADMM recon: 8.0317e+02
+[] ADMM recon: 8.0317e+02
+[best] 64/72 10.self_attn.out_proj: a 796, paso 0.021, Delta 1.08e-04 (no)  10483 s
+[] ADMM recon: 5.9798e+04
+[] ADMM recon: 5.9798e+04
+[best] 65/72 10.fc1: a 4.05e+03, paso 0.005, Delta 3.04e-03 (no)  10585 s
+[] ADMM recon: 2.9260e+03
+[] ADMM recon: 2.9260e+03
+[best] 66/72 10.fc2: a 299, paso 0.012, Delta 1.16e-03 (no)  10719 s
+[] ADMM recon: 1.4489e+05
+[] ADMM recon: 1.4489e+05
+[best] 67/72 11.self_attn.k_proj: a 9.07e+03, paso 0.003, Delta 7.13e-04 (no)  10812 s
+[] ADMM recon: 1.6025e+02
+[] ADMM recon: 1.6025e+02
+[best] 68/72 11.self_attn.v_proj: a 828, paso 0.003, Delta -2.60e-04 (sí)  10902 s
+[] ADMM recon: 1.0235e+05
+[] ADMM recon: 1.0235e+05
+[best] 69/72 11.self_attn.q_proj: a 1.12e+05, paso 0.015, Delta 1.45e-04 (no)  10994 s
+[] ADMM recon: 1.3902e+03
+[] ADMM recon: 1.3902e+03
+[best] 70/72 11.self_attn.out_proj: a 1.78e+03, paso 0.023, Delta 1.69e-04 (no)  11083 s
+[] ADMM recon: 1.6189e+04
+[] ADMM recon: 1.6189e+04
+[best] 71/72 11.fc1: a 3.4e+03, paso 0.004, Delta 9.43e-04 (no)  11175 s
+[] ADMM recon: 3.7284e+03
+[] ADMM recon: 3.7284e+03
+[best] 72/72 11.fc2: a 1.27e+03, paso 0.036, Delta -1.05e-03 (sí)  11299 s
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 44207.26it/s]
+[best] KL val 0.1868 -> 0.1591 (-14.8%), daño no vista 0.19732 -> 0.13896
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 39744.01it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=16, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 6.5466e+04
+[] ADMM recon: 4.1326e+02
+[] ADMM recon: 2.0290e+04
+[] ADMM recon: 3.0410e+01
+[] ADMM recon: 2.3911e+03
+[] Condition number 1.23e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4095e+02
+[-pairswap] round 1: flips=747, recon=1.4072e+02, time=0.1s
+[-pairswap] round 2: flips=357, recon=1.4068e+02, time=0.2s
+[-pairswap] round 3: flips=266, recon=1.4066e+02, time=0.2s
+[-pairswap] round 4: flips=393, recon=1.4064e+02, time=0.3s
+[-pairswap] round 5: flips=211, recon=1.4062e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4062e+02, total_flips=1974, time=0.4s
+[] ADMM recon: 1.4062e+02
+[] ADMM recon: 2.9729e+04
+[] ADMM recon: 1.5998e+02
+[] ADMM recon: 3.3071e+04
+[] ADMM recon: 3.0914e+01
+[] ADMM recon: 4.6027e+03
+[] ADMM recon: 1.7227e+02
+[] ADMM recon: 8.6261e+03
+[] ADMM recon: 5.6751e+00
+[] ADMM recon: 1.3377e+04
+[] ADMM recon: 3.7230e+01
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.4280e+03
+[-pairswap] round 1: flips=513, recon=4.4243e+03, time=0.0s
+[-pairswap] round 2: flips=95, recon=4.4235e+03, time=0.1s
+[-pairswap] round 3: flips=91, recon=4.4229e+03, time=0.1s
+[-pairswap] round 4: flips=136, recon=4.4221e+03, time=0.1s
+[-pairswap] round 5: flips=77, recon=4.4214e+03, time=0.1s
+[-pairswap] FINAL: recon=4.4214e+03, total_flips=912, time=0.1s
+[] ADMM recon: 4.4214e+03
+[] Condition number 1.81e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3180e+02
+[-pairswap] round 1: flips=10407, recon=1.3173e+02, time=0.1s
+[-pairswap] round 2: flips=8665, recon=1.3168e+02, time=0.2s
+[-pairswap] round 3: flips=6844, recon=1.3164e+02, time=0.2s
+[-pairswap] round 4: flips=5610, recon=1.3160e+02, time=0.3s
+[-pairswap] round 5: flips=5850, recon=1.3157e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3157e+02, total_flips=37376, time=0.4s
+[] ADMM recon: 1.3157e+02
+[] ADMM recon: 6.4986e+03
+[] ADMM recon: 3.5781e+00
+[] ADMM recon: 1.2955e+04
+[] ADMM recon: 4.5830e+01
+[] ADMM recon: 1.4694e+04
+[] Condition number 8.03e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.7512e+01
+[-pairswap] round 1: flips=10946, recon=9.7471e+01, time=0.1s
+[-pairswap] round 2: flips=10540, recon=9.7441e+01, time=0.2s
+[-pairswap] round 3: flips=6833, recon=9.7419e+01, time=0.2s
+[-pairswap] round 4: flips=6045, recon=9.7400e+01, time=0.3s
+[-pairswap] round 5: flips=4021, recon=9.7387e+01, time=0.4s
+[-pairswap] FINAL: recon=9.7387e+01, total_flips=38385, time=0.4s
+[] ADMM recon: 9.7387e+01
+[] ADMM recon: 1.4613e+04
+[] ADMM recon: 6.8673e+00
+[] ADMM recon: 1.8884e+04
+[] ADMM recon: 6.9888e+01
+[] ADMM recon: 2.5854e+04
+[] Condition number 1.10e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.4257e+02
+[-pairswap] round 1: flips=8979, recon=2.4247e+02, time=0.1s
+[-pairswap] round 2: flips=9960, recon=2.4238e+02, time=0.2s
+[-pairswap] round 3: flips=6535, recon=2.4231e+02, time=0.2s
+[-pairswap] round 4: flips=7507, recon=2.4225e+02, time=0.3s
+[-pairswap] round 5: flips=7716, recon=2.4220e+02, time=0.4s
+[-pairswap] FINAL: recon=2.4220e+02, total_flips=40697, time=0.4s
+[] ADMM recon: 2.4220e+02
+[] ADMM recon: 1.4885e+04
+[] ADMM recon: 1.0203e+01
+[] ADMM recon: 1.1193e+05
+[] ADMM recon: 1.1447e+02
+[] ADMM recon: 2.2980e+04
+[] ADMM recon: 5.5969e+02
+[] ADMM recon: 1.9754e+04
+[] ADMM recon: 1.1673e+01
+[] ADMM recon: 1.1633e+05
+[] ADMM recon: 1.6819e+02
+[] ADMM recon: 5.1138e+03
+[] ADMM recon: 4.9668e+02
+[] ADMM recon: 2.9997e+04
+[] ADMM recon: 2.5471e+01
+[] ADMM recon: 2.9827e+04
+[] ADMM recon: 5.0155e+01
+[] ADMM recon: 6.7615e+03
+[] ADMM recon: 6.2668e+02
+[] ADMM recon: 3.5980e+04
+[] ADMM recon: 2.5669e+01
+[] ADMM recon: 3.2627e+04
+[] ADMM recon: 3.6138e+02
+[] ADMM recon: 4.0834e+04
+[] ADMM recon: 9.7767e+02
+[] ADMM recon: 2.9488e+04
+[] ADMM recon: 8.3090e+01
+[] ADMM recon: 3.3316e+04
+[] ADMM recon: 1.4015e+02
+[] ADMM recon: 5.0498e+04
+[] ADMM recon: 1.2592e+03
+[] ADMM recon: 1.8567e+04
+[] ADMM recon: 3.5672e+01
+[] ADMM recon: 1.2154e+05
+[] ADMM recon: 7.6099e+02
+[] ADMM recon: 6.2008e+04
+[] ADMM recon: 2.0336e+03
+[] ADMM recon: 1.4458e+05
+[] ADMM recon: 1.6809e+02
+[] ADMM recon: 1.0533e+05
+[] ADMM recon: 1.4389e+03
+[] ADMM recon: 1.6839e+04
+[] ADMM recon: 3.7525e+03
+[ref] cascada: bits 2.7607, KL val 0.2212 (referencia previa 0.2212)  11856 s
+[] ADMM recon: 6.5466e+04
+[] ADMM recon: 5.5969e+02
+[] ADMM recon: 3.7525e+03
+[ref] control a = 0: {'0.self_attn.k_proj': 0.0, '5.fc2': 0.0, '11.fc2': 0.0}
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 39866.73it/s]
+[ref] daño base: ajuste 0.22168, no vista 0.22528
+[] ADMM recon: 6.5336e+04
+[ref] 1/72 0.self_attn.k_proj: a 1.52e+04, paso 0.016, Delta -5.66e-03 (sí)  12175 s
+[] ADMM recon: 4.1516e+02
+[ref] 2/72 0.self_attn.v_proj: a 523, paso 0.029, Delta -1.55e-02 (sí)  12368 s
+[] ADMM recon: 2.0132e+04
+[ref] 3/72 0.self_attn.q_proj: a 4.17e+03, paso 0.008, Delta -5.80e-03 (sí)  12563 s
+[] ADMM recon: 3.1121e+01
+[ref] 4/72 0.self_attn.out_proj: a 49.7, paso 0.181, Delta -2.49e-02 (sí)  12755 s
+[] ADMM recon: 2.3870e+03
+[ref] 5/72 0.fc1: a 23.6, paso 0.002, Delta -5.72e-03 (sí)  12948 s
+[] Condition number 1.23e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5178e+02
+[-pairswap] round 1: flips=783, recon=1.5163e+02, time=0.1s
+[-pairswap] round 2: flips=352, recon=1.5159e+02, time=0.2s
+[-pairswap] round 3: flips=266, recon=1.5157e+02, time=0.2s
+[-pairswap] round 4: flips=404, recon=1.5155e+02, time=0.3s
+[-pairswap] round 5: flips=205, recon=1.5154e+02, time=0.4s
+[-pairswap] FINAL: recon=1.5154e+02, total_flips=2010, time=0.4s
+[] ADMM recon: 1.5154e+02
+[ref] 6/72 0.fc2: a 17.3, paso 0.023, Delta -1.00e-02 (sí)  13164 s
+[] ADMM recon: 3.0330e+04
+[ref] 7/72 1.self_attn.k_proj: a 1.26e+05, paso 0.084, Delta -6.28e-03 (sí)  13350 s
+[] ADMM recon: 1.6024e+02
+[ref] 8/72 1.self_attn.v_proj: a 1.69e+03, paso 0.071, Delta -8.42e-03 (sí)  13533 s
+[] ADMM recon: 3.3547e+04
+[ref] 9/72 1.self_attn.q_proj: a 5.31e+04, paso 0.053, Delta -4.70e-03 (sí)  13719 s
+[] ADMM recon: 3.1491e+01
+[ref] 10/72 1.self_attn.out_proj: a 105, paso 0.262, Delta -1.12e-02 (sí)  13901 s
+[] ADMM recon: 4.6321e+03
+[ref] 11/72 1.fc1: a 428, paso 0.005, Delta -3.14e-03 (sí)  14084 s
+[] ADMM recon: 1.7168e+02
+[ref] 12/72 1.fc2: a 21.7, paso 0.027, Delta -2.28e-03 (sí)  14278 s
+[] ADMM recon: 8.7013e+03
+[ref] 13/72 2.self_attn.k_proj: a 8.93e+03, paso 0.009, Delta -1.11e-03 (sí)  14454 s
+[] ADMM recon: 5.7188e+00
+[ref] 14/72 2.self_attn.v_proj: a 81.7, paso 0.009, Delta -1.04e-03 (sí)  14628 s
+[] ADMM recon: 1.3242e+04
+[ref] 15/72 2.self_attn.q_proj: a 5.11e+04, paso 0.026, Delta -2.23e-03 (sí)  14803 s
+[] ADMM recon: 3.7258e+01
+[ref] 16/72 2.self_attn.out_proj: a 23.4, paso 0.031, Delta -1.10e-03 (sí)  14976 s
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.4397e+03
+[-pairswap] round 1: flips=300, recon=4.4371e+03, time=0.0s
+[-pairswap] round 2: flips=304, recon=4.4353e+03, time=0.1s
+[-pairswap] round 3: flips=134, recon=4.4345e+03, time=0.1s
+[-pairswap] round 4: flips=138, recon=4.4339e+03, time=0.1s
+[-pairswap] round 5: flips=1326, recon=4.4303e+03, time=0.1s
+[-pairswap] FINAL: recon=4.4303e+03, total_flips=2202, time=0.1s
+[] ADMM recon: 4.4303e+03
+[ref] 17/72 2.fc1: a 195, paso 0.002, Delta 1.68e-04 (no)  15151 s
+[] Condition number 1.81e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3257e+02
+[-pairswap] round 1: flips=9714, recon=1.3250e+02, time=0.1s
+[-pairswap] round 2: flips=8129, recon=1.3245e+02, time=0.2s
+[-pairswap] round 3: flips=6810, recon=1.3241e+02, time=0.2s
+[-pairswap] round 4: flips=6364, recon=1.3237e+02, time=0.3s
+[-pairswap] round 5: flips=6495, recon=1.3233e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3233e+02, total_flips=37512, time=0.4s
+[] ADMM recon: 1.3233e+02
+[ref] 18/72 2.fc2: a 24.7, paso 0.045, Delta -2.72e-03 (sí)  15340 s
+[] ADMM recon: 6.4400e+03
+[ref] 19/72 3.self_attn.k_proj: a 5.93e+04, paso 0.039, Delta -2.41e-03 (sí)  15507 s
+[] ADMM recon: 3.5346e+00
+[ref] 20/72 3.self_attn.v_proj: a 121, paso 0.019, Delta -1.96e-03 (sí)  15671 s
+[] ADMM recon: 1.2905e+04
+[ref] 21/72 3.self_attn.q_proj: a 1.08e+05, paso 0.039, Delta -2.57e-03 (sí)  15837 s
+[] ADMM recon: 4.6358e+01
+[ref] 22/72 3.self_attn.out_proj: a 135, paso 0.088, Delta -4.74e-03 (sí)  16001 s
+[] ADMM recon: 1.4683e+04
+[ref] 23/72 3.fc1: a 1.36e+03, paso 0.008, Delta 2.74e-04 (no)  16165 s
+[] Condition number 8.03e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.8915e+01
+[-pairswap] round 1: flips=10967, recon=9.8874e+01, time=0.1s
+[-pairswap] round 2: flips=8277, recon=9.8843e+01, time=0.2s
+[-pairswap] round 3: flips=6891, recon=9.8821e+01, time=0.2s
+[-pairswap] round 4: flips=5628, recon=9.8802e+01, time=0.3s
+[-pairswap] round 5: flips=4781, recon=9.8788e+01, time=0.4s
+[-pairswap] FINAL: recon=9.8788e+01, total_flips=36544, time=0.4s
+[] ADMM recon: 9.8788e+01
+[ref] 24/72 3.fc2: a 24.7, paso 0.057, Delta -2.45e-03 (sí)  16343 s
+[] ADMM recon: 1.4668e+04
+[ref] 25/72 4.self_attn.k_proj: a 7.17e+04, paso 0.034, Delta -2.21e-03 (sí)  16500 s
+[] ADMM recon: 6.8637e+00
+[ref] 26/72 4.self_attn.v_proj: a 372, paso 0.012, Delta -1.52e-03 (sí)  16655 s
+[] ADMM recon: 1.8892e+04
+[ref] 27/72 4.self_attn.q_proj: a 8.22e+04, paso 0.022, Delta -1.45e-03 (sí)  16812 s
+[] ADMM recon: 7.0051e+01
+[ref] 28/72 4.self_attn.out_proj: a 164, paso 0.061, Delta -2.82e-03 (sí)  16966 s
+[] ADMM recon: 2.5868e+04
+[ref] 29/72 4.fc1: a 1.28e+03, paso 0.006, Delta 1.61e-03 (no)  17121 s
+[] Condition number 1.10e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.4342e+02
+[-pairswap] round 1: flips=9445, recon=2.4333e+02, time=0.1s
+[-pairswap] round 2: flips=9940, recon=2.4324e+02, time=0.2s
+[-pairswap] round 3: flips=7983, recon=2.4317e+02, time=0.2s
+[-pairswap] round 4: flips=7744, recon=2.4311e+02, time=0.3s
+[-pairswap] round 5: flips=7234, recon=2.4305e+02, time=0.4s
+[-pairswap] FINAL: recon=2.4305e+02, total_flips=42346, time=0.4s
+[] ADMM recon: 2.4305e+02
+[ref] 30/72 4.fc2: a 22, paso 0.026, Delta 2.55e-04 (no)  17292 s
+[] ADMM recon: 1.4909e+04
+[ref] 31/72 5.self_attn.k_proj: a 3.21e+04, paso 0.017, Delta -1.55e-03 (sí)  17440 s
+[] ADMM recon: 1.0132e+01
+[ref] 32/72 5.self_attn.v_proj: a 913, paso 0.041, Delta -3.26e-03 (sí)  17585 s
+[] ADMM recon: 1.1232e+05
+[ref] 33/72 5.self_attn.q_proj: a 9.81e+04, paso 0.023, Delta -1.15e-03 (sí)  17733 s
+[] ADMM recon: 1.1447e+02
+[ref] 34/72 5.self_attn.out_proj: a 252, paso 0.055, Delta -2.56e-03 (sí)  17877 s
+[] ADMM recon: 2.3005e+04
+[ref] 35/72 5.fc1: a 1.42e+03, paso 0.007, Delta 2.58e-03 (no)  18023 s
+[] ADMM recon: 4.0551e+02
+[ref] 36/72 5.fc2: a 52.3, paso 0.020, Delta 4.59e-04 (no)  18179 s
+[] ADMM recon: 1.9626e+04
+[ref] 37/72 6.self_attn.k_proj: a 6.95e+04, paso 0.026, Delta -1.56e-03 (sí)  18317 s
+[] ADMM recon: 1.1590e+01
+[ref] 38/72 6.self_attn.v_proj: a 1.19e+03, paso 0.026, Delta -2.28e-03 (sí)  18453 s
+[] ADMM recon: 1.1545e+05
+[ref] 39/72 6.self_attn.q_proj: a 5.35e+04, paso 0.012, Delta 1.01e-04 (no)  18591 s
+[] ADMM recon: 1.6692e+02
+[ref] 40/72 6.self_attn.out_proj: a 101, paso 0.024, Delta -3.51e-04 (sí)  18727 s
+[] ADMM recon: 5.1183e+03
+[ref] 41/72 6.fc1: a 667, paso 0.003, Delta 4.46e-04 (no)  18863 s
+[] ADMM recon: 4.9506e+02
+[ref] 42/72 6.fc2: a 107, paso 0.028, Delta -9.48e-04 (sí)  19010 s
+[] ADMM recon: 3.0547e+04
+[ref] 43/72 7.self_attn.k_proj: a 1.93e+04, paso 0.010, Delta -1.85e-04 (sí)  19139 s
+[] ADMM recon: 2.5463e+01
+[ref] 44/72 7.self_attn.v_proj: a 1.08e+03, paso 0.013, Delta -1.68e-03 (sí)  19266 s
+[] ADMM recon: 2.9896e+04
+[ref] 45/72 7.self_attn.q_proj: a 2.7e+04, paso 0.008, Delta -3.42e-04 (sí)  19395 s
+[] ADMM recon: 5.0512e+01
+[ref] 46/72 7.self_attn.out_proj: a 222, paso 0.031, Delta -1.67e-03 (sí)  19520 s
+[] ADMM recon: 6.7467e+03
+[ref] 47/72 7.fc1: a 921, paso 0.003, Delta 2.66e-04 (no)  19647 s
+[] ADMM recon: 6.2614e+02
+[ref] 48/72 7.fc2: a 75.7, paso 0.015, Delta 5.96e-04 (no)  19785 s
+[] ADMM recon: 3.5401e+04
+[ref] 49/72 8.self_attn.k_proj: a 1.65e+04, paso 0.006, Delta -1.06e-04 (sí)  19904 s
+[] ADMM recon: 2.5598e+01
+[ref] 50/72 8.self_attn.v_proj: a 986, paso 0.009, Delta -9.90e-04 (sí)  20022 s
+[] ADMM recon: 3.2936e+04
+[ref] 51/72 8.self_attn.q_proj: a 1.42e+05, paso 0.024, Delta -1.56e-03 (sí)  20141 s
+[] ADMM recon: 3.6057e+02
+[ref] 52/72 8.self_attn.out_proj: a 240, paso 0.019, Delta 5.21e-04 (no)  20257 s
+[] ADMM recon: 4.0780e+04
+[ref] 53/72 8.fc1: a 808, paso 0.002, Delta 4.82e-03 (no)  20374 s
+[] ADMM recon: 9.7314e+02
+[ref] 54/72 8.fc2: a 228, paso 0.025, Delta -6.92e-04 (sí)  20503 s
+[] ADMM recon: 2.9474e+04
+[ref] 55/72 9.self_attn.k_proj: a 8.84e+03, paso 0.004, Delta -5.75e-04 (sí)  20613 s
+[] ADMM recon: 8.2908e+01
+[ref] 56/72 9.self_attn.v_proj: a 804, paso 0.006, Delta -7.59e-04 (sí)  20720 s
+[] ADMM recon: 3.3626e+04
+[ref] 57/72 9.self_attn.q_proj: a 8.67e+04, paso 0.015, Delta -9.29e-04 (sí)  20830 s
+[] ADMM recon: 1.4066e+02
+[ref] 58/72 9.self_attn.out_proj: a 712, paso 0.032, Delta -1.65e-03 (sí)  20937 s
+[] ADMM recon: 5.0316e+04
+[ref] 59/72 9.fc1: a 9.35e+03, paso 0.016, Delta -6.95e-05 (sí)  21045 s
+[] ADMM recon: 1.2594e+03
+[ref] 60/72 9.fc2: a 269, paso 0.024, Delta -1.03e-03 (sí)  21164 s
+[] ADMM recon: 1.8712e+04
+[ref] 61/72 10.self_attn.k_proj: a 5.93e+04, paso 0.015, Delta -9.50e-04 (sí)  21264 s
+[] ADMM recon: 3.6913e+01
+[ref] 62/72 10.self_attn.v_proj: a 6.02e+03, paso 0.047, Delta -3.71e-03 (sí)  21363 s
+[] ADMM recon: 1.2158e+05
+[ref] 63/72 10.self_attn.q_proj: a 1.12e+05, paso 0.019, Delta -3.09e-04 (sí)  21463 s
+[] ADMM recon: 7.6178e+02
+[ref] 64/72 10.self_attn.out_proj: a 518, paso 0.021, Delta 1.38e-04 (no)  21560 s
+[] ADMM recon: 6.1851e+04
+[ref] 65/72 10.fc1: a 1.77e+03, paso 0.003, Delta 3.92e-03 (no)  21659 s
+[] ADMM recon: 2.0268e+03
+[ref] 66/72 10.fc2: a 500, paso 0.024, Delta -6.33e-06 (sí)  21769 s
+[] ADMM recon: 1.4384e+05
+[ref] 67/72 11.self_attn.k_proj: a 9.68e+03, paso 0.004, Delta 1.05e-03 (no)  21860 s
+[] ADMM recon: 1.6778e+02
+[ref] 68/72 11.self_attn.v_proj: a 385, paso 0.003, Delta -3.34e-04 (sí)  21949 s
+[] ADMM recon: 1.0606e+05
+[ref] 69/72 11.self_attn.q_proj: a 1.34e+05, paso 0.023, Delta -2.13e-04 (sí)  22040 s
+[] ADMM recon: 1.4454e+03
+[ref] 70/72 11.self_attn.out_proj: a 1.36e+03, paso 0.023, Delta 3.39e-04 (no)  22128 s
+[] ADMM recon: 1.6792e+04
+[ref] 71/72 11.fc1: a 5.2e+03, paso 0.008, Delta -2.37e-04 (sí)  22217 s
+[] ADMM recon: 3.7434e+03
+[ref] 72/72 11.fc2: a 1.39e+03, paso 0.045, Delta -1.37e-03 (sí)  22318 s
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 40717.38it/s]
+[ref] KL val 0.2212 -> 0.2113 (-4.5%), daño no vista 0.22528 -> 0.18065
+{
+ "bestB_vs_best": -0.148356216142979,
+ "refB_vs_ref": -0.04475613740328377,
+ "bestB_vs_refB": -0.2471962623083973,
+ "best_vs_ref": -0.1556197980886097
+}
+escrito results/viab_best_b3.0_s42.json 22415 s

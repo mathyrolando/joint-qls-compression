@@ -1,0 +1,132 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CUDA extension not installed.
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 51616.56it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 44409.22it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=0, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.5022e+05
+[] ADMM recon: 1.4277e+05
+[] ADMM recon: 1.4277e+05
+[] ADMM recon: 1.4277e+05
+[] ADMM recon: 1.4224e+05
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 2, 'cond': 2347.6769, 'seconds_v2': 2.3477, 'seconds_v3': 2.1052, 'f_actual': 404.3405, 'f_naive': 384.3237, 'f_naive_v3': 384.3237, 'f_unified': 384.3237, 'f_phase': 392.6333, 'best_stage': 'naive', 'f_v3': 318.5135, 'f_phase_v3': 318.5135, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.6594, 'support_overlap_actual_naive': 0.6594, 'support_overlap_naive_v3': 0.9871}
+[] ADMM recon: 5.0317e+02
+[] ADMM recon: 4.8985e+02
+[] ADMM recon: 4.8985e+02
+[] ADMM recon: 4.8985e+02
+[] ADMM recon: 4.8863e+02
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 3, 'cond': 4118.8052, 'seconds_v2': 2.0405, 'seconds_v3': 1.9824, 'f_actual': 1.4392, 'f_naive': 1.4017, 'f_naive_v3': 1.4017, 'f_unified': 1.4017, 'f_phase': 1.5464, 'best_stage': 'naive', 'f_v3': 1.3945, 'f_phase_v3': 1.3945, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.3379, 'support_overlap_actual_naive': 0.3379, 'support_overlap_naive_v3': 0.9763}
+[] ADMM recon: 3.0203e+04
+[] ADMM recon: 3.0378e+04
+[] ADMM recon: 3.0378e+04
+[] ADMM recon: 3.0378e+04
+[] ADMM recon: 3.0341e+04
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 3, 'cond': 2140.2085, 'seconds_v2': 2.2406, 'seconds_v3': 2.0517, 'f_actual': 80.3059, 'f_naive': 80.72, 'f_naive_v3': 80.72, 'f_unified': 80.72, 'f_phase': 86.6743, 'best_stage': 'naive', 'f_v3': 79.5097, 'f_phase_v3': 79.5097, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.6547, 'support_overlap_actual_naive': 0.6547, 'support_overlap_naive_v3': 1.0}
+[] ADMM recon: 3.9934e+01
+[] ADMM recon: 3.6981e+01
+[] ADMM recon: 3.6981e+01
+[] ADMM recon: 3.6981e+01
+[] ADMM recon: 3.3967e+01
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 2, 'cond': 36862.3019, 'seconds_v2': 2.1746, 'seconds_v3': 2.0333, 'f_actual': 4.6627, 'f_naive': 4.2992, 'f_naive_v3': 4.2992, 'f_unified': 4.2992, 'f_phase': 5.69, 'best_stage': 'naive', 'f_v3': 3.4534, 'f_phase_v3': 3.4534, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.1554, 'support_overlap_actual_naive': 0.1554, 'support_overlap_naive_v3': 0.3969}
+[] ADMM recon: 2.7066e+03
+[] ADMM recon: 2.6388e+03
+[] ADMM recon: 2.6388e+03
+[] ADMM recon: 2.6388e+03
+[] ADMM recon: 2.6343e+03
+compare torch.Size([3072, 768]) {'k': 5898, 'wbits': 3, 'cond': 1946.0284, 'seconds_v2': 7.4302, 'seconds_v3': 7.7967, 'f_actual': 33.902, 'f_naive': 33.0633, 'f_naive_v3': 33.0633, 'f_unified': 33.0633, 'f_phase': 35.7355, 'best_stage': 'naive', 'f_v3': 32.9426, 'f_phase_v3': 32.9426, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.1753, 'support_overlap_actual_naive': 0.1753, 'support_overlap_naive_v3': 0.9983}
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4631e+02
+[-pairswap] round 1: flips=694, recon=1.4618e+02, time=0.1s
+[-pairswap] round 2: flips=350, recon=1.4615e+02, time=0.2s
+[-pairswap] round 3: flips=254, recon=1.4613e+02, time=0.2s
+[-pairswap] round 4: flips=352, recon=1.4611e+02, time=0.3s
+[-pairswap] round 5: flips=223, recon=1.4610e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4610e+02, total_flips=1873, time=0.4s
+[] ADMM recon: 1.4610e+02
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4335e+02
+[-pairswap] round 1: flips=740, recon=1.4320e+02, time=0.1s
+[-pairswap] round 2: flips=230, recon=1.4317e+02, time=0.2s
+[-pairswap] round 3: flips=320, recon=1.4314e+02, time=0.2s
+[-pairswap] round 4: flips=169, recon=1.4313e+02, time=0.3s
+[-pairswap] round 5: flips=179, recon=1.4311e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4311e+02, total_flips=1638, time=0.4s
+[] ADMM recon: 1.4311e+02
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4335e+02
+[-pairswap] round 1: flips=581, recon=1.4319e+02, time=0.1s
+[-pairswap] round 2: flips=726, recon=1.4285e+02, time=0.2s
+[-pairswap] round 3: flips=257, recon=1.4283e+02, time=0.2s
+[-pairswap] round 4: flips=370, recon=1.4281e+02, time=0.3s
+[-pairswap] round 5: flips=556, recon=1.4279e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4279e+02, total_flips=2490, time=0.4s
+[] ADMM recon: 1.4279e+02
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4335e+02
+[-pairswap] round 1: flips=593, recon=1.4319e+02, time=0.1s
+[-pairswap] round 2: flips=448, recon=1.4316e+02, time=0.2s
+[-pairswap] round 3: flips=234, recon=1.4314e+02, time=0.2s
+[-pairswap] round 4: flips=341, recon=1.4312e+02, time=0.3s
+[-pairswap] round 5: flips=355, recon=1.4311e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4311e+02, total_flips=1971, time=0.4s
+[] ADMM recon: 1.4311e+02
+[] Condition number 1.04e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4153e+02
+[-pairswap] round 1: flips=717, recon=1.4130e+02, time=0.1s
+[-pairswap] round 2: flips=383, recon=1.4127e+02, time=0.2s
+[-pairswap] round 3: flips=292, recon=1.4125e+02, time=0.2s
+[-pairswap] round 4: flips=216, recon=1.4124e+02, time=0.3s
+[-pairswap] round 5: flips=197, recon=1.4122e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4122e+02, total_flips=1805, time=0.4s
+[] ADMM recon: 1.4122e+02
+compare torch.Size([768, 3072]) {'k': 5898, 'wbits': 2, 'cond': 1040452.9841, 'seconds_v2': 67.6031, 'seconds_v3': 68.5964, 'f_actual': 46.4372, 'f_naive': 45.5557, 'f_naive_v3': 45.5596, 'f_unified': 45.4747, 'f_phase': 96.3205, 'best_stage': 'final_admmh', 'f_v3': 40.4924, 'f_phase_v3': 40.4924, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 11, 'support_overlap_actual_unified': 0.175, 'support_overlap_actual_naive': 0.175, 'support_overlap_naive_v3': 0.2521}
+[] ADMM recon: 5.4994e+04
+[] ADMM recon: 5.2851e+04
+[] ADMM recon: 5.2851e+04
+[] ADMM recon: 5.2851e+04
+[] ADMM recon: 5.2611e+04
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 2, 'cond': 10210.1455, 'seconds_v2': 2.1153, 'seconds_v3': 1.9435, 'f_actual': 176.1533, 'f_naive': 169.269, 'f_naive_v3': 169.269, 'f_unified': 169.269, 'f_phase': 186.9085, 'best_stage': 'naive', 'f_v3': 142.9951, 'f_phase_v3': 142.9951, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.6024, 'support_overlap_actual_naive': 0.6024, 'support_overlap_naive_v3': 0.9986}
+[] ADMM recon: 1.9469e+02
+[] ADMM recon: 2.0212e+02
+[] ADMM recon: 2.0212e+02
+[] ADMM recon: 2.0212e+02
+[] ADMM recon: 2.0009e+02
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 3, 'cond': 40252.4758, 'seconds_v2': 2.001, 'seconds_v3': 1.9347, 'f_actual': 0.8366, 'f_naive': 0.8687, 'f_naive_v3': 0.8687, 'f_unified': 0.8687, 'f_phase': 0.9639, 'best_stage': 'naive', 'f_v3': 0.8603, 'f_phase_v3': 0.8661, 'best_stage_v3': 'final_admmh', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.3494, 'support_overlap_actual_naive': 0.3494, 'support_overlap_naive_v3': 0.8901}
+[] ADMM recon: 4.8843e+04
+[] ADMM recon: 4.7900e+04
+[] ADMM recon: 4.7900e+04
+[] ADMM recon: 4.7900e+04
+[] ADMM recon: 4.7870e+04
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 2, 'cond': 8292.4817, 'seconds_v2': 2.135, 'seconds_v3': 1.9354, 'f_actual': 146.5881, 'f_naive': 143.8298, 'f_naive_v3': 143.8298, 'f_unified': 143.8298, 'f_phase': 153.2224, 'best_stage': 'naive', 'f_v3': 103.6433, 'f_phase_v3': 103.6433, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.5577, 'support_overlap_actual_naive': 0.5577, 'support_overlap_naive_v3': 0.9946}
+[] ADMM recon: 3.5803e+01
+[] ADMM recon: 3.3887e+01
+[] ADMM recon: 3.3887e+01
+[] ADMM recon: 3.3887e+01
+[] ADMM recon: 3.3189e+01
+compare torch.Size([768, 768]) {'k': 1474, 'wbits': 2, 'cond': 12684.033, 'seconds_v2': 2.225, 'seconds_v3': 2.0593, 'f_actual': 7.9173, 'f_naive': 7.4172, 'f_naive_v3': 7.4172, 'f_unified': 7.4172, 'f_phase': 8.7159, 'best_stage': 'naive', 'f_v3': 5.8496, 'f_phase_v3': 5.8496, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.1852, 'support_overlap_actual_naive': 0.1852, 'support_overlap_naive_v3': 0.4824}
+[] ADMM recon: 5.4311e+03
+[] ADMM recon: 5.5313e+03
+[] ADMM recon: 5.5313e+03
+[] ADMM recon: 5.5313e+03
+[] ADMM recon: 5.2217e+03
+compare torch.Size([3072, 768]) {'k': 5898, 'wbits': 3, 'cond': 34285.0948, 'seconds_v2': 7.2729, 'seconds_v3': 7.5886, 'f_actual': 10.7287, 'f_naive': 10.9236, 'f_naive_v3': 10.9236, 'f_unified': 10.9236, 'f_phase': 12.9322, 'best_stage': 'naive', 'f_v3': 10.312, 'f_phase_v3': 10.447, 'best_stage_v3': 'final_admmh', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.1811, 'support_overlap_actual_naive': 0.1811, 'support_overlap_naive_v3': 0.6207}
+[] ADMM recon: 1.9591e+02
+[] ADMM recon: 2.0069e+02
+[] ADMM recon: 2.0069e+02
+[] ADMM recon: 2.0069e+02
+[] ADMM recon: 1.8289e+02
+compare torch.Size([768, 3072]) {'k': 5898, 'wbits': 2, 'cond': 32635.5743, 'seconds_v2': 39.2314, 'seconds_v3': 41.7164, 'f_actual': 136.3434, 'f_naive': 135.9938, 'f_naive_v3': 135.9938, 'f_unified': 135.9938, 'f_phase': 179.5946, 'best_stage': 'naive', 'f_v3': 84.6678, 'f_phase_v3': 84.6678, 'best_stage_v3': 'joint_refit', 'n_refit_used_v3': 12, 'support_overlap_actual_unified': 0.0751, 'support_overlap_actual_naive': 0.0751, 'support_overlap_naive_v3': 0.1002}
+summary {"n": 12, "naive_vs_actual": {"median": 0.9781388500435886, "min": 0.9220337897994918, "max": 1.038413754257132, "below_1": 9, "below_0.98": 6}, "unified_vs_actual": {"median": 0.977266403308801, "min": 0.9220337897994918, "max": 1.038413754257132, "below_1": 9, "below_0.98": 7}, "unified_vs_naive": {"median": 1.0, "min": 0.9982213417552688, "max": 1.0, "below_1": 1, "below_0.98": 0}, "phase_vs_actual": {"median": 1.090086021649764, "min": 0.9710460751896497, "max": 2.074208862787183, "below_1": 1, "below_0.98": 1}, "v3_vs_actual": {"median": 0.8418736852268071, "min": 0.6209890589154177, "max": 1.0282868350477754, "below_1": 11, "below_0.98": 10}, "v3_vs_naive": {"median": 0.866779520027668, "min": 0.6225856909989669, "max": 0.9963467521121782, "below_1": 12, "below_0.98": 8}, "phase_v3_vs_naive": {"median": 0.866779520027668, "min": 0.6225856909989669, "max": 0.9969731790566715, "below_1": 12, "below_0.98": 8}, "phase_v3_vs_actual": {"median": 0.8418736852268071, "min": 0.6209890589154177, "max": 1.0352706617579062, "below_1": 11, "below_0.98": 10}, "best_stage": {"naive": 11, "final_admmh": 1}, "best_stage_v3": {"joint_refit": 10, "final_admmh": 2}, "bits_S_median": {"actual": 0.04017935858832465, "naive": 0.039649115668402776, "unified": 0.039649115668402776, "v3": 0.04022216796875}, "overlap_actual_unified_median": 0.26153324287652646, "overlap_actual_naive_median": 0.26153324287652646}
+escrito results/compare_qs_v3_b3.0_s42.json 359 s

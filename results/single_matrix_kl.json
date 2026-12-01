@@ -1,0 +1,682 @@
+{
+  "model": "facebook/opt-125m",
+  "budget": 3.0,
+  "nsamples": 128,
+  "n_eval_seqs": 16,
+  "eval": "WikiText-2 validaci\u00f3n",
+  "tube": {
+    "rank": 16,
+    "sparsity": 0.0025,
+    "groupsize": 256,
+    "l_bits": 3,
+    "s_val_bits": 4,
+    "s_index": "rowcount",
+    "alpha_min": 0.7,
+    "quantizer": "admm_h"
+  },
+  "summary": {
+    "n": 72,
+    "frac_refit_lower_err": 0.875,
+    "frac_refit_lower_kl": 0.3888888888888889,
+    "median_ratio_err": 0.9652367830276489,
+    "median_ratio_kl": 1.0248984098434448,
+    "corr_log_ratio_err_vs_kl": 0.25997957587242126,
+    "sum_kl_search": 0.18996638497719687,
+    "sum_kl_refit": 0.19370358726791892,
+    "corr_log_err_vs_log_kl_search": -0.1063799038529396
+  },
+  "per_matrix": [
+    {
+      "layer": 0,
+      "matrix": "self_attn.k_proj",
+      "wbits": 2,
+      "err_search": 71.61722819010417,
+      "err_tube_refit": 67.7662353515625,
+      "kl_search": 0.005369463237002492,
+      "kl_tube_refit": 0.0041844969091471285
+    },
+    {
+      "layer": 0,
+      "matrix": "self_attn.v_proj",
+      "wbits": 3,
+      "err_search": 0.5967838764190674,
+      "err_tube_refit": 0.584807554880778,
+      "kl_search": 0.0006520529859699309,
+      "kl_tube_refit": 0.0006544209554704139
+    },
+    {
+      "layer": 0,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 21.038912455240887,
+      "err_tube_refit": 20.660865783691406,
+      "kl_search": 0.0006490213818324264,
+      "kl_tube_refit": 0.0006170142169139581
+    },
+    {
+      "layer": 0,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.04399774968624115,
+      "err_tube_refit": 0.03737142185370127,
+      "kl_search": 0.0017608006528462283,
+      "kl_tube_refit": 0.001750051487761084
+    },
+    {
+      "layer": 0,
+      "matrix": "fc1",
+      "wbits": 3,
+      "err_search": 0.583671490351359,
+      "err_tube_refit": 0.5633811950683594,
+      "kl_search": 0.004421375298989005,
+      "kl_tube_refit": 0.004352817733888514
+    },
+    {
+      "layer": 0,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.20366164048512778,
+      "err_tube_refit": 0.2072475552558899,
+      "kl_search": 0.006332356511848047,
+      "kl_tube_refit": 0.006906907190568745
+    },
+    {
+      "layer": 1,
+      "matrix": "self_attn.k_proj",
+      "wbits": 2,
+      "err_search": 49.50987752278646,
+      "err_tube_refit": 42.06082407633463,
+      "kl_search": 0.0003710239725478459,
+      "kl_tube_refit": 0.0006823831681685988
+    },
+    {
+      "layer": 1,
+      "matrix": "self_attn.v_proj",
+      "wbits": 3,
+      "err_search": 0.6186575889587402,
+      "err_tube_refit": 0.61070450146993,
+      "kl_search": 0.0006481268610514235,
+      "kl_tube_refit": 0.0006995033363637049
+    },
+    {
+      "layer": 1,
+      "matrix": "self_attn.q_proj",
+      "wbits": 2,
+      "err_search": 45.76319885253906,
+      "err_tube_refit": 40.14106241861979,
+      "kl_search": 0.0005070802508271299,
+      "kl_tube_refit": 0.0005627144164463971
+    },
+    {
+      "layer": 1,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.04723642269770304,
+      "err_tube_refit": 0.040475899974505104,
+      "kl_search": 0.0012204906888655387,
+      "kl_tube_refit": 0.0011180806941410992
+    },
+    {
+      "layer": 1,
+      "matrix": "fc1",
+      "wbits": 3,
+      "err_search": 1.3916772206624348,
+      "err_tube_refit": 1.3443031311035156,
+      "kl_search": 0.0019808006400126033,
+      "kl_tube_refit": 0.0020735745783895254
+    },
+    {
+      "layer": 1,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.2419512669245402,
+      "err_tube_refit": 0.19033737977345785,
+      "kl_search": 0.0069572665088344365,
+      "kl_tube_refit": 0.005895985115785152
+    },
+    {
+      "layer": 2,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 19.8018061319987,
+      "err_tube_refit": 18.487103780110676,
+      "kl_search": 0.00029624557555507636,
+      "kl_tube_refit": 0.0006956262259336654
+    },
+    {
+      "layer": 2,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.10461392005284627,
+      "err_tube_refit": 0.09261886278788249,
+      "kl_search": 0.0002805984740916756,
+      "kl_tube_refit": 0.0004843358874495607
+    },
+    {
+      "layer": 2,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 18.63422393798828,
+      "err_tube_refit": 17.394142150878906,
+      "kl_search": 0.00023241037433763267,
+      "kl_tube_refit": 0.00023785640587448142
+    },
+    {
+      "layer": 2,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.06026900311311086,
+      "err_tube_refit": 0.05138740440209707,
+      "kl_search": 0.0012752261100104079,
+      "kl_tube_refit": 0.0012212909423396923
+    },
+    {
+      "layer": 2,
+      "matrix": "fc1",
+      "wbits": 3,
+      "err_search": 1.4109086990356445,
+      "err_tube_refit": 1.3475271860758464,
+      "kl_search": 0.001597673850483261,
+      "kl_tube_refit": 0.0015367217711172998
+    },
+    {
+      "layer": 2,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.25714971621831256,
+      "err_tube_refit": 0.1836233139038086,
+      "kl_search": 0.004531187732936814,
+      "kl_tube_refit": 0.0037100229965290055
+    },
+    {
+      "layer": 3,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 18.43798828125,
+      "err_tube_refit": 18.04352569580078,
+      "kl_search": 0.0002137806868631742,
+      "kl_tube_refit": 0.0003932557647203794
+    },
+    {
+      "layer": 3,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.14323197801907858,
+      "err_tube_refit": 0.13067819674809775,
+      "kl_search": 0.0004836933840124402,
+      "kl_tube_refit": 0.0006286511234065983
+    },
+    {
+      "layer": 3,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 17.696309407552082,
+      "err_tube_refit": 17.082570393880207,
+      "kl_search": 0.00017641880458540982,
+      "kl_tube_refit": 0.00020576135284500197
+    },
+    {
+      "layer": 3,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.07452733318010966,
+      "err_tube_refit": 0.06328972180684407,
+      "kl_search": 0.0014041354443179443,
+      "kl_tube_refit": 0.0012661768851103261
+    },
+    {
+      "layer": 3,
+      "matrix": "fc1",
+      "wbits": 2,
+      "err_search": 4.313798904418945,
+      "err_tube_refit": 4.267990748087565,
+      "kl_search": 0.0032974755013128743,
+      "kl_tube_refit": 0.003710982477059588
+    },
+    {
+      "layer": 3,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.14390226205190024,
+      "err_tube_refit": 0.1383643845717112,
+      "kl_search": 0.0023742494377074763,
+      "kl_tube_refit": 0.002389683148066979
+    },
+    {
+      "layer": 4,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 27.19049580891927,
+      "err_tube_refit": 26.486234029134113,
+      "kl_search": 0.0009932366156135686,
+      "kl_tube_refit": 0.0023826803517295048
+    },
+    {
+      "layer": 4,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.19695228338241577,
+      "err_tube_refit": 0.1818240483601888,
+      "kl_search": 0.0014646256531705149,
+      "kl_tube_refit": 0.002476158697390929
+    },
+    {
+      "layer": 4,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 28.390093485514324,
+      "err_tube_refit": 27.771250406901043,
+      "kl_search": 0.0002684885839698836,
+      "kl_tube_refit": 0.0002774323611447471
+    },
+    {
+      "layer": 4,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.10720630486806233,
+      "err_tube_refit": 0.09566740194956462,
+      "kl_search": 0.0015829984986339696,
+      "kl_tube_refit": 0.0015109532687347382
+    },
+    {
+      "layer": 4,
+      "matrix": "fc1",
+      "wbits": 2,
+      "err_search": 7.484556833902995,
+      "err_tube_refit": 7.371089935302734,
+      "kl_search": 0.005933953128987923,
+      "kl_tube_refit": 0.006081699044443667
+    },
+    {
+      "layer": 4,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.3986879189809163,
+      "err_tube_refit": 0.4741230805714925,
+      "kl_search": 0.0049831001670099795,
+      "kl_tube_refit": 0.006253437837585807
+    },
+    {
+      "layer": 5,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 30.746592203776043,
+      "err_tube_refit": 30.828081766764324,
+      "kl_search": 0.0005100479647808243,
+      "kl_tube_refit": 0.0011305012594675645
+    },
+    {
+      "layer": 5,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.18585503101348877,
+      "err_tube_refit": 0.1774746576944987,
+      "kl_search": 0.0013291319119161926,
+      "kl_tube_refit": 0.0017302093037869781
+    },
+    {
+      "layer": 5,
+      "matrix": "self_attn.q_proj",
+      "wbits": 2,
+      "err_search": 159.2347615559896,
+      "err_tube_refit": 145.1563720703125,
+      "kl_search": 0.0009979573915188666,
+      "kl_tube_refit": 0.0011600662910495885
+    },
+    {
+      "layer": 5,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.18134603897730509,
+      "err_tube_refit": 0.16292877991994223,
+      "kl_search": 0.0018757954967441037,
+      "kl_tube_refit": 0.001786639892088715
+    },
+    {
+      "layer": 5,
+      "matrix": "fc1",
+      "wbits": 2,
+      "err_search": 7.617305755615234,
+      "err_tube_refit": 6.881857554117839,
+      "kl_search": 0.006811429135268554,
+      "kl_tube_refit": 0.0070809784810990095
+    },
+    {
+      "layer": 5,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.5835694471995035,
+      "err_tube_refit": 0.5602368911107382,
+      "kl_search": 0.005843608261784539,
+      "kl_tube_refit": 0.005595356546109542
+    },
+    {
+      "layer": 6,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 32.746971130371094,
+      "err_tube_refit": 32.771392822265625,
+      "kl_search": 0.0007135474916140083,
+      "kl_tube_refit": 0.001031853989843512
+    },
+    {
+      "layer": 6,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.2586000959078471,
+      "err_tube_refit": 0.2515020767847697,
+      "kl_search": 0.0005988469456497114,
+      "kl_tube_refit": 0.0006577612621185835
+    },
+    {
+      "layer": 6,
+      "matrix": "self_attn.q_proj",
+      "wbits": 2,
+      "err_search": 160.21190388997397,
+      "err_tube_refit": 143.33882649739584,
+      "kl_search": 0.001374855164613109,
+      "kl_tube_refit": 0.0014193845054251142
+    },
+    {
+      "layer": 6,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.2573682864507039,
+      "err_tube_refit": 0.22416426738103232,
+      "kl_search": 0.0020621562289306894,
+      "kl_tube_refit": 0.001916133907798212
+    },
+    {
+      "layer": 6,
+      "matrix": "fc1",
+      "wbits": 3,
+      "err_search": 1.7538882891337078,
+      "err_tube_refit": 1.7294012705485027,
+      "kl_search": 0.0021821895061293617,
+      "kl_tube_refit": 0.0023800469789421186
+    },
+    {
+      "layer": 6,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.7477531433105469,
+      "err_tube_refit": 0.7163315614064535,
+      "kl_search": 0.005974611558485776,
+      "kl_tube_refit": 0.005577393516432494
+    },
+    {
+      "layer": 7,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 42.229688008626304,
+      "err_tube_refit": 42.36854553222656,
+      "kl_search": 0.0017625211694394238,
+      "kl_tube_refit": 0.003442025918047875
+    },
+    {
+      "layer": 7,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.2915043036142985,
+      "err_tube_refit": 0.2992554505666097,
+      "kl_search": 0.0010379843661212362,
+      "kl_tube_refit": 0.0010556815250311047
+    },
+    {
+      "layer": 7,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 40.88823954264323,
+      "err_tube_refit": 41.266441345214844,
+      "kl_search": 0.0005485985620907741,
+      "kl_tube_refit": 0.0005908847779210191
+    },
+    {
+      "layer": 7,
+      "matrix": "self_attn.out_proj",
+      "wbits": 3,
+      "err_search": 0.08142847816149394,
+      "err_tube_refit": 0.0785677582025528,
+      "kl_search": 0.0005112514718348393,
+      "kl_tube_refit": 0.0005017558614781592
+    },
+    {
+      "layer": 7,
+      "matrix": "fc1",
+      "wbits": 3,
+      "err_search": 2.2630751927693686,
+      "err_tube_refit": 2.2327184677124023,
+      "kl_search": 0.0020996389794163406,
+      "kl_tube_refit": 0.0024973131221486256
+    },
+    {
+      "layer": 7,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 0.939610481262207,
+      "err_tube_refit": 0.9009432792663574,
+      "kl_search": 0.00581284033250995,
+      "kl_tube_refit": 0.005607886589132249
+    },
+    {
+      "layer": 8,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 42.03158060709635,
+      "err_tube_refit": 41.88575744628906,
+      "kl_search": 0.00185665040044114,
+      "kl_tube_refit": 0.0016564872421440668
+    },
+    {
+      "layer": 8,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.42756760120391846,
+      "err_tube_refit": 0.42702213923136395,
+      "kl_search": 0.0006363885404425673,
+      "kl_tube_refit": 0.0007023684556770604
+    },
+    {
+      "layer": 8,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 46.666280110677086,
+      "err_tube_refit": 47.223124186197914,
+      "kl_search": 0.0005016339564463124,
+      "kl_tube_refit": 0.0005166802748135524
+    },
+    {
+      "layer": 8,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 0.5994986295700073,
+      "err_tube_refit": 0.5442153215408325,
+      "kl_search": 0.002527718461351469,
+      "kl_tube_refit": 0.0024882506841095164
+    },
+    {
+      "layer": 8,
+      "matrix": "fc1",
+      "wbits": 2,
+      "err_search": 13.541783650716146,
+      "err_tube_refit": 12.336344401041666,
+      "kl_search": 0.008688321977388114,
+      "kl_tube_refit": 0.009274460840970278
+    },
+    {
+      "layer": 8,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 1.4246001243591309,
+      "err_tube_refit": 1.3790896733601887,
+      "kl_search": 0.005745414819102734,
+      "kl_tube_refit": 0.005605933372862637
+    },
+    {
+      "layer": 9,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 44.58780415852865,
+      "err_tube_refit": 44.256988525390625,
+      "kl_search": 0.0010868567951547448,
+      "kl_tube_refit": 0.0015281662563211285
+    },
+    {
+      "layer": 9,
+      "matrix": "self_attn.v_proj",
+      "wbits": 4,
+      "err_search": 1.7839727401733398,
+      "err_tube_refit": 1.770574728647868,
+      "kl_search": 0.0006068674410926178,
+      "kl_tube_refit": 0.0005873394366062712
+    },
+    {
+      "layer": 9,
+      "matrix": "self_attn.q_proj",
+      "wbits": 3,
+      "err_search": 46.176228841145836,
+      "err_tube_refit": 46.34276326497396,
+      "kl_search": 0.0004903186036244733,
+      "kl_tube_refit": 0.0005339937779353932
+    },
+    {
+      "layer": 9,
+      "matrix": "self_attn.out_proj",
+      "wbits": 3,
+      "err_search": 0.22887901465098062,
+      "err_tube_refit": 0.22204081217447916,
+      "kl_search": 0.0006242940289666876,
+      "kl_tube_refit": 0.0006103611522121355
+    },
+    {
+      "layer": 9,
+      "matrix": "fc1",
+      "wbits": 2,
+      "err_search": 16.433787027994793,
+      "err_tube_refit": 16.159922281901043,
+      "kl_search": 0.007987182878423482,
+      "kl_tube_refit": 0.008123789652017877
+    },
+    {
+      "layer": 9,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 2.04936154683431,
+      "err_tube_refit": 1.9765793482462566,
+      "kl_search": 0.005590517626842484,
+      "kl_tube_refit": 0.00542301480891183
+    },
+    {
+      "layer": 10,
+      "matrix": "self_attn.k_proj",
+      "wbits": 3,
+      "err_search": 39.72119140625,
+      "err_tube_refit": 39.63764190673828,
+      "kl_search": 0.0010629827884258702,
+      "kl_tube_refit": 0.0012150192924309522
+    },
+    {
+      "layer": 10,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "err_search": 0.586616595586141,
+      "err_tube_refit": 0.5855832497278849,
+      "kl_search": 0.0013785191185888834,
+      "kl_tube_refit": 0.0014446142449742183
+    },
+    {
+      "layer": 10,
+      "matrix": "self_attn.q_proj",
+      "wbits": 2,
+      "err_search": 165.0860392252604,
+      "err_tube_refit": 156.1118367513021,
+      "kl_search": 0.0018058389250654727,
+      "kl_tube_refit": 0.001675185572821647
+    },
+    {
+      "layer": 10,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 1.2245670954386394,
+      "err_tube_refit": 1.119869073232015,
+      "kl_search": 0.002472447100444697,
+      "kl_tube_refit": 0.002337288038688712
+    },
+    {
+      "layer": 10,
+      "matrix": "fc1",
+      "wbits": 2,
+      "err_search": 20.62646230061849,
+      "err_tube_refit": 20.265365600585938,
+      "kl_search": 0.009450790530536324,
+      "kl_tube_refit": 0.009728556498885155
+    },
+    {
+      "layer": 10,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 4.225421905517578,
+      "err_tube_refit": 3.352874755859375,
+      "kl_search": 0.009802247222978622,
+      "kl_tube_refit": 0.00692503247410059
+    },
+    {
+      "layer": 11,
+      "matrix": "self_attn.k_proj",
+      "wbits": 2,
+      "err_search": 156.17938232421875,
+      "err_tube_refit": 154.62040201822916,
+      "kl_search": 0.0048701555642765015,
+      "kl_tube_refit": 0.0049818792613223195
+    },
+    {
+      "layer": 11,
+      "matrix": "self_attn.v_proj",
+      "wbits": 4,
+      "err_search": 2.9216880798339844,
+      "err_tube_refit": 2.909454345703125,
+      "kl_search": 0.0008288432982226368,
+      "kl_tube_refit": 0.0008873197075445205
+    },
+    {
+      "layer": 11,
+      "matrix": "self_attn.q_proj",
+      "wbits": 2,
+      "err_search": 154.0849609375,
+      "err_tube_refit": 150.02754720052084,
+      "kl_search": 0.002178722010285128,
+      "kl_tube_refit": 0.002493585074262228
+    },
+    {
+      "layer": 11,
+      "matrix": "self_attn.out_proj",
+      "wbits": 2,
+      "err_search": 2.084672292073568,
+      "err_tube_refit": 1.859592119852702,
+      "kl_search": 0.003010418702615425,
+      "kl_tube_refit": 0.0030774358165217564
+    },
+    {
+      "layer": 11,
+      "matrix": "fc1",
+      "wbits": 3,
+      "err_search": 5.9451649983723955,
+      "err_tube_refit": 5.905282338460286,
+      "kl_search": 0.0035869682469638065,
+      "kl_tube_refit": 0.0035240984871052206
+    },
+    {
+      "layer": 11,
+      "matrix": "fc2",
+      "wbits": 2,
+      "err_search": 5.218249320983887,
+      "err_tube_refit": 3.980745315551758,
+      "kl_search": 0.00886991698644124,
+      "kl_tube_refit": 0.008240176772233099
+    }
+  ],
+  "git": {
+    "commit": "21ca1a1",
+    "dirty": false
+  }
+}

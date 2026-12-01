@@ -1775,5 +1775,1113 @@
     },
     "H_zero": 2.743382793847147,
     "bits_zero": 2.947425597757191
+  },
+  {
+    "config": "tubo admmH kfac 3.0 g256 refit",
+    "seed": 42,
+    "model": "facebook/opt-125m",
+    "gamma": 0.0,
+    "ppl_val": 36.37311553955078,
+    "ppl": 35.00960159301758,
+    "bits": 2.7607349113181785,
+    "wbits": 2.5,
+    "git": {
+      "commit": "75bf67c",
+      "dirty": false
+    },
+    "H_zero": 2.3424833446768893,
+    "bits_zero": 2.603218255995068
+  },
+  {
+    "config": "tubo admmH kfac 3.5 g256 refit",
+    "seed": 42,
+    "model": "facebook/opt-125m",
+    "gamma": 0.0,
+    "ppl_val": 31.669376373291016,
+    "ppl": 30.450834274291992,
+    "bits": 3.2608496819013433,
+    "wbits": 3.0,
+    "git": {
+      "commit": "75bf67c",
+      "dirty": false
+    },
+    "H_zero": 2.827230972660371,
+    "bits_zero": 3.0880806545617143
+  },
+  {
+    "config": "tubo admmH kfac 3.0 g256 refit",
+    "seed": 0,
+    "model": "facebook/opt-125m",
+    "gamma": 0.0,
+    "ppl_val": 36.25973892211914,
+    "ppl": 34.843441009521484,
+    "bits": 2.760748827898944,
+    "wbits": 2.5,
+    "git": {
+      "commit": "75bf67c",
+      "dirty": false
+    },
+    "H_zero": 2.3434335824311274,
+    "bits_zero": 2.6041824103300715
+  },
+  {
+    "config": "tubo admmH kfac 3.5 g256 refit",
+    "seed": 0,
+    "model": "facebook/opt-125m",
+    "gamma": 0.0,
+    "ppl_val": 31.878435134887695,
+    "ppl": 30.564899444580078,
+    "bits": 3.260832139003424,
+    "wbits": 3.0,
+    "git": {
+      "commit": "75bf67c",
+      "dirty": false
+    },
+    "H_zero": 2.8246190291291087,
+    "bits_zero": 3.0854511681325327
+  },
+  {
+    "config": "tubo admmH kfac 3.0 g256 search layers",
+    "seed": 42,
+    "model": "facebook/opt-125m",
+    "gamma": 0.0,
+    "ppl_val": 35.522003173828125,
+    "ppl": 34.11663818359375,
+    "bits": 2.760778756789219,
+    "wbits": 2.5,
+    "git": {
+      "commit": "467ae17",
+      "dirty": false
+    },
+    "layers": [
+      {
+        "layer": 0,
+        "matrix": "self_attn.k_proj",
+        "wbits": 2,
+        "err": 71.80293782552083,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 0,
+        "matrix": "self_attn.v_proj",
+        "wbits": 3,
+        "err": 0.5958234469095866,
+        "bits": 3.2932603624131946
+      },
+      {
+        "layer": 0,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 21.222047170003254,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 0,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.04399774968624115,
+        "bits": 2.296810574001736
+      },
+      {
+        "layer": 0,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 0.5826752980550131,
+        "bits": 3.2489810519748263
+      },
+      {
+        "layer": 0,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.20492873589197794,
+        "bits": 2.244099934895833
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.k_proj",
+        "wbits": 2,
+        "err": 50.32304382324219,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.v_proj",
+        "wbits": 3,
+        "err": 0.6252612272898356,
+        "bits": 3.2932603624131946
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 45.613372802734375,
+        "bits": 2.2918870713975696
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.044654915730158486,
+        "bits": 2.2931111653645835
+      },
+      {
+        "layer": 1,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 1.447733720143636,
+        "bits": 3.246347215440538
+      },
+      {
+        "layer": 1,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.23992284138997397,
+        "bits": 2.245103624131944
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 19.822168986002605,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.10470511515935262,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 18.758285522460938,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.0583968311548233,
+        "bits": 2.2945149739583335
+      },
+      {
+        "layer": 2,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 1.4063766797383626,
+        "bits": 3.245937771267361
+      },
+      {
+        "layer": 2,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.22745790084203085,
+        "bits": 2.24530029296875
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 18.480892181396484,
+        "bits": 3.291934543185764
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.14705748359362283,
+        "bits": 5.293260362413194
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 17.70976384480794,
+        "bits": 3.2906087239583335
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.06714387238025665,
+        "bits": 2.2919108072916665
+      },
+      {
+        "layer": 3,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 4.259080251057942,
+        "bits": 2.2460683186848955
+      },
+      {
+        "layer": 3,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.13799742857615152,
+        "bits": 2.245225694444444
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 26.768758138020832,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.19612852732340494,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 28.15345509847005,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.10273770491282146,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 4,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 8.108819961547852,
+        "bits": 2.245997111002604
+      },
+      {
+        "layer": 4,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.38380662600199383,
+        "bits": 2.244845920138889
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 30.261693318684895,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.18554105361302695,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 158.3283487955729,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.17569329341252646,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 5,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 7.423895517985026,
+        "bits": 2.243760850694444
+      },
+      {
+        "layer": 5,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.5754609107971191,
+        "bits": 2.2451171875
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 32.428568522135414,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.2601077953974406,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 157.98868815104166,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.24690894285837808,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 6,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 1.7159072558085124,
+        "bits": 3.243772718641493
+      },
+      {
+        "layer": 6,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.719588836034139,
+        "bits": 2.245083279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 41.800750732421875,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.290229598681132,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 40.71966552734375,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.out_proj",
+        "wbits": 3,
+        "err": 0.08072454730669658,
+        "bits": 3.291934543185764
+      },
+      {
+        "layer": 7,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 2.2194124857584634,
+        "bits": 3.2437667846679688
+      },
+      {
+        "layer": 7,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.9107243220011393,
+        "bits": 2.2456732855902777
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 40.735374450683594,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.42227288087209064,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 45.521881103515625,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.5439008076985677,
+        "bits": 2.2932603624131946
+      },
+      {
+        "layer": 8,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 13.155611673990885,
+        "bits": 2.243772718641493
+      },
+      {
+        "layer": 8,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 1.8989194234212239,
+        "bits": 2.245361328125
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 42.35767618815104,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.v_proj",
+        "wbits": 4,
+        "err": 1.7301276524861653,
+        "bits": 4.291958279079861
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 44.498758951822914,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.out_proj",
+        "wbits": 3,
+        "err": 0.25463298956553143,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 9,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 15.66738764444987,
+        "bits": 2.2437489827473955
+      },
+      {
+        "layer": 9,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 1.884159247080485,
+        "bits": 2.246127658420139
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 37.85491943359375,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.5542176167170206,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 157.13553873697916,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 1.2605716387430828,
+        "bits": 2.2945624457465277
+      },
+      {
+        "layer": 10,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 19.199556986490887,
+        "bits": 2.243772718641493
+      },
+      {
+        "layer": 10,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 2.920592943827311,
+        "bits": 2.246080186631944
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.k_proj",
+        "wbits": 2,
+        "err": 156.60050455729166,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.v_proj",
+        "wbits": 4,
+        "err": 2.701928456624349,
+        "bits": 4.291958279079861
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 140.28995768229166,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 2.344292958577474,
+        "bits": 2.295864529079861
+      },
+      {
+        "layer": 11,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 5.274914741516113,
+        "bits": 3.2437667846679688
+      },
+      {
+        "layer": 11,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 4.726785024007161,
+        "bits": 2.245713975694444
+      }
+    ],
+    "H_zero": 2.2806005672030554,
+    "bits_zero": 2.5413793239922744
+  },
+  {
+    "config": "tubo admmH kfac 3.0 g256 refit layers",
+    "seed": 42,
+    "model": "facebook/opt-125m",
+    "gamma": 0.0,
+    "ppl_val": 36.10565948486328,
+    "ppl": 34.79778289794922,
+    "bits": 2.7606032571674866,
+    "wbits": 2.5,
+    "git": {
+      "commit": "467ae17",
+      "dirty": false
+    },
+    "layers": [
+      {
+        "layer": 0,
+        "matrix": "self_attn.k_proj",
+        "wbits": 2,
+        "err": 67.59891764322917,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 0,
+        "matrix": "self_attn.v_proj",
+        "wbits": 3,
+        "err": 0.5832110246022543,
+        "bits": 3.2932603624131946
+      },
+      {
+        "layer": 0,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 20.73804982503255,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 0,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.037428826093673706,
+        "bits": 2.296810574001736
+      },
+      {
+        "layer": 0,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 0.5624653100967407,
+        "bits": 3.2489810519748263
+      },
+      {
+        "layer": 0,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.2075538436571757,
+        "bits": 2.2442762586805554
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.k_proj",
+        "wbits": 2,
+        "err": 42.628255208333336,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.v_proj",
+        "wbits": 3,
+        "err": 0.6153068542480469,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 40.24064636230469,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 1,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.03991672148307165,
+        "bits": 2.29254150390625
+      },
+      {
+        "layer": 1,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 1.4249289830525715,
+        "bits": 3.2450332641601562
+      },
+      {
+        "layer": 1,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.18377292156219482,
+        "bits": 2.245103624131944
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 18.44994862874349,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.09249365329742432,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 17.618329366048176,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 2,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.05082887411117554,
+        "bits": 2.295864529079861
+      },
+      {
+        "layer": 2,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 1.3159775733947754,
+        "bits": 3.24603271484375
+      },
+      {
+        "layer": 2,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.17275639375050864,
+        "bits": 2.2453138563368054
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 17.82214609781901,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.13101876775423685,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 17.028483072916668,
+        "bits": 3.2906087239583335
+      },
+      {
+        "layer": 3,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.05764628450075785,
+        "bits": 2.2918870713975696
+      },
+      {
+        "layer": 3,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 4.119771957397461,
+        "bits": 2.2447484334309893
+      },
+      {
+        "layer": 3,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.13470213611920676,
+        "bits": 2.2446356879340277
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 25.81988525390625,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.1769974629084269,
+        "bits": 5.293260362413194
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 27.088839213053387,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 4,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.09181074301401775,
+        "bits": 2.2918158637152777
+      },
+      {
+        "layer": 4,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 7.007760365804036,
+        "bits": 2.246080186631944
+      },
+      {
+        "layer": 4,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.44615193208058673,
+        "bits": 2.2450358072916665
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 29.258921305338543,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.169239342212677,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 140.08964029947916,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 5,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.15862931807835898,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 5,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 6.492571512858073,
+        "bits": 2.243772718641493
+      },
+      {
+        "layer": 5,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.5489548842112223,
+        "bits": 2.245090060763889
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 31.20824686686198,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.2423293193181356,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 136.62910970052084,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 6,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.23039666811625162,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 6,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 1.6330286661783855,
+        "bits": 3.243772718641493
+      },
+      {
+        "layer": 6,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.7038218975067139,
+        "bits": 2.245083279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 40.401929219563804,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.2869531512260437,
+        "bits": 5.290656195746528
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 39.62932332356771,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "self_attn.out_proj",
+        "wbits": 3,
+        "err": 0.08110617597897847,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 7,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 2.1082828839619956,
+        "bits": 3.243772718641493
+      },
+      {
+        "layer": 7,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 0.8645195960998535,
+        "bits": 2.2453748914930554
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 39.46113586425781,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.4024163484573364,
+        "bits": 5.290656195746528
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 44.095804850260414,
+        "bits": 3.291958279079861
+      },
+      {
+        "layer": 8,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 0.5503927071889242,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 8,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 11.664077758789062,
+        "bits": 2.243772718641493
+      },
+      {
+        "layer": 8,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 1.4145914713541667,
+        "bits": 2.2454359266493054
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 41.253133138020836,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.v_proj",
+        "wbits": 4,
+        "err": 1.6601956685384114,
+        "bits": 4.290656195746528
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.q_proj",
+        "wbits": 3,
+        "err": 43.662679036458336,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 9,
+        "matrix": "self_attn.out_proj",
+        "wbits": 3,
+        "err": 0.2378357450167338,
+        "bits": 3.2932603624131946
+      },
+      {
+        "layer": 9,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 15.093622843424479,
+        "bits": 2.2424647013346353
+      },
+      {
+        "layer": 9,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 1.8427545229593914,
+        "bits": 2.246127658420139
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.k_proj",
+        "wbits": 3,
+        "err": 37.04131571451823,
+        "bits": 3.2906561957465277
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.v_proj",
+        "wbits": 5,
+        "err": 0.5430140892664591,
+        "bits": 5.291958279079861
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 146.4776407877604,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 10,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 1.163818359375,
+        "bits": 2.2945624457465277
+      },
+      {
+        "layer": 10,
+        "matrix": "fc1",
+        "wbits": 2,
+        "err": 18.490816752115887,
+        "bits": 2.243772718641493
+      },
+      {
+        "layer": 10,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 3.1145029067993164,
+        "bits": 2.2457953559027777
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.k_proj",
+        "wbits": 2,
+        "err": 135.20325724283853,
+        "bits": 2.2906561957465277
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.v_proj",
+        "wbits": 4,
+        "err": 2.614062945048014,
+        "bits": 4.290656195746528
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.q_proj",
+        "wbits": 2,
+        "err": 133.28885904947916,
+        "bits": 2.291958279079861
+      },
+      {
+        "layer": 11,
+        "matrix": "self_attn.out_proj",
+        "wbits": 2,
+        "err": 2.0839977264404297,
+        "bits": 2.2971666124131946
+      },
+      {
+        "layer": 11,
+        "matrix": "fc1",
+        "wbits": 3,
+        "err": 5.172513008117676,
+        "bits": 3.24375491672092
+      },
+      {
+        "layer": 11,
+        "matrix": "fc2",
+        "wbits": 2,
+        "err": 3.6441659927368164,
+        "bits": 2.2456461588541665
+      }
+    ],
+    "H_zero": 2.3420253767356805,
+    "bits_zero": 2.602628633903167
   }
 ]

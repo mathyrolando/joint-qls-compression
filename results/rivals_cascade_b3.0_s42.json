@@ -1,0 +1,307 @@
+{
+  "model": "facebook/opt-125m",
+  "budget": 3.0,
+  "seed": 42,
+  "eps": 1e-05,
+  "arm_cfgs": {
+    "tube": {
+      "mode": "tube",
+      "wbits": 3,
+      "r": 0,
+      "sparsity": 0.0025,
+      "groupsize": 256,
+      "l_bits": 3,
+      "s_val_bits": 4,
+      "s_index": "rowcount",
+      "alpha_min": 0.7,
+      "quantizer": "admm_h",
+      "grid": "search",
+      "true_sequential": true
+    },
+    "gptq_g192": {
+      "mode": "q_bitmap",
+      "groupsize": 192,
+      "quantizer": "gptq",
+      "true_sequential": true
+    },
+    "gptq_g128": {
+      "mode": "q_bitmap",
+      "groupsize": 128,
+      "quantizer": "gptq",
+      "true_sequential": true
+    },
+    "srr_r4": {
+      "mode": "srr",
+      "r": 4,
+      "groupsize": 256,
+      "l_bits": 16,
+      "alpha_min": 0.7,
+      "quantizer": "admm_h",
+      "true_sequential": true
+    },
+    "awq_g192": {
+      "awq": true,
+      "groupsize": 192
+    },
+    "awq_g128": {
+      "awq": true,
+      "groupsize": 128
+    }
+  },
+  "bit_map": {
+    "0.self_attn.k_proj": 2,
+    "0.self_attn.v_proj": 3,
+    "0.self_attn.q_proj": 3,
+    "0.self_attn.out_proj": 2,
+    "0.fc1": 3,
+    "0.fc2": 2,
+    "1.self_attn.k_proj": 2,
+    "1.self_attn.v_proj": 3,
+    "1.self_attn.q_proj": 2,
+    "1.self_attn.out_proj": 2,
+    "1.fc1": 3,
+    "1.fc2": 2,
+    "2.self_attn.k_proj": 3,
+    "2.self_attn.v_proj": 5,
+    "2.self_attn.q_proj": 3,
+    "2.self_attn.out_proj": 2,
+    "2.fc1": 3,
+    "2.fc2": 2,
+    "3.self_attn.k_proj": 3,
+    "3.self_attn.v_proj": 5,
+    "3.self_attn.q_proj": 3,
+    "3.self_attn.out_proj": 2,
+    "3.fc1": 2,
+    "3.fc2": 2,
+    "4.self_attn.k_proj": 3,
+    "4.self_attn.v_proj": 5,
+    "4.self_attn.q_proj": 3,
+    "4.self_attn.out_proj": 2,
+    "4.fc1": 2,
+    "4.fc2": 2,
+    "5.self_attn.k_proj": 3,
+    "5.self_attn.v_proj": 5,
+    "5.self_attn.q_proj": 2,
+    "5.self_attn.out_proj": 2,
+    "5.fc1": 2,
+    "5.fc2": 2,
+    "6.self_attn.k_proj": 3,
+    "6.self_attn.v_proj": 5,
+    "6.self_attn.q_proj": 2,
+    "6.self_attn.out_proj": 2,
+    "6.fc1": 3,
+    "6.fc2": 2,
+    "7.self_attn.k_proj": 3,
+    "7.self_attn.v_proj": 5,
+    "7.self_attn.q_proj": 3,
+    "7.self_attn.out_proj": 3,
+    "7.fc1": 3,
+    "7.fc2": 2,
+    "8.self_attn.k_proj": 3,
+    "8.self_attn.v_proj": 5,
+    "8.self_attn.q_proj": 3,
+    "8.self_attn.out_proj": 2,
+    "8.fc1": 2,
+    "8.fc2": 2,
+    "9.self_attn.k_proj": 3,
+    "9.self_attn.v_proj": 4,
+    "9.self_attn.q_proj": 3,
+    "9.self_attn.out_proj": 3,
+    "9.fc1": 2,
+    "9.fc2": 2,
+    "10.self_attn.k_proj": 3,
+    "10.self_attn.v_proj": 5,
+    "10.self_attn.q_proj": 2,
+    "10.self_attn.out_proj": 2,
+    "10.fc1": 2,
+    "10.fc2": 2,
+    "11.self_attn.k_proj": 2,
+    "11.self_attn.v_proj": 4,
+    "11.self_attn.q_proj": 2,
+    "11.self_attn.out_proj": 2,
+    "11.fc1": 3,
+    "11.fc2": 2
+  },
+  "arms": {
+    "tube": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.66385351581338,
+      "kl_val": 0.24726116470992565,
+      "ppl_val": 36.12416458129883,
+      "ppl_test": 34.69888687133789
+    },
+    "gptq_g192": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 0.43797289952635765,
+      "ppl_val": 44.469058990478516,
+      "ppl_test": 42.707763671875
+    },
+    "gptq_g128": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 0.38094700686633587,
+      "ppl_val": 41.679954528808594,
+      "ppl_test": 39.926475524902344
+    },
+    "srr_r4": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 0.3236418850719929,
+      "ppl_val": 38.49154281616211,
+      "ppl_test": 37.085479736328125
+    },
+    "awq_g192": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 2.1284422427415848,
+      "ppl_val": 236.7461700439453,
+      "ppl_test": 219.3955535888672
+    },
+    "awq_g128": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 1.7702499628067017,
+      "ppl_val": 173.2460174560547,
+      "ppl_test": 160.70590209960938
+    },
+    "tube#k1": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6638120721887657,
+      "kl_val": 0.24461618345230818,
+      "ppl_val": 35.82181167602539,
+      "ppl_test": 34.41301345825195
+    },
+    "gptq_g192#k1": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 0.4393418114632368,
+      "ppl_val": 44.70174789428711,
+      "ppl_test": 42.62443161010742
+    },
+    "gptq_g128#k1": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 0.37843533605337143,
+      "ppl_val": 41.802242279052734,
+      "ppl_test": 39.93761444091797
+    },
+    "srr_r4#k1": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 0.3071100376546383,
+      "ppl_val": 38.13212203979492,
+      "ppl_test": 36.596702575683594
+    },
+    "awq_g192#k1": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 2.1294725835323334,
+      "ppl_val": 236.2994384765625,
+      "ppl_test": 218.97352600097656
+    },
+    "awq_g128#k1": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 1.767331063747406,
+      "ppl_val": 173.223876953125,
+      "ppl_test": 160.60501098632812
+    },
+    "tube#k2": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.663838045096692,
+      "kl_val": 0.24072886537760496,
+      "ppl_val": 36.0634880065918,
+      "ppl_test": 34.63021469116211
+    },
+    "gptq_g192#k2": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 0.434954633936286,
+      "ppl_val": 44.71248245239258,
+      "ppl_test": 42.72444534301758
+    },
+    "gptq_g128#k2": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 0.37574957869946957,
+      "ppl_val": 41.319862365722656,
+      "ppl_test": 39.67660903930664
+    },
+    "srr_r4#k2": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 0.3302545454353094,
+      "ppl_val": 38.43611526489258,
+      "ppl_test": 36.88270568847656
+    },
+    "awq_g192#k2": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.6666666666666665,
+      "kl_val": 2.1427082791924477,
+      "ppl_val": 238.77110290527344,
+      "ppl_test": 221.28294372558594
+    },
+    "awq_g128#k2": {
+      "git": {
+        "commit": "94f5d26",
+        "dirty": false
+      },
+      "bits": 2.75,
+      "kl_val": 1.7674460634589195,
+      "ppl_val": 172.85818481445312,
+      "ppl_test": 160.4102325439453
+    }
+  }
+}

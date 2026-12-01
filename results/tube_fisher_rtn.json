@@ -1,0 +1,210 @@
+{
+  "model": "facebook/opt-125m",
+  "budget": 3.0,
+  "seed": 42,
+  "tube": {
+    "rank": 16,
+    "sparsity": 0.0025,
+    "groupsize": 256,
+    "l_bits": 3,
+    "s_val_bits": 4,
+    "s_index": "rowcount",
+    "alpha_min": 0.7,
+    "quantizer": "admm_h"
+  },
+  "rows": [
+    {
+      "layer": 2,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "model_pred": {
+        "tube": 0.0002639402893019473,
+        "tube_refit": 0.0001881799014961037
+      },
+      "admm_search": 0.0003604067642299924,
+      "admm_tube_refit": 0.0014135298260953277,
+      "tube": {
+        "pred_width": 0.0002096713287755847,
+        "pred_clip": 5.426894495030865e-05,
+        "pred_clip_intzero": 5.574806436925428e-05,
+        "rtn": 0.0002543383943702793,
+        "frac_clipped": 0.0666266530752182,
+        "width_over_range": 0.7377911806106567
+      },
+      "tube_refit": {
+        "pred_width": 0.00015977173461578786,
+        "pred_clip": 2.840815159288468e-05,
+        "pred_clip_intzero": 3.052085503441049e-05,
+        "rtn": 0.0002354167118028272,
+        "frac_clipped": 0.0782402902841568,
+        "width_over_range": 0.7210736870765686
+      }
+    },
+    {
+      "layer": 4,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "model_pred": {
+        "tube": 0.002647812565962359,
+        "tube_refit": 0.001406693421420106
+      },
+      "admm_search": 0.0022368321078829467,
+      "admm_tube_refit": 0.02185768145136535,
+      "tube": {
+        "pred_width": 0.0025469132233411074,
+        "pred_clip": 0.00010089897477882914,
+        "pred_clip_intzero": 0.00010355741505918559,
+        "rtn": 0.00045949540799483657,
+        "frac_clipped": 0.0739424005150795,
+        "width_over_range": 0.7253621220588684
+      },
+      "tube_refit": {
+        "pred_width": 0.0011622975580394268,
+        "pred_clip": 0.00024439581829938106,
+        "pred_clip_intzero": 0.00024953884349088185,
+        "rtn": 0.000998146366328001,
+        "frac_clipped": 0.1259935200214386,
+        "width_over_range": 0.6660980582237244
+      }
+    },
+    {
+      "layer": 5,
+      "matrix": "fc1",
+      "wbits": 2,
+      "model_pred": {
+        "tube": 0.03780510595807998,
+        "tube_refit": 0.02036867610421278
+      },
+      "admm_search": 0.012908370466902852,
+      "admm_tube_refit": 0.026631916873157024,
+      "tube": {
+        "pred_width": 0.03651025518774986,
+        "pred_clip": 0.001294850866543129,
+        "pred_clip_intzero": 0.010239252820611,
+        "rtn": 0.034956786781549454,
+        "frac_clipped": 0.15883509814739227,
+        "width_over_range": 0.5978251099586487
+      },
+      "tube_refit": {
+        "pred_width": 0.01799437403678894,
+        "pred_clip": 0.0023743047495372593,
+        "pred_clip_intzero": 0.011962521588429809,
+        "rtn": 0.0207309378311038,
+        "frac_clipped": 0.32208251953125,
+        "width_over_range": 0.403094083070755
+      }
+    },
+    {
+      "layer": 5,
+      "matrix": "fc2",
+      "wbits": 2,
+      "model_pred": {
+        "tube": 0.05164772360894157,
+        "tube_refit": 0.028099550007652078
+      },
+      "admm_search": 0.009064438519999385,
+      "admm_tube_refit": 0.008196228998713195,
+      "tube": {
+        "pred_width": 0.05119293928146362,
+        "pred_clip": 0.0004547888456727378,
+        "pred_clip_intzero": 0.0016922093054745346,
+        "rtn": 0.03544013202190399,
+        "frac_clipped": 0.08862771093845367,
+        "width_over_range": 0.653839647769928
+      },
+      "tube_refit": {
+        "pred_width": 0.026632919907569885,
+        "pred_clip": 0.0014666299102827907,
+        "pred_clip_intzero": 0.004654043703339994,
+        "rtn": 0.01990297995507717,
+        "frac_clipped": 0.20082135498523712,
+        "width_over_range": 0.43908825516700745
+      }
+    },
+    {
+      "layer": 6,
+      "matrix": "self_attn.v_proj",
+      "wbits": 5,
+      "model_pred": {
+        "tube": 0.001980467785370523,
+        "tube_refit": 0.0011317041781321046
+      },
+      "admm_search": 0.0017010454612318426,
+      "admm_tube_refit": 0.06196430139243603,
+      "tube": {
+        "pred_width": 0.0018792867194861174,
+        "pred_clip": 0.00010118102727574296,
+        "pred_clip_intzero": 0.00010397351979918312,
+        "rtn": 0.0006286871321208309,
+        "frac_clipped": 0.0697835311293602,
+        "width_over_range": 0.739033579826355
+      },
+      "tube_refit": {
+        "pred_width": 0.0009264209656976163,
+        "pred_clip": 0.00020528307868517004,
+        "pred_clip_intzero": 0.00021057812045910396,
+        "rtn": 0.000566742557566613,
+        "frac_clipped": 0.1124064102768898,
+        "width_over_range": 0.6901777386665344
+      }
+    },
+    {
+      "layer": 9,
+      "matrix": "self_attn.v_proj",
+      "wbits": 4,
+      "model_pred": {
+        "tube": 0.012689768217533542,
+        "tube_refit": 0.00565042512504389
+      },
+      "admm_search": 0.0013943767189630307,
+      "admm_tube_refit": 0.03519769571721554,
+      "tube": {
+        "pred_width": 0.012567073106765747,
+        "pred_clip": 0.00012269711987755727,
+        "pred_clip_intzero": 0.0001375211613776628,
+        "rtn": 0.0005060458352090791,
+        "frac_clipped": 0.083235003054142,
+        "width_over_range": 0.7030300498008728
+      },
+      "tube_refit": {
+        "pred_width": 0.005061371251940727,
+        "pred_clip": 0.0005890540051041171,
+        "pred_clip_intzero": 0.0006191280263010412,
+        "rtn": 0.0009296481439378113,
+        "frac_clipped": 0.1592627614736557,
+        "width_over_range": 0.6215173006057739
+      }
+    },
+    {
+      "layer": 11,
+      "matrix": "self_attn.k_proj",
+      "wbits": 2,
+      "model_pred": {
+        "tube": 0.00628936040460514,
+        "tube_refit": 0.0032520996040176454
+      },
+      "admm_search": 0.00904452963732183,
+      "admm_tube_refit": 0.03460334427654743,
+      "tube": {
+        "pred_width": 0.004974657204002142,
+        "pred_clip": 0.001314703345997259,
+        "pred_clip_intzero": 0.002885619178414345,
+        "rtn": 0.008877204149030149,
+        "frac_clipped": 0.167843297123909,
+        "width_over_range": 0.5894374847412109
+      },
+      "tube_refit": {
+        "pred_width": 0.002677743323147297,
+        "pred_clip": 0.000574356090510264,
+        "pred_clip_intzero": 0.00136764592025429,
+        "rtn": 0.0033571900567039847,
+        "frac_clipped": 0.2573343813419342,
+        "width_over_range": 0.47484907507896423
+      }
+    }
+  ],
+  "git": {
+    "commit": "254d0b0",
+    "dirty": false
+  }
+}

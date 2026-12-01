@@ -1,0 +1,701 @@
+{
+  "git": {
+    "commit": "c48f528",
+    "dirty": true
+  },
+  "budget": 3.0,
+  "seed": 42,
+  "seconds": 3555.5077414512634,
+  "summary": {
+    "n": 72,
+    "fisher_sum_actual": 0.3752271635214437,
+    "fisher_sum_v3": 0.31342719764570853,
+    "fisher_sum_ratio": 0.8352998613006775,
+    "fisher_ratio_median": 0.8607364772284075,
+    "f_ratio_median": 0.8101232383240229,
+    "by_bits": {
+      "2": {
+        "n": 36,
+        "share_of_fisher_actual": 0.849817231677137,
+        "fisher_sum_actual": 0.3188745093538577,
+        "fisher_sum_v3": 0.2597386112560558,
+        "fisher_ratio_median": 0.8244712508933134,
+        "f_ratio_median": 0.737152514231046
+      },
+      "3": {
+        "n": 26,
+        "share_of_fisher_actual": 0.14638795123339587,
+        "fisher_sum_actual": 0.05492873571502256,
+        "fisher_sum_v3": 0.05298565534533883,
+        "fisher_ratio_median": 1.0208676066126277,
+        "f_ratio_median": 1.0165077281390018
+      },
+      "4": {
+        "n": 2,
+        "share_of_fisher_actual": 0.001356710153575346,
+        "fisher_sum_actual": 0.0005090745026468193,
+        "fisher_sum_v3": 0.00029347624155198033,
+        "fisher_ratio_median": 0.5771367168854379,
+        "f_ratio_median": 0.9361191579740813
+      },
+      "5": {
+        "n": 8,
+        "share_of_fisher_actual": 0.002438106935891672,
+        "fisher_sum_actual": 0.0009148439499165904,
+        "fisher_sum_v3": 0.00040945480276185516,
+        "fisher_ratio_median": 0.5372374161094875,
+        "f_ratio_median": 0.7639284353123723
+      }
+    }
+  },
+  "per_matrix": [
+    {
+      "layer_idx": 0,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 2,
+      "f_actual": 404.34051513671875,
+      "f_v3": 318.51348876953125,
+      "fisher_actual": 0.007970345248529504,
+      "fisher_v3": 0.00695273714631966
+    },
+    {
+      "layer_idx": 0,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 3,
+      "f_actual": 1.439223289489746,
+      "f_v3": 1.394507884979248,
+      "fisher_actual": 0.0011704599591736836,
+      "fisher_v3": 0.0010109266484791682
+    },
+    {
+      "layer_idx": 0,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 80.30586242675781,
+      "f_v3": 79.50972747802734,
+      "fisher_actual": 0.001525259453050965,
+      "fisher_v3": 0.0012368719510383566
+    },
+    {
+      "layer_idx": 0,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 4.6627302169799805,
+      "f_v3": 3.4534475803375244,
+      "fisher_actual": 0.003381111564122331,
+      "fisher_v3": 0.0032083659021151572
+    },
+    {
+      "layer_idx": 0,
+      "layer_name": "fc1",
+      "wbits": 3,
+      "f_actual": 33.902042388916016,
+      "f_v3": 32.94255065917969,
+      "fisher_actual": 0.008177123181350306,
+      "fisher_v3": 0.008590842176928595
+    },
+    {
+      "layer_idx": 0,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 46.43721008300781,
+      "f_v3": 40.49242401123047,
+      "fisher_actual": 0.012279681511406798,
+      "fisher_v3": 0.011568800414770174
+    },
+    {
+      "layer_idx": 1,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 2,
+      "f_actual": 176.1533203125,
+      "f_v3": 142.9951171875,
+      "fisher_actual": 0.0007723815996453371,
+      "fisher_v3": 0.0007022158535618618
+    },
+    {
+      "layer_idx": 1,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 3,
+      "f_actual": 0.8366023302078247,
+      "f_v3": 0.860267162322998,
+      "fisher_actual": 0.0003720119438330233,
+      "fisher_v3": 0.0003698118033814287
+    },
+    {
+      "layer_idx": 1,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 2,
+      "f_actual": 146.588134765625,
+      "f_v3": 103.64328002929688,
+      "fisher_actual": 0.00126713800996098,
+      "fisher_v3": 0.0010294100837623854
+    },
+    {
+      "layer_idx": 1,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 7.917253017425537,
+      "f_v3": 5.849551200866699,
+      "fisher_actual": 0.0023931767277426503,
+      "fisher_v3": 0.0018488486018537502
+    },
+    {
+      "layer_idx": 1,
+      "layer_name": "fc1",
+      "wbits": 3,
+      "f_actual": 10.728684425354004,
+      "f_v3": 10.312023162841797,
+      "fisher_actual": 0.004017929068161977,
+      "fisher_v3": 0.0033401409961641808
+    },
+    {
+      "layer_idx": 1,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 136.3434295654297,
+      "f_v3": 84.66777801513672,
+      "fisher_actual": 0.011884986880758968,
+      "fisher_v3": 0.008700980167007422
+    },
+    {
+      "layer_idx": 2,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 15.036956787109375,
+      "f_v3": 17.639184951782227,
+      "fisher_actual": 0.0003849361136844533,
+      "fisher_v3": 0.0004755056507655972
+    },
+    {
+      "layer_idx": 2,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.04788847640156746,
+      "f_v3": 0.036812856793403625,
+      "fisher_actual": 3.0400809704622223e-05,
+      "fisher_v3": 2.634376829897037e-05
+    },
+    {
+      "layer_idx": 2,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 12.81629753112793,
+      "f_v3": 14.015938758850098,
+      "fisher_actual": 0.0006246074516550117,
+      "fisher_v3": 0.0006082201267404693
+    },
+    {
+      "layer_idx": 2,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 5.877864837646484,
+      "f_v3": 4.243375778198242,
+      "fisher_actual": 0.0024808571987605605,
+      "fisher_v3": 0.0019868598311521537
+    },
+    {
+      "layer_idx": 2,
+      "layer_name": "fc1",
+      "wbits": 3,
+      "f_actual": 17.838367462158203,
+      "f_v3": 15.082865715026855,
+      "fisher_actual": 0.0031749585795689626,
+      "fisher_v3": 0.002894108604966387
+    },
+    {
+      "layer_idx": 2,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 109.21820831298828,
+      "f_v3": 80.32661437988281,
+      "fisher_actual": 0.00845504426181663,
+      "fisher_v3": 0.006633810030192787
+    },
+    {
+      "layer_idx": 3,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 11.640266418457031,
+      "f_v3": 12.639034271240234,
+      "fisher_actual": 0.0002503522761001369,
+      "fisher_v3": 0.00029028139736046445
+    },
+    {
+      "layer_idx": 3,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.06675250828266144,
+      "f_v3": 0.06845182180404663,
+      "fisher_actual": 3.7612575506080866e-05,
+      "fisher_v3": 3.777152782453475e-05
+    },
+    {
+      "layer_idx": 3,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 10.792678833007812,
+      "f_v3": 11.511188507080078,
+      "fisher_actual": 0.00042512226156741947,
+      "fisher_v3": 0.00042791419988736355
+    },
+    {
+      "layer_idx": 3,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 9.96518325805664,
+      "f_v3": 7.272357940673828,
+      "fisher_actual": 0.002561599559768565,
+      "fisher_v3": 0.001933006569471287
+    },
+    {
+      "layer_idx": 3,
+      "layer_name": "fc1",
+      "wbits": 2,
+      "f_actual": 70.23173522949219,
+      "f_v3": 48.302974700927734,
+      "fisher_actual": 0.007906421415483736,
+      "fisher_v3": 0.006228053186922144
+    },
+    {
+      "layer_idx": 3,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 145.10496520996094,
+      "f_v3": 101.73905944824219,
+      "fisher_actual": 0.004595734333833232,
+      "fisher_v3": 0.004958925533421336
+    },
+    {
+      "layer_idx": 4,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 13.266759872436523,
+      "f_v3": 11.701364517211914,
+      "fisher_actual": 0.0006784414288776893,
+      "fisher_v3": 0.0014157190559910382
+    },
+    {
+      "layer_idx": 4,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.01738068088889122,
+      "f_v3": 0.013194305822253227,
+      "fisher_actual": 6.63974894065114e-05,
+      "fisher_v3": 5.312947199121828e-05
+    },
+    {
+      "layer_idx": 4,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 14.1890287399292,
+      "f_v3": 15.200568199157715,
+      "fisher_actual": 0.0005723130187608971,
+      "fisher_v3": 0.0006426353808857267
+    },
+    {
+      "layer_idx": 4,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 9.790438652038574,
+      "f_v3": 7.076207160949707,
+      "fisher_actual": 0.0029185469385980545,
+      "fisher_v3": 0.002265882133357015
+    },
+    {
+      "layer_idx": 4,
+      "layer_name": "fc1",
+      "wbits": 2,
+      "f_actual": 92.48858642578125,
+      "f_v3": 68.55641174316406,
+      "fisher_actual": 0.01465566941771154,
+      "fisher_v3": 0.011477220715869912
+    },
+    {
+      "layer_idx": 4,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 114.88296508789062,
+      "f_v3": 82.31612396240234,
+      "fisher_actual": 0.008734370957729392,
+      "fisher_v3": 0.008193092218173109
+    },
+    {
+      "layer_idx": 5,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 19.34202003479004,
+      "f_v3": 22.22107696533203,
+      "fisher_actual": 0.0005945052642000858,
+      "fisher_v3": 0.0007890844579818931
+    },
+    {
+      "layer_idx": 5,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.07312431931495667,
+      "f_v3": 0.06369340419769287,
+      "fisher_actual": 9.785734465461044e-05,
+      "fisher_v3": 6.28242422116517e-05
+    },
+    {
+      "layer_idx": 5,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 2,
+      "f_actual": 86.083251953125,
+      "f_v3": 78.87560272216797,
+      "fisher_actual": 0.0021383143157486075,
+      "fisher_v3": 0.0022561072760993845
+    },
+    {
+      "layer_idx": 5,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 10.083765029907227,
+      "f_v3": 7.1624016761779785,
+      "fisher_actual": 0.003623445224364174,
+      "fisher_v3": 0.002714612758454486
+    },
+    {
+      "layer_idx": 5,
+      "layer_name": "fc1",
+      "wbits": 2,
+      "f_actual": 85.12722778320312,
+      "f_v3": 64.29652404785156,
+      "fisher_actual": 0.016214751110342634,
+      "fisher_v3": 0.014131456275949895
+    },
+    {
+      "layer_idx": 5,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 93.0323715209961,
+      "f_v3": 65.52386474609375,
+      "fisher_actual": 0.010991999852829679,
+      "fisher_v3": 0.009354081027845084
+    },
+    {
+      "layer_idx": 6,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 18.313331604003906,
+      "f_v3": 15.64488410949707,
+      "fisher_actual": 0.0006783546755673924,
+      "fisher_v3": 0.0005818740729883585
+    },
+    {
+      "layer_idx": 6,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.023794958367943764,
+      "f_v3": 0.01758509874343872,
+      "fisher_actual": 0.0001283770187454903,
+      "fisher_v3": 5.405545824099141e-05
+    },
+    {
+      "layer_idx": 6,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 2,
+      "f_actual": 98.76569366455078,
+      "f_v3": 86.57478332519531,
+      "fisher_actual": 0.0028625631156879404,
+      "fisher_v3": 0.0026487470762657133
+    },
+    {
+      "layer_idx": 6,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 13.925895690917969,
+      "f_v3": 9.556013107299805,
+      "fisher_actual": 0.004059904160667219,
+      "fisher_v3": 0.0029856622401457167
+    },
+    {
+      "layer_idx": 6,
+      "layer_name": "fc1",
+      "wbits": 3,
+      "f_actual": 18.670089721679688,
+      "f_v3": 18.862625122070312,
+      "fisher_actual": 0.004745552393218651,
+      "fisher_v3": 0.004544776588551073
+    },
+    {
+      "layer_idx": 6,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 86.97919464111328,
+      "f_v3": 62.98348617553711,
+      "fisher_actual": 0.010893530033033807,
+      "fisher_v3": 0.009204057721233264
+    },
+    {
+      "layer_idx": 7,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 17.810955047607422,
+      "f_v3": 9.458574295043945,
+      "fisher_actual": 0.0030961863199365203,
+      "fisher_v3": 0.0011896767954266887
+    },
+    {
+      "layer_idx": 7,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.02083698660135269,
+      "f_v3": 0.012307373806834221,
+      "fisher_actual": 0.0002637663796447068,
+      "fisher_v3": 6.565039889219783e-05
+    },
+    {
+      "layer_idx": 7,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 23.760135650634766,
+      "f_v3": 25.781620025634766,
+      "fisher_actual": 0.0012379615709581283,
+      "fisher_v3": 0.0014071020987414039
+    },
+    {
+      "layer_idx": 7,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 3,
+      "f_actual": 2.2267205715179443,
+      "f_v3": 2.342221736907959,
+      "fisher_actual": 0.0009948730428409026,
+      "fisher_v3": 0.0010453989881772647
+    },
+    {
+      "layer_idx": 7,
+      "layer_name": "fc1",
+      "wbits": 3,
+      "f_actual": 21.567956924438477,
+      "f_v3": 21.871246337890625,
+      "fisher_actual": 0.004666614657019418,
+      "fisher_v3": 0.004600252937964192
+    },
+    {
+      "layer_idx": 7,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 137.99868774414062,
+      "f_v3": 69.96072387695312,
+      "fisher_actual": 0.02019558257231675,
+      "fisher_v3": 0.009112367051895994
+    },
+    {
+      "layer_idx": 8,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 21.69247817993164,
+      "f_v3": 13.003580093383789,
+      "fisher_actual": 0.0018957210996082316,
+      "fisher_v3": 0.0014526092798820222
+    },
+    {
+      "layer_idx": 8,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.02115723304450512,
+      "f_v3": 0.014696851372718811,
+      "fisher_actual": 0.00018777354482236785,
+      "fisher_v3": 6.528241188398815e-05
+    },
+    {
+      "layer_idx": 8,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 27.021530151367188,
+      "f_v3": 29.23284149169922,
+      "fisher_actual": 0.0012311571682388368,
+      "fisher_v3": 0.0013540729969210887
+    },
+    {
+      "layer_idx": 8,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 12.76834487915039,
+      "f_v3": 11.276996612548828,
+      "fisher_actual": 0.00463671943976937,
+      "fisher_v3": 0.004084681713367818
+    },
+    {
+      "layer_idx": 8,
+      "layer_name": "fc1",
+      "wbits": 2,
+      "f_actual": 107.81918334960938,
+      "f_v3": 81.99202728271484,
+      "fisher_actual": 0.021350904752230785,
+      "fisher_v3": 0.01759221439448773
+    },
+    {
+      "layer_idx": 8,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 101.24209594726562,
+      "f_v3": 78.50477600097656,
+      "fisher_actual": 0.011672806721604962,
+      "fisher_v3": 0.010423788060985158
+    },
+    {
+      "layer_idx": 9,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 17.819862365722656,
+      "f_v3": 13.096419334411621,
+      "fisher_actual": 0.0017847123157804354,
+      "fisher_v3": 0.0013638380901947861
+    },
+    {
+      "layer_idx": 9,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 4,
+      "f_actual": 0.06762086600065231,
+      "f_v3": 0.06292065978050232,
+      "fisher_actual": 0.0003152837349627528,
+      "fisher_v3": 0.00018110714225497368
+    },
+    {
+      "layer_idx": 9,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 3,
+      "f_actual": 31.421415328979492,
+      "f_v3": 33.400291442871094,
+      "fisher_actual": 0.0013090202596086015,
+      "fisher_v3": 0.0015093209550195302
+    },
+    {
+      "layer_idx": 9,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 3,
+      "f_actual": 3.6686911582946777,
+      "f_v3": 3.972476005554199,
+      "fisher_actual": 0.0012486396896783474,
+      "fisher_v3": 0.0013673116150197274
+    },
+    {
+      "layer_idx": 9,
+      "layer_name": "fc1",
+      "wbits": 2,
+      "f_actual": 102.7794189453125,
+      "f_v3": 89.75337219238281,
+      "fisher_actual": 0.01975378786048725,
+      "fisher_v3": 0.016463832465128163
+    },
+    {
+      "layer_idx": 9,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 102.47459411621094,
+      "f_v3": 80.43948364257812,
+      "fisher_actual": 0.011087288661120891,
+      "fisher_v3": 0.01033774488039466
+    },
+    {
+      "layer_idx": 10,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 3,
+      "f_actual": 16.646310806274414,
+      "f_v3": 15.832185745239258,
+      "fisher_actual": 0.0007848820653060199,
+      "fisher_v3": 0.0008637129042195236
+    },
+    {
+      "layer_idx": 10,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 5,
+      "f_actual": 0.030251113697886467,
+      "f_v3": 0.02445746213197708,
+      "fisher_actual": 0.0001026587874322005,
+      "fisher_v3": 4.439752341830262e-05
+    },
+    {
+      "layer_idx": 10,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 2,
+      "f_actual": 114.20932006835938,
+      "f_v3": 98.18101501464844,
+      "fisher_actual": 0.00463165318695913,
+      "fisher_v3": 0.0035632587026325417
+    },
+    {
+      "layer_idx": 10,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 25.301532745361328,
+      "f_v3": 18.305435180664062,
+      "fisher_actual": 0.005303495091256896,
+      "fisher_v3": 0.004077053957091161
+    },
+    {
+      "layer_idx": 10,
+      "layer_name": "fc1",
+      "wbits": 2,
+      "f_actual": 106.67903137207031,
+      "f_v3": 93.1090316772461,
+      "fisher_actual": 0.022880134770041412,
+      "fisher_v3": 0.018875793430085885
+    },
+    {
+      "layer_idx": 10,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 95.13369750976562,
+      "f_v3": 75.38738250732422,
+      "fisher_actual": 0.014014714764903785,
+      "fisher_v3": 0.013034306503175809
+    },
+    {
+      "layer_idx": 11,
+      "layer_name": "self_attn.k_proj",
+      "wbits": 2,
+      "f_actual": 115.83636474609375,
+      "f_v3": 65.2267074584961,
+      "fisher_actual": 0.007082082179567707,
+      "fisher_v3": 0.004427402764012474
+    },
+    {
+      "layer_idx": 11,
+      "layer_name": "self_attn.v_proj",
+      "wbits": 4,
+      "f_actual": 0.09975280612707138,
+      "f_v3": 0.09394185990095139,
+      "fisher_actual": 0.0001937907676840665,
+      "fisher_v3": 0.00011236909929700662
+    },
+    {
+      "layer_idx": 11,
+      "layer_name": "self_attn.q_proj",
+      "wbits": 2,
+      "f_actual": 101.33386993408203,
+      "f_v3": 88.0615234375,
+      "fisher_actual": 0.00582180504261951,
+      "fisher_v3": 0.004032548394608005
+    },
+    {
+      "layer_idx": 11,
+      "layer_name": "self_attn.out_proj",
+      "wbits": 2,
+      "f_actual": 28.445140838623047,
+      "f_v3": 20.13036346435547,
+      "fisher_actual": 0.006991510541181326,
+      "fisher_v3": 0.006255795152750406
+    },
+    {
+      "layer_idx": 11,
+      "layer_name": "fc1",
+      "wbits": 3,
+      "f_actual": 23.58798599243164,
+      "f_v3": 24.035058975219727,
+      "fisher_actual": 0.00928704045727646,
+      "fisher_v3": 0.009613645571662506
+    },
+    {
+      "layer_idx": 11,
+      "layer_name": "fc2",
+      "wbits": 2,
+      "f_actual": 125.64076232910156,
+      "f_v3": 68.77590942382812,
+      "fisher_actual": 0.02041045033125565,
+      "fisher_v3": 0.016474891021496307
+    }
+  ]
+}

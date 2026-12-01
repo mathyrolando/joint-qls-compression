@@ -2,10 +2,12 @@
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 CUDA extension not installed.
 bloque matriz               b        err   %rec  E rec  var/U     r16    nulo      MP    exc    bits     c*  c*nulo
-Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 52173.89it/s]
-./.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 52173.89it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
   attn_output = torch.nn.functional.scaled_dot_product_attention(
-./.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
   attn_output = torch.nn.functional.scaled_dot_product_attention(
 0      self_attn.k_proj     2      189.4   2.83   15.0   0.88  0.2605  0.2540  0.0833   1.03   0.194   4.65    4.51
 0      self_attn.k_proj     3      39.84   1.56    8.7   0.98  0.2025  0.2019  0.0833   1.00   0.149   3.57    3.56
@@ -26,7 +28,9 @@ bloque matriz               b        err   %rec  E rec  var/U     r16    nulo   
 0      fc2                  3    0.07772   4.27   20.8   0.32  0.1540  0.1533  0.0469   1.00   0.129   4.94    4.92
 0      fc2                  4    0.02119   2.99   22.5   0.53  0.1391  0.1388  0.0469   1.00   0.113   4.33    4.32
 [OK] bloque 0 en 37.9s
-Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 43170.21it/s]
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 43170.21it/s]
 6      self_attn.k_proj     2      249.6   3.88   16.3   0.80  0.2558  0.2475  0.0833   1.03   0.181   4.35    4.19
 6      self_attn.k_proj     3       48.9   2.70   17.9   0.96  0.1648  0.1639  0.0833   1.01   0.128   3.07    3.05
 6      self_attn.k_proj     4      11.97   1.54   14.4   0.95  0.1617  0.1612  0.0833   1.00   0.125   2.99    2.98
@@ -46,7 +50,9 @@ bloque matriz               b        err   %rec  E rec  var/U     r16    nulo   
 6      fc2                  3      0.254   5.04   18.7   0.80  0.0731  0.0727  0.0469   1.01   0.058   2.24    2.22
 6      fc2                  4    0.06898   4.10   26.5   0.94  0.0671  0.0664  0.0469   1.01   0.052   2.02    2.00
 [OK] bloque 6 en 50.4s
-Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 43129.65it/s]
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 43129.65it/s]
 11     self_attn.k_proj     2      278.1   3.55   16.9   0.93  0.1408  0.1383  0.0833   1.02   0.100   2.40    2.35
 11     self_attn.k_proj     3      60.76   1.99   12.3   0.96  0.1048  0.1040  0.0833   1.01   0.076   1.83    1.82
 11     self_attn.k_proj     4      14.22   1.00    6.1   0.95  0.0988  0.0978  0.0833   1.01   0.072   1.74    1.72
@@ -66,4 +72,4 @@ bloque matriz               b        err   %rec  E rec  var/U     r16    nulo   
 11     fc2                  3      1.289   4.02   19.7   0.89  0.1315  0.1308  0.0469   1.01   0.107   4.10    4.07
 11     fc2                  4     0.3438   2.78   19.6   0.93  0.1364  0.1357  0.0469   1.00   0.107   4.10    4.08
 [OK] bloque 11 en 62.2s
-[OK] Resultados guardados en ./experiments/43_quantized_oats_qslr_bipartite/results/spectrum_diagnostic.json
+[OK] Resultados guardados en experiments/43_quantized_oats_qslr_bipartite/results/spectrum_diagnostic.json

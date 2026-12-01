@@ -1,0 +1,2606 @@
+{
+  "budget": 3.5,
+  "seed": 42,
+  "base_bits": 3.2608552626621576,
+  "plans": {
+    "ref": {
+      "bits": 3.2608552626621576,
+      "pred_kfac": 0.1582217184926947,
+      "pred_fisher": 0.1480942680949752,
+      "n_L": 72,
+      "n_S": 72,
+      "mean_db": 0.0,
+      "counts": {
+        "b3 r16 rho0.0025": 49,
+        "b2 r16 rho0.0025": 9,
+        "b4 r16 rho0.0025": 5,
+        "b5 r16 rho0.0025": 5,
+        "b6 r16 rho0.0025": 4
+      },
+      "by_type": {
+        "k_proj": {
+          "LS db+0": 12
+        },
+        "v_proj": {
+          "LS db+0": 12
+        },
+        "q_proj": {
+          "LS db+0": 12
+        },
+        "out_proj": {
+          "LS db+0": 12
+        },
+        "fc1": {
+          "LS db+0": 12
+        },
+        "fc2": {
+          "LS db+0": 12
+        }
+      }
+    },
+    "fisher_all": {
+      "bits": 3.260576766214253,
+      "pred_kfac": 0.13508138427868377,
+      "pred_fisher": 0.12420763223484807,
+      "n_L": 40,
+      "n_S": 70,
+      "mean_db": 0.027777777777777776,
+      "counts": {
+        "b3 r16 rho0.0025": 22,
+        "b3 r32 rho0.005": 7,
+        "b3 r0 rho0.0025": 25,
+        "b2 r16 rho0.0025": 1,
+        "b2 r32 rho0.005": 3,
+        "b5 r0 rho0.0025": 3,
+        "b2 r0 rho0.0025": 3,
+        "b6 r16 rho0.0": 2,
+        "b5 r32 rho0.005": 3,
+        "b5 r16 rho0.0025": 2,
+        "b4 r0 rho0.0025": 1
+      },
+      "by_type": {
+        "k_proj": {
+          "LS db+0": 5,
+          "LS db-1": 4,
+          "-S db+0": 2,
+          "-S db+1": 1
+        },
+        "v_proj": {
+          "LS db+0": 3,
+          "LS db-1": 4,
+          "-S db+0": 2,
+          "L- db+0": 1,
+          "L- db+1": 1,
+          "-S db+1": 1
+        },
+        "q_proj": {
+          "LS db+0": 6,
+          "-S db+0": 6
+        },
+        "out_proj": {
+          "-S db+0": 5,
+          "-S db+1": 1,
+          "LS db+0": 6
+        },
+        "fc1": {
+          "-S db+0": 4,
+          "LS db+0": 8
+        },
+        "fc2": {
+          "-S db+0": 6,
+          "-S db-1": 1,
+          "LS db+0": 2,
+          "-S db+1": 3
+        }
+      }
+    },
+    "fisher_q": {
+      "bits": 3.2569444444444446,
+      "pred_kfac": 0.17968504528930315,
+      "pred_fisher": 0.17952346719742096,
+      "n_L": 0,
+      "n_S": 0,
+      "mean_db": 0.13194444444444445,
+      "counts": {
+        "b3 r0 rho0.0": 47,
+        "b2 r0 rho0.0": 5,
+        "b4 r0 rho0.0": 10,
+        "b5 r0 rho0.0": 4,
+        "b6 r0 rho0.0": 6
+      },
+      "by_type": {
+        "k_proj": {
+          "-- db+0": 5,
+          "-- db+1": 7
+        },
+        "v_proj": {
+          "-- db+0": 8,
+          "-- db-1": 1,
+          "-- db+1": 3
+        },
+        "q_proj": {
+          "-- db+0": 11,
+          "-- db+1": 1
+        },
+        "out_proj": {
+          "-- db+0": 11,
+          "-- db+1": 1
+        },
+        "fc1": {
+          "-- db+0": 12
+        },
+        "fc2": {
+          "-- db+0": 8,
+          "-- db+1": 3,
+          "-- db-1": 1
+        }
+      }
+    },
+    "herr_all": {
+      "bits": 3.2608492344985773,
+      "pred_kfac": 0.16047208332624002,
+      "pred_fisher": 0.11741666573725777,
+      "n_L": 36,
+      "n_S": 64,
+      "mean_db": 0.034722222222222224,
+      "counts": {
+        "b2 r32 rho0.005": 3,
+        "b3 r16 rho0.0025": 25,
+        "b4 r0 rho0.0025": 8,
+        "b3 r0 rho0.0025": 21,
+        "b2 r16 rho0.0": 1,
+        "b3 r16 rho0.0": 2,
+        "b3 r32 rho0.005": 5,
+        "b4 r0 rho0.0": 1,
+        "b2 r0 rho0.0025": 2,
+        "b5 r0 rho0.0": 4
+      },
+      "by_type": {
+        "k_proj": {
+          "LS db-1": 2,
+          "L- db+0": 2,
+          "LS db+0": 5,
+          "-S db+1": 1,
+          "-S db+0": 2
+        },
+        "v_proj": {
+          "LS db+0": 1,
+          "L- db-1": 1,
+          "-- db-1": 5,
+          "-S db-1": 5
+        },
+        "q_proj": {
+          "LS db+0": 6,
+          "-S db+0": 6
+        },
+        "out_proj": {
+          "LS db+0": 6,
+          "-S db+0": 5,
+          "-S db+1": 1
+        },
+        "fc1": {
+          "-S db+1": 1,
+          "LS db+0": 11
+        },
+        "fc2": {
+          "-S db+0": 7,
+          "LS db+0": 2,
+          "-S db+1": 3
+        }
+      }
+    },
+    "fisher_exact": {
+      "bits": 3.260788293532383,
+      "pred_kfac": 0.16220325585270925,
+      "pred_fisher": 0.10948373536200005,
+      "n_L": 29,
+      "n_S": 61,
+      "mean_db": 0.041666666666666664,
+      "counts": {
+        "b3 r16 rho0.0": 2,
+        "b3 r32 rho0.005": 7,
+        "b3 r0 rho0.0025": 29,
+        "b4 r0 rho0.0025": 4,
+        "b2 r16 rho0.0": 1,
+        "b2 r32 rho0.005": 4,
+        "b4 r0 rho0.0": 4,
+        "b3 r16 rho0.0025": 15,
+        "b2 r0 rho0.0025": 2,
+        "b5 r0 rho0.0": 4
+      },
+      "by_type": {
+        "k_proj": {
+          "L- db+0": 3,
+          "LS db-1": 3,
+          "-S db-1": 1,
+          "-S db+0": 3,
+          "-S db+1": 1,
+          "LS db+0": 1
+        },
+        "v_proj": {
+          "LS db+0": 1,
+          "-S db-1": 3,
+          "-- db-1": 8
+        },
+        "q_proj": {
+          "LS db+0": 7,
+          "LS db-1": 1,
+          "-S db+0": 4
+        },
+        "out_proj": {
+          "-S db+0": 7,
+          "-S db+1": 1,
+          "LS db+0": 4
+        },
+        "fc1": {
+          "-S db+1": 2,
+          "-S db+0": 3,
+          "LS db+0": 7
+        },
+        "fc2": {
+          "-S db+0": 8,
+          "LS db+0": 1,
+          "-S db+1": 2,
+          "LS db+1": 1
+        }
+      }
+    },
+    "fisherq_exact": {
+      "bits": 3.2569444444444446,
+      "pred_kfac": 0.20363090046226937,
+      "pred_fisher": 0.14667143627765142,
+      "n_L": 0,
+      "n_S": 0,
+      "mean_db": 0.13194444444444445,
+      "counts": {
+        "b4 r0 rho0.0": 15,
+        "b3 r0 rho0.0": 49,
+        "b2 r0 rho0.0": 4,
+        "b5 r0 rho0.0": 4
+      },
+      "by_type": {
+        "k_proj": {
+          "-- db+1": 4,
+          "-- db+0": 8
+        },
+        "v_proj": {
+          "-- db+0": 1,
+          "-- db-1": 11
+        },
+        "q_proj": {
+          "-- db+0": 11,
+          "-- db+1": 1
+        },
+        "out_proj": {
+          "-- db+0": 11,
+          "-- db+1": 1
+        },
+        "fc1": {
+          "-- db+1": 3,
+          "-- db+0": 9
+        },
+        "fc2": {
+          "-- db+0": 7,
+          "-- db+1": 4,
+          "-- db-1": 1
+        }
+      }
+    }
+  },
+  "option_maps": {
+    "fisher_all": {
+      "0.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "0.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "0.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "0.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "0.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "0.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "1.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "1.self_attn.q_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "1.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "2.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "3.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.fc1": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "3.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "4.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "4.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "5.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "5.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "5.fc2": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.fc2": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "7.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "7.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "8.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "8.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "9.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "10.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "10.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "11.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "11.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      }
+    },
+    "fisher_q": {
+      "0.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.q_proj": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.fc1": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.v_proj": {
+        "wbits": 6,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.q_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      }
+    },
+    "herr_all": {
+      "0.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "0.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "0.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "0.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "0.fc1": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "0.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "1.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "1.self_attn.q_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "1.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "1.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "2.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "3.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.fc1": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "3.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "4.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "4.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "5.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "5.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "5.fc2": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "6.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "6.fc2": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "10.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "11.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      }
+    },
+    "fisher_exact": {
+      "0.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "0.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "0.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "0.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "0.fc1": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "0.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "1.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.self_attn.q_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "1.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "1.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "2.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "2.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "2.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "3.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.q_proj": {
+        "wbits": 2,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "3.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "3.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "4.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "5.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "5.fc2": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "6.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "6.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "7.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "7.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "8.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "9.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.fc1": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "9.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "10.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "10.fc2": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0
+      },
+      "11.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 16,
+        "sparsity": 0.0025
+      },
+      "11.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      },
+      "11.fc1": {
+        "wbits": 3,
+        "r": 32,
+        "sparsity": 0.005
+      },
+      "11.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0025
+      }
+    },
+    "fisherq_exact": {
+      "0.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.fc1": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "0.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.k_proj": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.q_proj": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "1.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "2.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "3.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "4.fc2": {
+        "wbits": 2,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "5.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.v_proj": {
+        "wbits": 5,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "6.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "7.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "8.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.q_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "9.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.k_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.v_proj": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.fc1": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "10.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.k_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.v_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.q_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.self_attn.out_proj": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.fc1": {
+        "wbits": 4,
+        "r": 0,
+        "sparsity": 0.0
+      },
+      "11.fc2": {
+        "wbits": 3,
+        "r": 0,
+        "sparsity": 0.0
+      }
+    }
+  },
+  "cfg": {
+    "mode": "tube",
+    "wbits": 3,
+    "r": 16,
+    "sparsity": 0.0025,
+    "groupsize": 256,
+    "l_bits": 3,
+    "s_val_bits": 4,
+    "s_index": "rowcount",
+    "alpha_min": 0.7,
+    "quantizer": "admm_h",
+    "grid": "search",
+    "true_sequential": true
+  },
+  "git": {
+    "commit": "f3ffd8c",
+    "dirty": false
+  },
+  "arms": {
+    "ref": {
+      "bits": 3.260880482049636,
+      "kl_val": 0.09535687370225787,
+      "ppl_val": 31.324478149414062,
+      "ppl_test": 30.022260665893555,
+      "func_err": {
+        "0.self_attn.k_proj": 20.785194396972656,
+        "0.self_attn.v_proj": 0.5431669155756632,
+        "0.self_attn.q_proj": 26.387435913085938,
+        "0.self_attn.out_proj": 0.009054755792021751,
+        "0.fc1": 0.7734861373901367,
+        "0.fc2": 0.05208572745323181,
+        "1.self_attn.k_proj": 38.470568339029946,
+        "1.self_attn.v_proj": 0.05778810381889343,
+        "1.self_attn.q_proj": 43.6044667561849,
+        "1.self_attn.out_proj": 0.009042156860232353,
+        "1.fc1": 1.492186705271403,
+        "1.fc2": 0.04999631643295288,
+        "2.self_attn.k_proj": 11.323023478190104,
+        "2.self_attn.v_proj": 0.007201733688513438,
+        "2.self_attn.q_proj": 17.451744079589844,
+        "2.self_attn.out_proj": 0.05041476587454478,
+        "2.fc1": 1.4530436197916667,
+        "2.fc2": 0.1759069561958313,
+        "3.self_attn.k_proj": 8.34795888264974,
+        "3.self_attn.v_proj": 0.001152138536175092,
+        "3.self_attn.q_proj": 17.00018056233724,
+        "3.self_attn.out_proj": 0.013531042883793512,
+        "3.fc1": 4.854877789815267,
+        "3.fc2": 0.1301191250483195,
+        "4.self_attn.k_proj": 3.892287254333496,
+        "4.self_attn.v_proj": 0.005247684195637703,
+        "4.self_attn.q_proj": 24.83733876546224,
+        "4.self_attn.out_proj": 0.019920955101648968,
+        "4.fc1": 1.9363247553507488,
+        "4.fc2": 0.09488437573115031,
+        "5.self_attn.k_proj": 19.457539876302082,
+        "5.self_attn.v_proj": 0.0032941546911994615,
+        "5.self_attn.q_proj": 30.81012217203776,
+        "5.self_attn.out_proj": 0.034526534378528595,
+        "5.fc1": 1.7314976056416829,
+        "5.fc2": 0.16059610247612,
+        "6.self_attn.k_proj": 27.381495157877605,
+        "6.self_attn.v_proj": 0.008192929749687513,
+        "6.self_attn.q_proj": 31.96606953938802,
+        "6.self_attn.out_proj": 0.04862722257773081,
+        "6.fc1": 1.695442835489909,
+        "6.fc2": 0.2033696969350179,
+        "7.self_attn.k_proj": 41.29926300048828,
+        "7.self_attn.v_proj": 0.03430523226658503,
+        "7.self_attn.q_proj": 38.8210703531901,
+        "7.self_attn.out_proj": 0.06825251380602519,
+        "7.fc1": 2.2364416122436523,
+        "7.fc2": 0.2547287742296855,
+        "8.self_attn.k_proj": 9.349132537841797,
+        "8.self_attn.v_proj": 0.034525165955225624,
+        "8.self_attn.q_proj": 43.39439900716146,
+        "8.self_attn.out_proj": 0.1064127782980601,
+        "8.fc1": 3.026007334391276,
+        "8.fc2": 0.3823462724685669,
+        "9.self_attn.k_proj": 8.477406819661459,
+        "9.self_attn.v_proj": 0.036389000713825226,
+        "9.self_attn.q_proj": 44.44664001464844,
+        "9.self_attn.out_proj": 0.18059913317362467,
+        "9.fc1": 4.04263432820638,
+        "9.fc2": 1.9401702880859375,
+        "10.self_attn.k_proj": 24.681121826171875,
+        "10.self_attn.v_proj": 0.04825184245904287,
+        "10.self_attn.q_proj": 38.158294677734375,
+        "10.self_attn.out_proj": 0.22422526280085245,
+        "10.fc1": 5.023281097412109,
+        "10.fc2": 3.056635538736979,
+        "11.self_attn.k_proj": 34.53673807779948,
+        "11.self_attn.v_proj": 0.22702155510584512,
+        "11.self_attn.q_proj": 32.136077880859375,
+        "11.self_attn.out_proj": 0.3977042039235433,
+        "11.fc1": 5.818331400553386,
+        "11.fc2": 5.135920524597168
+      }
+    },
+    "fisher_all": {
+      "bits": 3.2605564447096835,
+      "kl_val": 0.08228690084069967,
+      "ppl_val": 30.888248443603516,
+      "ppl_test": 29.631954193115234,
+      "func_err": {
+        "0.self_attn.k_proj": 20.845250447591145,
+        "0.self_attn.v_proj": 0.4599423408508301,
+        "0.self_attn.q_proj": 26.393089294433594,
+        "0.self_attn.out_proj": 0.012595261136690775,
+        "0.fc1": 0.8797969818115234,
+        "0.fc2": 0.05827680230140686,
+        "1.self_attn.k_proj": 38.73724365234375,
+        "1.self_attn.v_proj": 0.20774503548940024,
+        "1.self_attn.q_proj": 33.45561726888021,
+        "1.self_attn.out_proj": 0.009808919702967009,
+        "1.fc1": 1.7651357650756836,
+        "1.fc2": 0.05790415406227112,
+        "2.self_attn.k_proj": 42.38938903808594,
+        "2.self_attn.v_proj": 0.0089136753231287,
+        "2.self_attn.q_proj": 21.42132059733073,
+        "2.self_attn.out_proj": 0.013388566672801971,
+        "2.fc1": 1.840368111928304,
+        "2.fc2": 0.18175876140594482,
+        "3.self_attn.k_proj": 10.458147048950195,
+        "3.self_attn.v_proj": 0.0013009331499536831,
+        "3.self_attn.q_proj": 20.34216562906901,
+        "3.self_attn.out_proj": 0.016469997664292652,
+        "3.fc1": 3.8731886545817056,
+        "3.fc2": 0.1247411568959554,
+        "4.self_attn.k_proj": 14.75665283203125,
+        "4.self_attn.v_proj": 0.007433010886112849,
+        "4.self_attn.q_proj": 29.591105143229168,
+        "4.self_attn.out_proj": 0.025034432609875996,
+        "4.fc1": 2.226137161254883,
+        "4.fc2": 0.33026641607284546,
+        "5.self_attn.k_proj": 23.10186767578125,
+        "5.self_attn.v_proj": 0.01096895212928454,
+        "5.self_attn.q_proj": 36.36709849039713,
+        "5.self_attn.out_proj": 0.03421345353126526,
+        "5.fc1": 1.7330468495686848,
+        "5.fc2": 0.16094271341959634,
+        "6.self_attn.k_proj": 27.024307250976562,
+        "6.self_attn.v_proj": 0.015348230799039205,
+        "6.self_attn.q_proj": 38.17918395996094,
+        "6.self_attn.out_proj": 0.04832953214645386,
+        "6.fc1": 1.6888680458068848,
+        "6.fc2": 0.2043408751487732,
+        "7.self_attn.k_proj": 9.1672732035319,
+        "7.self_attn.v_proj": 0.02981780469417572,
+        "7.self_attn.q_proj": 39.10745493570963,
+        "7.self_attn.out_proj": 0.06814744571844737,
+        "7.fc1": 1.9430964787801106,
+        "7.fc2": 0.28437866767247516,
+        "8.self_attn.k_proj": 38.63385009765625,
+        "8.self_attn.v_proj": 0.019733741879463196,
+        "8.self_attn.q_proj": 42.76571146647135,
+        "8.self_attn.out_proj": 0.10319082935651143,
+        "8.fc1": 3.0287888844807944,
+        "8.fc2": 0.4271322886149089,
+        "9.self_attn.k_proj": 31.46497344970703,
+        "9.self_attn.v_proj": 0.03626204530398051,
+        "9.self_attn.q_proj": 44.503458658854164,
+        "9.self_attn.out_proj": 0.18011653423309326,
+        "9.fc1": 4.036079088846843,
+        "9.fc2": 0.599654754002889,
+        "10.self_attn.k_proj": 24.794698079427082,
+        "10.self_attn.v_proj": 0.035000557700792946,
+        "10.self_attn.q_proj": 48.0864512125651,
+        "10.self_attn.out_proj": 0.2296300729115804,
+        "10.fc1": 5.030808130900065,
+        "10.fc2": 0.9407562414805094,
+        "11.self_attn.k_proj": 26.92425028483073,
+        "11.self_attn.v_proj": 0.061714028318723045,
+        "11.self_attn.q_proj": 32.487152099609375,
+        "11.self_attn.out_proj": 0.4946705897649129,
+        "11.fc1": 5.053917566935222,
+        "11.fc2": 1.135706901550293
+      }
+    },
+    "fisher_q": {
+      "bits": 3.2569444444444446,
+      "kl_val": 0.11323505593463778,
+      "ppl_val": 31.651124954223633,
+      "ppl_test": 30.372764587402344,
+      "func_err": {
+        "0.self_attn.k_proj": 74.14701334635417,
+        "0.self_attn.v_proj": 0.8002743721008301,
+        "0.self_attn.q_proj": 62.460611979166664,
+        "0.self_attn.out_proj": 0.0176145372291406,
+        "0.fc1": 1.056466817855835,
+        "0.fc2": 0.0712450494368871,
+        "1.self_attn.k_proj": 25.000086466471355,
+        "1.self_attn.v_proj": 0.2883968949317932,
+        "1.self_attn.q_proj": 83.16552734375,
+        "1.self_attn.out_proj": 0.012420708934466044,
+        "1.fc1": 2.2362359364827475,
+        "1.fc2": 0.06600932776927948,
+        "2.self_attn.k_proj": 7.3838653564453125,
+        "2.self_attn.v_proj": 0.010246486713488897,
+        "2.self_attn.q_proj": 37.161051432291664,
+        "2.self_attn.out_proj": 0.016344149907430012,
+        "2.fc1": 2.556879202524821,
+        "2.fc2": 0.060571263233820595,
+        "3.self_attn.k_proj": 13.30666987101237,
+        "3.self_attn.v_proj": 0.0020249194155136743,
+        "3.self_attn.q_proj": 25.204015096028645,
+        "3.self_attn.out_proj": 0.020862042903900146,
+        "3.fc1": 7.4226430257161455,
+        "3.fc2": 0.2052863041559855,
+        "4.self_attn.k_proj": 6.669423421223958,
+        "4.self_attn.v_proj": 0.004857673309743404,
+        "4.self_attn.q_proj": 37.49136606852213,
+        "4.self_attn.out_proj": 0.031082938114802044,
+        "4.fc1": 2.6801369984944663,
+        "4.fc2": 0.3522740999857585,
+        "5.self_attn.k_proj": 8.241685231526693,
+        "5.self_attn.v_proj": 0.005873675147692363,
+        "5.self_attn.q_proj": 47.012552897135414,
+        "5.self_attn.out_proj": 0.0491207887729009,
+        "5.fc1": 2.3000477155049643,
+        "5.fc2": 0.2003150979677836,
+        "6.self_attn.k_proj": 10.195953369140625,
+        "6.self_attn.v_proj": 0.008064411580562592,
+        "6.self_attn.q_proj": 50.77051798502604,
+        "6.self_attn.out_proj": 0.07175640265146892,
+        "6.fc1": 2.2523837089538574,
+        "6.fc2": 0.256982942422231,
+        "7.self_attn.k_proj": 13.711734771728516,
+        "7.self_attn.v_proj": 0.01919897769888242,
+        "7.self_attn.q_proj": 57.79693094889323,
+        "7.self_attn.out_proj": 0.09967109560966492,
+        "7.fc1": 3.006185213724772,
+        "7.fc2": 0.31489797433217365,
+        "8.self_attn.k_proj": 19.18728764851888,
+        "8.self_attn.v_proj": 0.01784093181292216,
+        "8.self_attn.q_proj": 65.97725423177083,
+        "8.self_attn.out_proj": 0.15245737632115683,
+        "8.fc1": 4.121728897094727,
+        "8.fc2": 0.4877312183380127,
+        "9.self_attn.k_proj": 16.701602935791016,
+        "9.self_attn.v_proj": 0.047701368729273476,
+        "9.self_attn.q_proj": 19.716135660807293,
+        "9.self_attn.out_proj": 0.26395004987716675,
+        "9.fc1": 5.466611862182617,
+        "9.fc2": 2.1897082328796387,
+        "10.self_attn.k_proj": 13.829662322998047,
+        "10.self_attn.v_proj": 0.04011096556981405,
+        "10.self_attn.q_proj": 74.52980550130208,
+        "10.self_attn.out_proj": 0.3349606990814209,
+        "10.fc1": 6.758031845092773,
+        "10.fc2": 1.1312187512715657,
+        "11.self_attn.k_proj": 18.003204345703125,
+        "11.self_attn.v_proj": 0.07154037058353424,
+        "11.self_attn.q_proj": 59.43310546875,
+        "11.self_attn.out_proj": 0.6161604722340902,
+        "11.fc1": 8.557900746663412,
+        "11.fc2": 1.4700193405151367
+      }
+    },
+    "herr_all": {
+      "bits": 3.260798089298201,
+      "kl_val": 0.07576208701357245,
+      "ppl_val": 30.795913696289062,
+      "ppl_test": 29.580320358276367,
+      "func_err": {
+        "0.self_attn.k_proj": 67.73947143554688,
+        "0.self_attn.v_proj": 0.5386928717295328,
+        "0.self_attn.q_proj": 26.367396036783855,
+        "0.self_attn.out_proj": 0.008739514897267023,
+        "0.fc1": 0.23745463291803995,
+        "0.fc2": 0.05991515517234802,
+        "1.self_attn.k_proj": 41.6700185139974,
+        "1.self_attn.v_proj": 0.21801147858301798,
+        "1.self_attn.q_proj": 33.773826599121094,
+        "1.self_attn.out_proj": 0.00978899747133255,
+        "1.fc1": 1.3369509379069011,
+        "1.fc2": 0.057892183462778725,
+        "2.self_attn.k_proj": 11.365132649739584,
+        "2.self_attn.v_proj": 0.03060862421989441,
+        "2.self_attn.q_proj": 17.48123550415039,
+        "2.self_attn.out_proj": 0.013261408855517706,
+        "2.fc1": 1.4472495714823406,
+        "2.fc2": 0.18331811825434366,
+        "3.self_attn.k_proj": 8.87777582804362,
+        "3.self_attn.v_proj": 0.006127302845319112,
+        "3.self_attn.q_proj": 20.442555745442707,
+        "3.self_attn.out_proj": 0.015962200860182445,
+        "3.fc1": 3.867826779683431,
+        "3.fc2": 0.12536144256591797,
+        "4.self_attn.k_proj": 14.44546381632487,
+        "4.self_attn.v_proj": 0.012273242076237997,
+        "4.self_attn.q_proj": 29.720980326334637,
+        "4.self_attn.out_proj": 0.025495012601216633,
+        "4.fc1": 1.9399935404459636,
+        "4.fc2": 0.10881467660268147,
+        "5.self_attn.k_proj": 15.747024536132812,
+        "5.self_attn.v_proj": 0.01840014010667801,
+        "5.self_attn.q_proj": 36.50794474283854,
+        "5.self_attn.out_proj": 0.03482454518477122,
+        "5.fc1": 1.737584908803304,
+        "5.fc2": 0.16300885876019797,
+        "6.self_attn.k_proj": 20.40825653076172,
+        "6.self_attn.v_proj": 0.021760294834772747,
+        "6.self_attn.q_proj": 38.49256896972656,
+        "6.self_attn.out_proj": 0.048436363538106285,
+        "6.fc1": 1.4743671417236328,
+        "6.fc2": 0.2046748399734497,
+        "7.self_attn.k_proj": 9.118844350179037,
+        "7.self_attn.v_proj": 0.11088542143503825,
+        "7.self_attn.q_proj": 38.93890889485677,
+        "7.self_attn.out_proj": 0.06789142886797588,
+        "7.fc1": 2.2382771174112954,
+        "7.fc2": 0.279518723487854,
+        "8.self_attn.k_proj": 11.583722432454428,
+        "8.self_attn.v_proj": 0.11726874113082886,
+        "8.self_attn.q_proj": 49.75848388671875,
+        "8.self_attn.out_proj": 0.10428174336751302,
+        "8.fc1": 3.053487777709961,
+        "8.fc2": 0.43182075023651123,
+        "9.self_attn.k_proj": 10.716746012369791,
+        "9.self_attn.v_proj": 0.1381708880265554,
+        "9.self_attn.q_proj": 44.36656188964844,
+        "9.self_attn.out_proj": 0.18024027347564697,
+        "9.fc1": 4.043020248413086,
+        "9.fc2": 0.6000275611877441,
+        "10.self_attn.k_proj": 25.010523478190105,
+        "10.self_attn.v_proj": 0.10835564136505127,
+        "10.self_attn.q_proj": 47.979217529296875,
+        "10.self_attn.out_proj": 0.2704543670018514,
+        "10.fc1": 5.026675542195638,
+        "10.fc2": 0.9467036724090576,
+        "11.self_attn.k_proj": 34.51558176676432,
+        "11.self_attn.v_proj": 0.6955992380777994,
+        "11.self_attn.q_proj": 32.38538614908854,
+        "11.self_attn.out_proj": 0.47263892491658527,
+        "11.fc1": 5.883722305297852,
+        "11.fc2": 1.1883838971455891
+      }
+    },
+    "fisher_exact": {
+      "bits": 3.2607759546350548,
+      "kl_val": 0.07620221003890038,
+      "ppl_val": 30.58905029296875,
+      "ppl_test": 29.357906341552734,
+      "func_err": {
+        "0.self_attn.k_proj": 23.80956776936849,
+        "0.self_attn.v_proj": 0.4598952531814575,
+        "0.self_attn.q_proj": 21.112468719482422,
+        "0.self_attn.out_proj": 0.012775413691997528,
+        "0.fc1": 0.23718547821044922,
+        "0.fc2": 0.06036399801572164,
+        "1.self_attn.k_proj": 41.084493001302086,
+        "1.self_attn.v_proj": 0.25148725509643555,
+        "1.self_attn.q_proj": 33.2087656656901,
+        "1.self_attn.out_proj": 0.009936544423302015,
+        "1.fc1": 1.7589403788248699,
+        "1.fc2": 0.05752428372701009,
+        "2.self_attn.k_proj": 42.98661804199219,
+        "2.self_attn.v_proj": 0.030457089344660442,
+        "2.self_attn.q_proj": 17.423113505045574,
+        "2.self_attn.out_proj": 0.013474918901920319,
+        "2.fc1": 1.8349027633666992,
+        "2.fc2": 0.18041602770487467,
+        "3.self_attn.k_proj": 34.28446706136068,
+        "3.self_attn.v_proj": 0.006129135688145955,
+        "3.self_attn.q_proj": 66.1072998046875,
+        "3.self_attn.out_proj": 0.01593077927827835,
+        "3.fc1": 1.332671880722046,
+        "3.fc2": 0.1812367836634318,
+        "4.self_attn.k_proj": 22.606190999348957,
+        "4.self_attn.v_proj": 0.01220807433128357,
+        "4.self_attn.q_proj": 29.571319580078125,
+        "4.self_attn.out_proj": 0.025760285556316376,
+        "4.fc1": 2.1917761166890464,
+        "4.fc2": 0.10896635055541992,
+        "5.self_attn.k_proj": 23.110158284505207,
+        "5.self_attn.v_proj": 0.018706484387318294,
+        "5.self_attn.q_proj": 36.428077697753906,
+        "5.self_attn.out_proj": 0.04289448261260986,
+        "5.fc1": 1.5106992721557617,
+        "5.fc2": 0.16499904791514078,
+        "6.self_attn.k_proj": 30.07770284016927,
+        "6.self_attn.v_proj": 0.021866895258426666,
+        "6.self_attn.q_proj": 38.28242492675781,
+        "6.self_attn.out_proj": 0.047876243789990745,
+        "6.fc1": 1.7023255030314128,
+        "6.fc2": 0.23142852385838827,
+        "7.self_attn.k_proj": 9.218100865681967,
+        "7.self_attn.v_proj": 0.1256656050682068,
+        "7.self_attn.q_proj": 38.88948313395182,
+        "7.self_attn.out_proj": 0.06866193314393361,
+        "7.fc1": 1.9442253112792969,
+        "7.fc2": 0.283785621325175,
+        "8.self_attn.k_proj": 11.641857147216797,
+        "8.self_attn.v_proj": 0.11643141508102417,
+        "8.self_attn.q_proj": 42.85908508300781,
+        "8.self_attn.out_proj": 0.10283600290616353,
+        "8.fc1": 3.0591681798299155,
+        "8.fc2": 0.4303242762883504,
+        "9.self_attn.k_proj": 30.585650126139324,
+        "9.self_attn.v_proj": 0.1588767170906067,
+        "9.self_attn.q_proj": 44.535359700520836,
+        "9.self_attn.out_proj": 0.17972628275553384,
+        "9.fc1": 4.052386283874512,
+        "9.fc2": 0.6010487874348959,
+        "10.self_attn.k_proj": 25.039573669433594,
+        "10.self_attn.v_proj": 0.1282483140627543,
+        "10.self_attn.q_proj": 48.16474405924479,
+        "10.self_attn.out_proj": 0.2742857138315837,
+        "10.fc1": 4.328840891520183,
+        "10.fc2": 0.8553072611490885,
+        "11.self_attn.k_proj": 38.34515635172526,
+        "11.self_attn.v_proj": 0.6965963840484619,
+        "11.self_attn.q_proj": 32.42913309733073,
+        "11.self_attn.out_proj": 0.47785194714864093,
+        "11.fc1": 5.064401626586914,
+        "11.fc2": 1.1952056884765625
+      }
+    },
+    "fisherq_exact": {
+      "bits": 3.2569444444444446,
+      "kl_val": 0.09734452003613114,
+      "ppl_val": 31.143966674804688,
+      "ppl_test": 29.9335994720459,
+      "func_err": {
+        "0.self_attn.k_proj": 17.6498285929362,
+        "0.self_attn.v_proj": 0.8002743721008301,
+        "0.self_attn.q_proj": 62.460611979166664,
+        "0.self_attn.out_proj": 0.017998183767000835,
+        "0.fc1": 0.2965296506881714,
+        "0.fc2": 0.07375486691792806,
+        "1.self_attn.k_proj": 106.2716064453125,
+        "1.self_attn.v_proj": 0.2875934839248657,
+        "1.self_attn.q_proj": 82.98843892415364,
+        "1.self_attn.out_proj": 0.012150528530279795,
+        "1.fc1": 2.238240400950114,
+        "1.fc2": 0.06620681285858154,
+        "2.self_attn.k_proj": 29.30457305908203,
+        "2.self_attn.v_proj": 0.03028547763824463,
+        "2.self_attn.q_proj": 37.08819580078125,
+        "2.self_attn.out_proj": 0.01641186575094859,
+        "2.fc1": 2.498035113016764,
+        "2.fc2": 0.06068615118662516,
+        "3.self_attn.k_proj": 13.331512451171875,
+        "3.self_attn.v_proj": 0.0061920806765556335,
+        "3.self_attn.q_proj": 25.24401601155599,
+        "3.self_attn.out_proj": 0.021319727102915447,
+        "3.fc1": 1.7985000610351562,
+        "3.fc2": 0.21432522932688394,
+        "4.self_attn.k_proj": 6.953792572021484,
+        "4.self_attn.v_proj": 0.012678027153015137,
+        "4.self_attn.q_proj": 38.13762410481771,
+        "4.self_attn.out_proj": 0.03154641389846802,
+        "4.fc1": 2.7070134480794272,
+        "4.fc2": 0.35469921429951984,
+        "5.self_attn.k_proj": 32.05887349446615,
+        "5.self_attn.v_proj": 0.019575712581475575,
+        "5.self_attn.q_proj": 47.502288818359375,
+        "5.self_attn.out_proj": 0.04924891392389933,
+        "5.fc1": 2.3151445388793945,
+        "5.fc2": 0.20211195945739746,
+        "6.self_attn.k_proj": 10.31568463643392,
+        "6.self_attn.v_proj": 0.02213964859644572,
+        "6.self_attn.q_proj": 51.140228271484375,
+        "6.self_attn.out_proj": 0.07097303370634715,
+        "6.fc1": 2.264551798502604,
+        "6.fc2": 0.25736061731974286,
+        "7.self_attn.k_proj": 14.05783462524414,
+        "7.self_attn.v_proj": 0.12327330311139424,
+        "7.self_attn.q_proj": 57.831705729166664,
+        "7.self_attn.out_proj": 0.10001794497172038,
+        "7.fc1": 3.012056350708008,
+        "7.fc2": 0.31554538011550903,
+        "8.self_attn.k_proj": 19.27039972941081,
+        "8.self_attn.v_proj": 0.1326852043469747,
+        "8.self_attn.q_proj": 66.10085042317708,
+        "8.self_attn.out_proj": 0.14885103702545166,
+        "8.fc1": 4.11652946472168,
+        "8.fc2": 0.4872082869211833,
+        "9.self_attn.k_proj": 16.75846227010091,
+        "9.self_attn.v_proj": 0.1573842167854309,
+        "9.self_attn.q_proj": 19.652652740478516,
+        "9.self_attn.out_proj": 0.2548967202504476,
+        "9.fc1": 5.455881754557292,
+        "9.fc2": 0.6936885515848795,
+        "10.self_attn.k_proj": 13.853846232096354,
+        "10.self_attn.v_proj": 0.1282648245493571,
+        "10.self_attn.q_proj": 74.66335042317708,
+        "10.self_attn.out_proj": 0.32620924711227417,
+        "10.fc1": 6.77835210164388,
+        "10.fc2": 1.1915600299835205,
+        "11.self_attn.k_proj": 76.663818359375,
+        "11.self_attn.v_proj": 0.8141682942708334,
+        "11.self_attn.q_proj": 59.309549967447914,
+        "11.self_attn.out_proj": 0.5786544481913248,
+        "11.fc1": 2.4170252482096353,
+        "11.fc2": 1.4965206782023113
+      }
+    }
+  },
+  "git_prev": {
+    "commit": "b975ec3",
+    "dirty": false
+  }
+}

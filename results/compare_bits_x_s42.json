@@ -1,0 +1,4006 @@
+{
+  "git": {
+    "commit": "2aca4d8",
+    "dirty": false
+  },
+  "seed": 42,
+  "arms": [
+    "q192",
+    "frozen"
+  ],
+  "by_bits": {
+    "2": {
+      "git": {
+        "commit": "2aca4d8",
+        "dirty": false
+      },
+      "seconds": 1278.6031684875488,
+      "summary": {
+        "n": 72,
+        "bits_mean": {
+          "actual": 2.164087012962059,
+          "frozen": 2.159788661532932,
+          "q192": 2.1666666666666665
+        },
+        "frozen_vs_actual": {
+          "median": 0.7418189083377806,
+          "below_1": 72,
+          "min": 0.20477848662208434,
+          "max": 0.9352094818591425
+        },
+        "q192_vs_actual": {
+          "median": 0.8576772453408874,
+          "below_1": 66,
+          "min": 0.24682350239149495,
+          "max": 1.1256357443301335
+        },
+        "q192_vs_frozen": {
+          "median": 1.0889149842742403,
+          "below_1": 1,
+          "min": 0.9933553338039907,
+          "max": 1.6088091332397432
+        }
+      },
+      "per_matrix": [
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 404.34051513671875,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 304.57232666015625,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 455.14013671875,
+          "f_q192_admmh": 564.438720703125,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3777260780334473
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 5.2242937088012695,
+          "bits": {
+            "actual": 2.1651984320746527,
+            "frozen": 2.1665242513020835,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 4.201974868774414,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 4.803240776062012,
+          "f_q192_admmh": 7.766108512878418,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.275754690170288
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 350.58563232421875,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 257.24981689453125,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 391.22589111328125,
+          "f_q192_admmh": 504.82373046875,
+          "best_stage_q192": "joint",
+          "seconds": 2.2897794246673584
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 4.7855143547058105,
+          "bits": {
+            "actual": 2.1590745713975696,
+            "frozen": 2.1470811631944446,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 3.0577988624572754,
+          "best_stage_frozen": "joint",
+          "f_q192": 4.171725273132324,
+          "f_q192_admmh": 5.6750030517578125,
+          "best_stage_q192": "joint",
+          "seconds": 2.2620184421539307
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 132.2978973388672,
+          "bits": {
+            "actual": 2.169114006890191,
+            "frozen": 2.171724107530382,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 100.36093139648438,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 121.97901153564453,
+          "f_q192_admmh": 146.09405517578125,
+          "best_stage_q192": "joint",
+          "seconds": 8.222218990325928
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 47.40554428100586,
+          "bits": {
+            "actual": 2.15179443359375,
+            "frozen": 2.1376274956597223,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 37.91353225708008,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 41.00769805908203,
+          "f_q192_admmh": 56.22673797607422,
+          "best_stage_q192": "joint_refit",
+          "seconds": 73.45630431175232
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 174.5233154296875,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 124.58599090576172,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 180.65554809570312,
+          "f_q192_admmh": 240.14852905273438,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2507219314575195
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 3.6703503131866455,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1640760633680554,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 2.739577054977417,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.907829761505127,
+          "f_q192_admmh": 3.8555097579956055,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2581119537353516
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 146.0224609375,
+          "bits": {
+            "actual": 2.1651509602864585,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 95.86711883544922,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 126.9749526977539,
+          "f_q192_admmh": 177.37759399414062,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.138345956802368
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 8.031567573547363,
+          "bits": {
+            "actual": 2.1530693901909723,
+            "frozen": 2.1497870551215277,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 4.985109806060791,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.886600494384766,
+          "f_q192_admmh": 7.845746040344238,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3210504055023193
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 47.89753723144531,
+          "bits": {
+            "actual": 2.1651958889431424,
+            "frozen": 2.1572545369466147,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 34.18895721435547,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 37.75786590576172,
+          "f_q192_admmh": 52.614768981933594,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.20520305633545
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 140.61184692382812,
+          "bits": {
+            "actual": 2.1488579644097223,
+            "frozen": 2.1309339735243054,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 80.20394897460938,
+          "best_stage_frozen": "joint",
+          "f_q192": 81.54733276367188,
+          "f_q192_admmh": 147.67491149902344,
+          "best_stage_q192": "joint_refit",
+          "seconds": 46.545332193374634
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 69.54722595214844,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 53.3381233215332,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 77.92805480957031,
+          "f_q192_admmh": 108.18450927734375,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3196754455566406
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 1.818742036819458,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1590711805555554,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 1.6550605297088623,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.6870472431182861,
+          "f_q192_admmh": 1.9075891971588135,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2709622383117676
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 56.885406494140625,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 44.98733139038086,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 63.854515075683594,
+          "f_q192_admmh": 84.0417709350586,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2232110500335693
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 5.945890426635742,
+          "bits": {
+            "actual": 2.1638963487413196,
+            "frozen": 2.163082546657986,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 3.9802584648132324,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 4.384989261627197,
+          "f_q192_admmh": 6.271242141723633,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2980380058288574
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 63.934364318847656,
+          "bits": {
+            "actual": 2.1661775377061634,
+            "frozen": 2.1584175957573786,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 47.90973663330078,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 61.54351806640625,
+          "f_q192_admmh": 93.72892761230469,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.866057395935059
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 111.07405090332031,
+          "bits": {
+            "actual": 2.1520589192708335,
+            "frozen": 2.1323649088541665,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 75.17353820800781,
+          "best_stage_frozen": "joint",
+          "f_q192": 76.35332489013672,
+          "f_q192_admmh": 140.72671508789062,
+          "best_stage_q192": "joint_refit",
+          "seconds": 58.357561111450195
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 55.601863861083984,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 42.270076751708984,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 47.66470718383789,
+          "f_q192_admmh": 66.53449249267578,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.32659649848938
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 2.524745464324951,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.159332275390625,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 2.31594181060791,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.382687568664551,
+          "f_q192_admmh": 2.641068935394287,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2815704345703125
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 48.370849609375,
+          "bits": {
+            "actual": 2.1636827256944446,
+            "frozen": 2.1629469129774304,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 37.56216812133789,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 41.91168975830078,
+          "f_q192_admmh": 56.72264862060547,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.234154224395752
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 10.469757080078125,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1647203233506946,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 6.82444953918457,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 7.105771064758301,
+          "f_q192_admmh": 10.884121894836426,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.162381410598755
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 70.30575561523438,
+          "bits": {
+            "actual": 2.1656197441948786,
+            "frozen": 2.1571180555555554,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 48.570884704589844,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 56.84763717651367,
+          "f_q192_admmh": 81.86357879638672,
+          "best_stage_q192": "joint",
+          "seconds": 9.914127349853516
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 143.6764678955078,
+          "bits": {
+            "actual": 2.1590440538194446,
+            "frozen": 2.1341620551215277,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 101.44141387939453,
+          "best_stage_frozen": "joint",
+          "f_q192": 101.99555206298828,
+          "f_q192_admmh": 153.22103881835938,
+          "best_stage_q192": "joint_refit",
+          "seconds": 52.30322241783142
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 114.4532470703125,
+          "bits": {
+            "actual": 2.1637064615885415,
+            "frozen": 2.162448459201389,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 33.68980407714844,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 39.2261848449707,
+          "f_q192_admmh": 132.9059295654297,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.336498260498047
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 0.5879260897636414,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1583116319444446,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 0.5481433868408203,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.5531091690063477,
+          "f_q192_admmh": 0.6140949726104736,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.258875846862793
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 64.71217346191406,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 51.590091705322266,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 57.847206115722656,
+          "f_q192_admmh": 77.85171508789062,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.287619113922119
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 8.151957511901855,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1665242513020835,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 6.8446502685546875,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 7.020947456359863,
+          "f_q192_admmh": 10.396726608276367,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2548720836639404
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 92.8472900390625,
+          "bits": {
+            "actual": 2.1658511691623263,
+            "frozen": 2.1566136678059897,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 66.44124603271484,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 72.2626724243164,
+          "f_q192_admmh": 102.03309631347656,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.929064273834229
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 115.34342956542969,
+          "bits": {
+            "actual": 2.163479275173611,
+            "frozen": 2.1340128580729165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 82.68338012695312,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 83.6807632446289,
+          "f_q192_admmh": 122.11714172363281,
+          "best_stage_q192": "joint_refit",
+          "seconds": 61.01669883728027
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 99.45355224609375,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 69.7093276977539,
+          "best_stage_frozen": "joint",
+          "f_q192": 85.63037109375,
+          "f_q192_admmh": 130.32598876953125,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3379173278808594
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 2.6935253143310547,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1625603569878473,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 2.5176501274108887,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.5314993858337402,
+          "f_q192_admmh": 3.00888729095459,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.241386890411377
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 89.001708984375,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 69.79338073730469,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 78.81816101074219,
+          "f_q192_admmh": 109.71968078613281,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.195692777633667
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 8.339088439941406,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 6.974065780639648,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 7.127681255340576,
+          "f_q192_admmh": 10.315191268920898,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.141138792037964
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 87.68284606933594,
+          "bits": {
+            "actual": 2.1651958889431424,
+            "frozen": 2.154422336154514,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 64.81097412109375,
+          "best_stage_frozen": "joint",
+          "f_q192": 66.35987854003906,
+          "f_q192_admmh": 93.06681060791016,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.176716804504395
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 92.98516845703125,
+          "bits": {
+            "actual": 2.1665581597222223,
+            "frozen": 2.1522691514756946,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 68.14794921875,
+          "best_stage_frozen": "joint",
+          "f_q192": 68.98634338378906,
+          "f_q192_admmh": 98.76766967773438,
+          "best_stage_q192": "joint_refit",
+          "seconds": 48.950154066085815
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 150.50643920898438,
+          "bits": {
+            "actual": 2.1634928385416665,
+            "frozen": 2.163113064236111,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 50.40434265136719,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 65.0753402709961,
+          "f_q192_admmh": 192.8389129638672,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.364476442337036
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 0.8507158756256104,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.162204318576389,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 0.7955975532531738,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.8071235418319702,
+          "f_q192_admmh": 0.8979192972183228,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2651212215423584
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 102.2767105102539,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 77.0472412109375,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 90.89384460449219,
+          "f_q192_admmh": 126.50178527832031,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2989513874053955
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 14.14600658416748,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 9.466273307800293,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 9.485831260681152,
+          "f_q192_admmh": 11.771808624267578,
+          "best_stage_q192": "joint",
+          "seconds": 2.2817542552948
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 85.64286804199219,
+          "bits": {
+            "actual": 2.1652018229166665,
+            "frozen": 2.1547843085394964,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 62.72524642944336,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 64.65335083007812,
+          "f_q192_admmh": 90.3677978515625,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.207599878311157
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 122.5453109741211,
+          "bits": {
+            "actual": 2.166537814670139,
+            "frozen": 2.1529947916666665,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 64.09375,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 65.48421478271484,
+          "f_q192_admmh": 93.263427734375,
+          "best_stage_q192": "joint",
+          "seconds": 49.407607078552246
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 154.00148010253906,
+          "bits": {
+            "actual": 2.1636827256944446,
+            "frozen": 2.1600511338975696,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 31.536190032958984,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 38.01118469238281,
+          "f_q192_admmh": 174.0570526123047,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3181774616241455
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 0.63329017162323,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1593560112847223,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 0.5639685392379761,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.5729856491088867,
+          "f_q192_admmh": 0.708701491355896,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2669403553009033
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 111.11155700683594,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 82.6151123046875,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 95.71359252929688,
+          "f_q192_admmh": 134.424072265625,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.333369731903076
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 10.56081771850586,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1665242513020835,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 7.059467315673828,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.574778079986572,
+          "f_q192_admmh": 10.832984924316406,
+          "best_stage_q192": "joint",
+          "seconds": 2.2130463123321533
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 98.44593048095703,
+          "bits": {
+            "actual": 2.165213690863715,
+            "frozen": 2.15629153781467,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 72.37960052490234,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 74.67369079589844,
+          "f_q192_admmh": 104.13546752929688,
+          "best_stage_q192": "joint_refit",
+          "seconds": 7.947981357574463
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 92.86344909667969,
+          "bits": {
+            "actual": 2.166476779513889,
+            "frozen": 2.1580335828993054,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 68.72868347167969,
+          "best_stage_frozen": "joint",
+          "f_q192": 70.98944091796875,
+          "f_q192_admmh": 99.54876708984375,
+          "best_stage_q192": "joint_refit",
+          "seconds": 49.051934003829956
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 124.89742279052734,
+          "bits": {
+            "actual": 2.163730197482639,
+            "frozen": 2.161831325954861,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 44.2388916015625,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 58.09958267211914,
+          "f_q192_admmh": 214.4471893310547,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3268649578094482
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 0.7411938309669495,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1605461968315973,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 0.6821784973144531,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.7006129026412964,
+          "f_q192_admmh": 0.7859688401222229,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.237975835800171
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 128.13656616210938,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 94.41270446777344,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 112.06822204589844,
+          "f_q192_admmh": 157.30630493164062,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.192823648452759
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 13.134988784790039,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1665242513020835,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 11.03856086730957,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 11.271190643310547,
+          "f_q192_admmh": 16.289865493774414,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.240561008453369
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 111.6947021484375,
+          "bits": {
+            "actual": 2.165213690863715,
+            "frozen": 2.159368726942274,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 82.36106872558594,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 85.13972473144531,
+          "f_q192_admmh": 118.65147399902344,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.148178339004517
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 100.5960922241211,
+          "bits": {
+            "actual": 2.1665106879340277,
+            "frozen": 2.1611531575520835,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 76.94558715820312,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 80.3530502319336,
+          "f_q192_admmh": 108.23535919189453,
+          "best_stage_q192": "joint_refit",
+          "seconds": 48.848432779312134
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 149.50831604003906,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1624009874131946,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 42.05195236206055,
+          "best_stage_frozen": "joint",
+          "f_q192": 59.16058349609375,
+          "f_q192_admmh": 181.65829467773438,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3332505226135254
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 0.8885999917984009,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1609971788194446,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 0.8073070049285889,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.8238546848297119,
+          "f_q192_admmh": 0.9391885995864868,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.241560935974121
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 146.56546020507812,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 106.87825775146484,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 123.96265411376953,
+          "f_q192_admmh": 175.94692993164062,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.218146800994873
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 17.780818939208984,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.1665242513020835,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 12.787054061889648,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 12.702088356018066,
+          "f_q192_admmh": 17.971845626831055,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2699191570281982
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 107.29403686523438,
+          "bits": {
+            "actual": 2.165207756890191,
+            "frozen": 2.158309088812934,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 91.4052734375,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 94.11418151855469,
+          "f_q192_admmh": 113.36040496826172,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.202286720275879
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 108.530029296875,
+          "bits": {
+            "actual": 2.1666124131944446,
+            "frozen": 2.165615505642361,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 85.44176483154297,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 90.39549255371094,
+          "f_q192_admmh": 117.43526458740234,
+          "best_stage_q192": "joint_refit",
+          "seconds": 48.926323890686035
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 105.23538208007812,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1633978949652777,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 51.283756256103516,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 82.50577545166016,
+          "f_q192_admmh": 159.570068359375,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1695544719696045
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 1.2758857011795044,
+          "bits": {
+            "actual": 2.1651984320746527,
+            "frozen": 2.156582302517361,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 1.1483820676803589,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.1711314916610718,
+          "f_q192_admmh": 1.3497388362884521,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2340128421783447
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 120.13609313964844,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.1639200846354165,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 94.65966796875,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 134.0629119873047,
+          "f_q192_admmh": 191.1198272705078,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2396020889282227
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 22.951692581176758,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.16912841796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 18.94179916381836,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 19.722824096679688,
+          "f_q192_admmh": 29.273700714111328,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1657509803771973
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 113.14521026611328,
+          "bits": {
+            "actual": 2.165213690863715,
+            "frozen": 2.167817857530382,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 96.01752471923828,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 99.91961669921875,
+          "f_q192_admmh": 119.96442413330078,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.171704053878784
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 100.67601013183594,
+          "bits": {
+            "actual": 2.16656494140625,
+            "frozen": 2.1652899848090277,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 77.98805236816406,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 85.88619995117188,
+          "f_q192_admmh": 111.50874328613281,
+          "best_stage_q192": "joint_refit",
+          "seconds": 49.57496976852417
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 130.43975830078125,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.163540310329861,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 59.174781799316406,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 81.34373474121094,
+          "f_q192_admmh": 156.99493408203125,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3150951862335205
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 1.3664824962615967,
+          "bits": {
+            "actual": 2.16522216796875,
+            "frozen": 2.15753173828125,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 1.188300371170044,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.2359317541122437,
+          "f_q192_admmh": 1.4507402181625366,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.206511974334717
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 108.10273742675781,
+          "bits": {
+            "actual": 2.1639200846354165,
+            "frozen": 2.16522216796875,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 89.88432312011719,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 106.78680419921875,
+          "f_q192_admmh": 151.77737426757812,
+          "best_stage_q192": "joint",
+          "seconds": 2.2782435417175293
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 2,
+          "k": 1474,
+          "f_actual": 30.05436897277832,
+          "bits": {
+            "actual": 2.1664530436197915,
+            "frozen": 2.1668260362413196,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 19.685264587402344,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 23.068809509277344,
+          "f_q192_admmh": 32.020790100097656,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2509968280792236
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc1",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 99.52241516113281,
+          "bits": {
+            "actual": 2.165189954969618,
+            "frozen": 2.1646728515625,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 83.52471923828125,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 91.05967712402344,
+          "f_q192_admmh": 109.46185302734375,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.223420858383179
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc2",
+          "wbits": 2,
+          "k": 5898,
+          "f_actual": 134.5110626220703,
+          "bits": {
+            "actual": 2.1665717230902777,
+            "frozen": 2.147705078125,
+            "q192": 2.1666666666666665
+          },
+          "f_frozen": 68.31979370117188,
+          "best_stage_frozen": "joint",
+          "f_q192": 77.06698608398438,
+          "f_q192_admmh": 137.2268524169922,
+          "best_stage_q192": "joint_refit",
+          "seconds": 48.8935010433197
+        }
+      ]
+    },
+    "3": {
+      "git": {
+        "commit": "2aca4d8",
+        "dirty": false
+      },
+      "seconds": 1270.6833927631378,
+      "summary": {
+        "n": 72,
+        "bits_mean": {
+          "actual": 3.1645933669290423,
+          "frozen": 3.159788661532932,
+          "q192": 3.1666666666666665
+        },
+        "frozen_vs_actual": {
+          "median": 0.9250432118143184,
+          "below_1": 69,
+          "min": 0.4305199925084226,
+          "max": 1.0198466654929141
+        },
+        "q192_vs_actual": {
+          "median": 1.012634643783669,
+          "below_1": 29,
+          "min": 0.5005542037830893,
+          "max": 1.327620643822163
+        },
+        "q192_vs_frozen": {
+          "median": 1.0876742846015932,
+          "below_1": 4,
+          "min": 0.9773224292033251,
+          "max": 1.4689059032179708
+        }
+      },
+      "per_matrix": [
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 95.3455810546875,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 81.45501708984375,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 114.8765869140625,
+          "f_q192_admmh": 136.2485809326172,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.294412851333618
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 1.439223289489746,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1665242513020835,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 1.2850719690322876,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.4579734802246094,
+          "f_q192_admmh": 1.6666626930236816,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2310917377471924
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 80.30586242675781,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 71.48069763183594,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 97.75325012207031,
+          "f_q192_admmh": 115.67561340332031,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.277845859527588
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 1.1378378868103027,
+          "bits": {
+            "actual": 3.16424560546875,
+            "frozen": 3.1470811631944446,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.9145445227622986,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.2337627410888672,
+          "f_q192_admmh": 1.3796136379241943,
+          "best_stage_q192": "joint",
+          "seconds": 2.2002248764038086
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 33.838165283203125,
+          "bits": {
+            "actual": 3.169114006890191,
+            "frozen": 3.171724107530382,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 30.263843536376953,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 35.680206298828125,
+          "f_q192_admmh": 39.621604919433594,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.167430639266968
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 14.193756103515625,
+          "bits": {
+            "actual": 3.1569349500868054,
+            "frozen": 3.1376274956597223,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 12.456676483154297,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 13.886420249938965,
+          "f_q192_admmh": 16.423263549804688,
+          "best_stage_q192": "joint",
+          "seconds": 73.38004946708679
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 39.60563659667969,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 35.6494140625,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 48.074459075927734,
+          "f_q192_admmh": 56.119834899902344,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1735105514526367
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.8294906616210938,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1640760633680554,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.7995835542678833,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.8441929817199707,
+          "f_q192_admmh": 0.9190230369567871,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2316782474517822
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 34.409996032714844,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 29.554079055786133,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 37.092254638671875,
+          "f_q192_admmh": 43.736328125,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.143242835998535
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 1.7416934967041016,
+          "bits": {
+            "actual": 3.1590508355034723,
+            "frozen": 3.1497870551215277,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 1.4880650043487549,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.7221603393554688,
+          "f_q192_admmh": 1.9137731790542603,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.264920711517334
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 10.633286476135254,
+          "bits": {
+            "actual": 3.165207756890191,
+            "frozen": 3.1572545369466147,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 10.103255271911621,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 11.693524360656738,
+          "f_q192_admmh": 12.99437141418457,
+          "best_stage_q192": "joint_refit",
+          "seconds": 7.946673393249512
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 31.171480178833008,
+          "bits": {
+            "actual": 3.1547648111979165,
+            "frozen": 3.1309339735243054,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 25.892425537109375,
+          "best_stage_frozen": "joint",
+          "f_q192": 26.33186912536621,
+          "f_q192_admmh": 33.402976989746094,
+          "best_stage_q192": "joint_refit",
+          "seconds": 45.41417407989502
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 14.943434715270996,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 14.510821342468262,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 19.83921241760254,
+          "f_q192_admmh": 25.965896606445312,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.242314577102661
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.47390782833099365,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1590711805555554,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.460748553276062,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.4819728434085846,
+          "f_q192_admmh": 0.5170665979385376,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2427656650543213
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 12.776920318603516,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 12.49240493774414,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 16.175703048706055,
+          "f_q192_admmh": 19.986255645751953,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2712435722351074
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 1.2701948881149292,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.163082546657986,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 1.2395132780075073,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.3544951677322388,
+          "f_q192_admmh": 1.494112253189087,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.262235164642334
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 17.616024017333984,
+          "bits": {
+            "actual": 3.1663080851236978,
+            "frozen": 3.1584175957573786,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 14.389352798461914,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 19.690673828125,
+          "f_q192_admmh": 23.149599075317383,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.81531023979187
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 32.43306350708008,
+          "bits": {
+            "actual": 3.1565958658854165,
+            "frozen": 3.1323649088541665,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 24.935710906982422,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 25.210063934326172,
+          "f_q192_admmh": 34.27151870727539,
+          "best_stage_q192": "joint_refit",
+          "seconds": 56.44323229789734
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 11.765892028808594,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 10.715559005737305,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 11.520127296447754,
+          "f_q192_admmh": 13.84681510925293,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3098506927490234
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.6511531472206116,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.159332275390625,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.6308729648590088,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.6727796196937561,
+          "f_q192_admmh": 0.7176306247711182,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.223240852355957
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 10.90341854095459,
+          "bits": {
+            "actual": 3.1650322808159723,
+            "frozen": 3.1629469129774304,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 10.307230949401855,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 11.05750560760498,
+          "f_q192_admmh": 12.94696044921875,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2659945487976074
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 2.173551559448242,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1647203233506946,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 2.1225314140319824,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.176136016845703,
+          "f_q192_admmh": 2.4313063621520996,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1848113536834717
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 16.016923904418945,
+          "bits": {
+            "actual": 3.1659757826063366,
+            "frozen": 3.1571180555555554,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 14.489982604980469,
+          "best_stage_frozen": "joint",
+          "f_q192": 17.791345596313477,
+          "f_q192_admmh": 20.253263473510742,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.82820463180542
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 52.659423828125,
+          "bits": {
+            "actual": 3.1616278754340277,
+            "frozen": 3.1341620551215277,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 37.404876708984375,
+          "best_stage_frozen": "joint",
+          "f_q192": 37.732635498046875,
+          "f_q192_admmh": 55.04179382324219,
+          "best_stage_q192": "joint_refit",
+          "seconds": 51.59991121292114
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 13.669795036315918,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.162448459201389,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 8.761090278625488,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 9.776466369628906,
+          "f_q192_admmh": 18.46783447265625,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2611780166625977
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.16547420620918274,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1583116319444446,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.14883145689964294,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.1563207507133484,
+          "f_q192_admmh": 0.1776798665523529,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.277024030685425
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 14.502986907958984,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 13.8076753616333,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 14.997368812561035,
+          "f_q192_admmh": 17.415019989013672,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1624388694763184
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 2.1412339210510254,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1665242513020835,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 2.1314942836761475,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.135427951812744,
+          "f_q192_admmh": 2.343998908996582,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2311532497406006
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 20.83820915222168,
+          "bits": {
+            "actual": 3.1663199530707464,
+            "frozen": 3.1566136678059897,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 20.00189781188965,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 21.84888458251953,
+          "f_q192_admmh": 24.31342887878418,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.848586082458496
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 38.550636291503906,
+          "bits": {
+            "actual": 3.1651475694444446,
+            "frozen": 3.1340128580729165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 28.27715301513672,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 28.263525009155273,
+          "f_q192_admmh": 39.94367218017578,
+          "best_stage_q192": "joint_refit",
+          "seconds": 63.82361197471619
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 20.190017700195312,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 18.405773162841797,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 21.07928466796875,
+          "f_q192_admmh": 26.05162811279297,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.248122453689575
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.7393852472305298,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1625603569878473,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.6854532957077026,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.7183636426925659,
+          "f_q192_admmh": 0.7994466423988342,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2035298347473145
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 19.801959991455078,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 18.515504837036133,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 20.353069305419922,
+          "f_q192_admmh": 24.117000579833984,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.201334238052368
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 2.1663897037506104,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 2.176697254180908,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.1449906826019287,
+          "f_q192_admmh": 2.350071907043457,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.165367364883423
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 19.680696487426758,
+          "bits": {
+            "actual": 3.1651958889431424,
+            "frozen": 3.154422336154514,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 19.51252555847168,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 19.921613693237305,
+          "f_q192_admmh": 21.8920955657959,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.062186479568481
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 30.95203399658203,
+          "bits": {
+            "actual": 3.1666124131944446,
+            "frozen": 3.1522691514756946,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 24.314571380615234,
+          "best_stage_frozen": "joint",
+          "f_q192": 24.350994110107422,
+          "f_q192_admmh": 32.84837341308594,
+          "best_stage_q192": "joint",
+          "seconds": 48.81675887107849
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 19.861587524414062,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.163113064236111,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 13.27149772644043,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 16.236122131347656,
+          "f_q192_admmh": 30.39728546142578,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.218019723892212
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.23865190148353577,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.162204318576389,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.21455712616443634,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.22855374217033386,
+          "f_q192_admmh": 0.25836116075515747,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.253607749938965
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 22.145811080932617,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 20.82695770263672,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 23.31737518310547,
+          "f_q192_admmh": 27.64132308959961,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.174475908279419
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 2.9554572105407715,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 2.9474477767944336,
+          "best_stage_frozen": "joint",
+          "f_q192": 2.911694049835205,
+          "f_q192_admmh": 3.227735996246338,
+          "best_stage_q192": "joint",
+          "seconds": 2.224163770675659
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 19.242860794067383,
+          "bits": {
+            "actual": 3.165207756890191,
+            "frozen": 3.1547843085394964,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 18.867090225219727,
+          "best_stage_frozen": "joint",
+          "f_q192": 19.454448699951172,
+          "f_q192_admmh": 21.383068084716797,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.12032699584961
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 29.1297607421875,
+          "bits": {
+            "actual": 3.1665581597222223,
+            "frozen": 3.1529947916666665,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 23.012704849243164,
+          "best_stage_frozen": "joint",
+          "f_q192": 23.239206314086914,
+          "f_q192_admmh": 31.14862060546875,
+          "best_stage_q192": "joint",
+          "seconds": 49.23074555397034
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 19.410633087158203,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1600511338975696,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 8.35666561126709,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 9.716073989868164,
+          "f_q192_admmh": 27.269989013671875,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.3258228302001953
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.17770522832870483,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1593560112847223,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.15339022874832153,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.16178558766841888,
+          "f_q192_admmh": 0.19630683958530426,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.26902174949646
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 24.67670249938965,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 23.00567054748535,
+          "best_stage_frozen": "joint",
+          "f_q192": 25.27463150024414,
+          "f_q192_admmh": 30.165061950683594,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.134183168411255
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 2.255345344543457,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1665242513020835,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 2.1726765632629395,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.287053346633911,
+          "f_q192_admmh": 2.5063934326171875,
+          "best_stage_q192": "joint",
+          "seconds": 2.1936964988708496
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 22.253847122192383,
+          "bits": {
+            "actual": 3.165213690863715,
+            "frozen": 3.15629153781467,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 21.773216247558594,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 22.45601463317871,
+          "f_q192_admmh": 24.76498031616211,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.126959085464478
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 30.295223236083984,
+          "bits": {
+            "actual": 3.166531032986111,
+            "frozen": 3.1580335828993054,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 24.39038848876953,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 24.72443389892578,
+          "f_q192_admmh": 32.63427734375,
+          "best_stage_q192": "joint_refit",
+          "seconds": 49.0696907043457
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 23.466651916503906,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.161831325954861,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 11.997241973876953,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 15.08449935913086,
+          "f_q192_admmh": 35.38335418701172,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2502877712249756
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.2041483223438263,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1605461968315973,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.18890494108200073,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.2042410969734192,
+          "f_q192_admmh": 0.22676250338554382,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2126407623291016
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 28.200424194335938,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 26.918949127197266,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 30.09624481201172,
+          "f_q192_admmh": 35.27529525756836,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.163679361343384
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 3.327188730239868,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.1665242513020835,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 3.3932223320007324,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 3.4335248470306396,
+          "f_q192_admmh": 3.697493314743042,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2606942653656006
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 24.989944458007812,
+          "bits": {
+            "actual": 3.165213690863715,
+            "frozen": 3.159368726942274,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 24.821443557739258,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 25.63703155517578,
+          "f_q192_admmh": 28.098785400390625,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.109568119049072
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 32.282432556152344,
+          "bits": {
+            "actual": 3.16656494140625,
+            "frozen": 3.1611531575520835,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 26.6688232421875,
+          "best_stage_frozen": "joint",
+          "f_q192": 27.673023223876953,
+          "f_q192_admmh": 35.17452621459961,
+          "best_stage_q192": "joint_refit",
+          "seconds": 48.66370892524719
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 20.321699142456055,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1624009874131946,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 11.625141143798828,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 14.946293830871582,
+          "f_q192_admmh": 30.178890228271484,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2938854694366455
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.24001193046569824,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1609971788194446,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.22370830178260803,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.23783665895462036,
+          "f_q192_admmh": 0.26306450366973877,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.219430446624756
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 32.769439697265625,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 31.17026138305664,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 34.547035217285156,
+          "f_q192_admmh": 40.65399932861328,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1709847450256348
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 3.818748950958252,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1665242513020835,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 3.872025489807129,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 3.784217357635498,
+          "f_q192_admmh": 4.112908363342285,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.183028221130371
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 27.447080612182617,
+          "bits": {
+            "actual": 3.165213690863715,
+            "frozen": 3.158309088812934,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 27.348499298095703,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 28.06696891784668,
+          "f_q192_admmh": 30.828956604003906,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.14013409614563
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 32.769691467285156,
+          "bits": {
+            "actual": 3.1666259765625,
+            "frozen": 3.165615505642361,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 28.7793025970459,
+          "best_stage_frozen": "joint",
+          "f_q192": 30.232973098754883,
+          "f_q192_admmh": 36.23040008544922,
+          "best_stage_q192": "joint",
+          "seconds": 48.809240102767944
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 17.686908721923828,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1633978949652777,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 14.330434799194336,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 21.050060272216797,
+          "f_q192_admmh": 33.224586486816406,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.235368490219116
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.3378426134586334,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.156582302517361,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.32014259696006775,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.340743750333786,
+          "f_q192_admmh": 0.376376748085022,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2079195976257324
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 31.035736083984375,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.1639200846354165,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 28.700439453125,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 36.17234802246094,
+          "f_q192_admmh": 43.529083251953125,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2573301792144775
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 5.884214401245117,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.16912841796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 5.769260406494141,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.9971513748168945,
+          "f_q192_admmh": 6.565706253051758,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1808555126190186
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 29.010656356811523,
+          "bits": {
+            "actual": 3.165213690863715,
+            "frozen": 3.167817857530382,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 28.4981746673584,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 29.712932586669922,
+          "f_q192_admmh": 32.63471603393555,
+          "best_stage_q192": "joint_refit",
+          "seconds": 8.156164169311523
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 30.106765747070312,
+          "bits": {
+            "actual": 3.1666191948784723,
+            "frozen": 3.1652899848090277,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 26.302165985107422,
+          "best_stage_frozen": "joint",
+          "f_q192": 28.921878814697266,
+          "f_q192_admmh": 34.53583908081055,
+          "best_stage_q192": "joint",
+          "seconds": 48.9105761051178
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 22.175540924072266,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.163540310329861,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 17.135765075683594,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 21.854503631591797,
+          "f_q192_admmh": 31.919950485229492,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2171859741210938
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 0.362598180770874,
+          "bits": {
+            "actual": 3.16522216796875,
+            "frozen": 3.15753173828125,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 0.3357340097427368,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.3656770586967468,
+          "f_q192_admmh": 0.40995511412620544,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.244662046432495
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 28.465606689453125,
+          "bits": {
+            "actual": 3.1639200846354165,
+            "frozen": 3.16522216796875,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 27.59272575378418,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 31.437135696411133,
+          "f_q192_admmh": 36.05451202392578,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2640671730041504
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 3,
+          "k": 1474,
+          "f_actual": 6.593857288360596,
+          "bits": {
+            "actual": 3.1664530436197915,
+            "frozen": 3.1668260362413196,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 6.012028694152832,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 6.931169033050537,
+          "f_q192_admmh": 7.4843926429748535,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.230877161026001
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc1",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 26.287296295166016,
+          "bits": {
+            "actual": 3.165213690863715,
+            "frozen": 3.1646728515625,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 25.381059646606445,
+          "best_stage_frozen": "joint",
+          "f_q192": 27.861879348754883,
+          "f_q192_admmh": 31.050594329833984,
+          "best_stage_q192": "joint",
+          "seconds": 8.125338554382324
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc2",
+          "wbits": 3,
+          "k": 5898,
+          "f_actual": 27.95221519470215,
+          "bits": {
+            "actual": 3.1669243706597223,
+            "frozen": 3.147705078125,
+            "q192": 3.1666666666666665
+          },
+          "f_frozen": 23.10909652709961,
+          "best_stage_frozen": "joint",
+          "f_q192": 26.35091781616211,
+          "f_q192_admmh": 31.6357364654541,
+          "best_stage_q192": "joint_refit",
+          "seconds": 48.12016701698303
+        }
+      ]
+    },
+    "4": {
+      "git": {
+        "commit": "2aca4d8",
+        "dirty": false
+      },
+      "seconds": 1269.524246454239,
+      "summary": {
+        "n": 72,
+        "bits_mean": {
+          "actual": 4.16493226275032,
+          "frozen": 4.159788661532932,
+          "q192": 4.166666666666667
+        },
+        "frozen_vs_actual": {
+          "median": 0.9505313077974333,
+          "below_1": 52,
+          "min": 0.6861065527612078,
+          "max": 1.0843415461139558
+        },
+        "q192_vs_actual": {
+          "median": 1.03366825525669,
+          "below_1": 26,
+          "min": 0.7506886880601784,
+          "max": 1.2273435747563262
+        },
+        "q192_vs_frozen": {
+          "median": 1.0601792761075535,
+          "below_1": 12,
+          "min": 0.9505469378546725,
+          "max": 1.3703750062991435
+        }
+      },
+      "per_matrix": [
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 24.113113403320312,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 21.145105361938477,
+          "best_stage_frozen": "joint",
+          "f_q192": 27.99704360961914,
+          "f_q192_admmh": 31.8338565826416,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.23705792427063
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.3936827778816223,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.166524251302083,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.37388065457344055,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.415366530418396,
+          "f_q192_admmh": 0.46860837936401367,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2239861488342285
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 20.98305892944336,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 19.58684539794922,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 24.712663650512695,
+          "f_q192_admmh": 27.87204933166504,
+          "best_stage_q192": "joint",
+          "seconds": 2.224857807159424
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.3198224902153015,
+          "bits": {
+            "actual": 4.164886474609375,
+            "frozen": 4.147081163194445,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.25950539112091064,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.34201279282569885,
+          "f_q192_admmh": 0.38287580013275146,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.160088062286377
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 9.10312271118164,
+          "bits": {
+            "actual": 4.169108072916667,
+            "frozen": 4.171724107530382,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.615201950073242,
+          "best_stage_frozen": "joint",
+          "f_q192": 9.927753448486328,
+          "f_q192_admmh": 10.838895797729492,
+          "best_stage_q192": "joint",
+          "seconds": 8.131185531616211
+        },
+        {
+          "layer_idx": 0,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 3.9486091136932373,
+          "bits": {
+            "actual": 4.163682725694445,
+            "frozen": 4.137627495659722,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.937330722808838,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 4.413015842437744,
+          "f_q192_admmh": 4.971409797668457,
+          "best_stage_q192": "joint_refit",
+          "seconds": 72.63079357147217
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 10.290534973144531,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 9.551605224609375,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 12.077597618103027,
+          "f_q192_admmh": 13.59396743774414,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.153986930847168
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.2326197773218155,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.164076063368055,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.22607101500034332,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.23450930416584015,
+          "f_q192_admmh": 0.26259297132492065,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1312458515167236
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 9.376871109008789,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.495871543884277,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 10.01303482055664,
+          "f_q192_admmh": 11.416772842407227,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1734936237335205
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.47519147396087646,
+          "bits": {
+            "actual": 4.16009521484375,
+            "frozen": 4.149787055121528,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.4333999752998352,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.5031234622001648,
+          "f_q192_admmh": 0.5561164617538452,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.16050386428833
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 3.140939712524414,
+          "bits": {
+            "actual": 4.166515774197048,
+            "frozen": 4.157254536946614,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 2.861738443374634,
+          "best_stage_frozen": "joint",
+          "f_q192": 3.3363277912139893,
+          "f_q192_admmh": 3.904458522796631,
+          "best_stage_q192": "joint_refit",
+          "seconds": 7.942141056060791
+        },
+        {
+          "layer_idx": 1,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.332271575927734,
+          "bits": {
+            "actual": 4.160773383246528,
+            "frozen": 4.130933973524305,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.994509220123291,
+          "best_stage_frozen": "joint",
+          "f_q192": 8.18895149230957,
+          "f_q192_admmh": 9.798296928405762,
+          "best_stage_q192": "joint_refit",
+          "seconds": 44.794113874435425
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 4.132511138916016,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 4.1109161376953125,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.0720109939575195,
+          "f_q192_admmh": 6.5211710929870605,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1535134315490723
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.1389775425195694,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.159071180555555,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.12906581163406372,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.13543932139873505,
+          "f_q192_admmh": 0.15594542026519775,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2230496406555176
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 3.626347303390503,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.557929754257202,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 4.193485260009766,
+          "f_q192_admmh": 5.32563591003418,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1910746097564697
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.34815648198127747,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.163082546657986,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.36816003918647766,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.38820523023605347,
+          "f_q192_admmh": 0.4210280776023865,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1812679767608643
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 4.929845809936523,
+          "bits": {
+            "actual": 4.166361490885417,
+            "frozen": 4.158417595757379,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 4.106656074523926,
+          "best_stage_frozen": "joint",
+          "f_q192": 5.627658843994141,
+          "f_q192_admmh": 6.398686408996582,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.747013807296753
+        },
+        {
+          "layer_idx": 2,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.744768142700195,
+          "bits": {
+            "actual": 4.161512586805555,
+            "frozen": 4.132364908854167,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.84714412689209,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.864162445068359,
+          "f_q192_admmh": 10.092169761657715,
+          "best_stage_q192": "joint_refit",
+          "seconds": 55.747389793395996
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 3.216369867324829,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 2.9545845985412598,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 3.0657272338867188,
+          "f_q192_admmh": 3.7927355766296387,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.188121795654297
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.19171293079853058,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.159332275390625,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.1801370084285736,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.18998990952968597,
+          "f_q192_admmh": 0.21638783812522888,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2043001651763916
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 3.1816811561584473,
+          "bits": {
+            "actual": 4.163730197482639,
+            "frozen": 4.16294691297743,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 2.8957643508911133,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 3.015489339828491,
+          "f_q192_admmh": 3.712000846862793,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2538716793060303
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.5945900082588196,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.164720323350695,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.6287033557891846,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.6359678506851196,
+          "f_q192_admmh": 0.6875290870666504,
+          "best_stage_q192": "joint",
+          "seconds": 2.170128107070923
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 4.332319259643555,
+          "bits": {
+            "actual": 4.1674084133572045,
+            "frozen": 4.157118055555555,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 4.1154069900512695,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.075497627258301,
+          "f_q192_admmh": 5.630570888519287,
+          "best_stage_q192": "joint_refit",
+          "seconds": 9.795483350753784
+        },
+        {
+          "layer_idx": 3,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 14.697758674621582,
+          "bits": {
+            "actual": 4.163411458333333,
+            "frozen": 4.134162055121528,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 12.73983383178711,
+          "best_stage_frozen": "joint",
+          "f_q192": 12.604372024536133,
+          "f_q192_admmh": 16.656017303466797,
+          "best_stage_q192": "joint_refit",
+          "seconds": 51.943289041519165
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 2.897493362426758,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.162448459201389,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 2.413315773010254,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.564539909362793,
+          "f_q192_admmh": 4.1503496170043945,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.169949531555176
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.052496325224637985,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.158311631944445,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.0418715700507164,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.04442223906517029,
+          "f_q192_admmh": 0.058740194886922836,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2162024974823
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 4.031132698059082,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.8320984840393066,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 4.008469581604004,
+          "f_q192_admmh": 4.822299003601074,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.164686679840088
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.581308126449585,
+          "bits": {
+            "actual": 4.165198432074653,
+            "frozen": 4.166524251302083,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.6232342720031738,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.6048354506492615,
+          "f_q192_admmh": 0.6536568403244019,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.213757038116455
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 5.785715579986572,
+          "bits": {
+            "actual": 4.167693244086371,
+            "frozen": 4.156613667805989,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 5.702578067779541,
+          "best_stage_frozen": "joint",
+          "f_q192": 6.104554653167725,
+          "f_q192_admmh": 6.8004655838012695,
+          "best_stage_q192": "joint",
+          "seconds": 9.80508041381836
+        },
+        {
+          "layer_idx": 4,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 9.783452033996582,
+          "bits": {
+            "actual": 4.166429307725695,
+            "frozen": 4.134012858072917,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 9.249755859375,
+          "best_stage_frozen": "joint",
+          "f_q192": 9.029356002807617,
+          "f_q192_admmh": 11.159205436706543,
+          "best_stage_q192": "joint_refit",
+          "seconds": 67.72019147872925
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 5.250933647155762,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 5.036185264587402,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.473623275756836,
+          "f_q192_admmh": 6.652403831481934,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1691555976867676
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.22937552630901337,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.162560356987847,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.1931914985179901,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.20465922355651855,
+          "f_q192_admmh": 0.2525120973587036,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.137294054031372
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 5.413640975952148,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 5.10129976272583,
+          "best_stage_frozen": "joint",
+          "f_q192": 5.415823936462402,
+          "f_q192_admmh": 6.513031959533691,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1413424015045166
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.5857324600219727,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.6351340413093567,
+          "best_stage_frozen": "joint",
+          "f_q192": 0.6037247180938721,
+          "f_q192_admmh": 0.6525982618331909,
+          "best_stage_q192": "joint",
+          "seconds": 2.200575828552246
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 5.4854326248168945,
+          "bits": {
+            "actual": 4.165189954969618,
+            "frozen": 4.154422336154514,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 5.547492980957031,
+          "best_stage_frozen": "joint",
+          "f_q192": 5.545122146606445,
+          "f_q192_admmh": 6.173778533935547,
+          "best_stage_q192": "joint_refit",
+          "seconds": 7.927677631378174
+        },
+        {
+          "layer_idx": 5,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.36043930053711,
+          "bits": {
+            "actual": 4.166612413194445,
+            "frozen": 4.152269151475695,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.240589141845703,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.968853950500488,
+          "f_q192_admmh": 9.173551559448242,
+          "best_stage_q192": "joint",
+          "seconds": 48.33978295326233
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 4.369553565979004,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163113064236111,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.639446973800659,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 4.140275478363037,
+          "f_q192_admmh": 6.602755546569824,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.157731533050537
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.07599526643753052,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.162204318576389,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.060261476784944534,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.06502048671245575,
+          "f_q192_admmh": 0.08278451859951019,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2425389289855957
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 6.066928386688232,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 5.766232490539551,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 6.177727699279785,
+          "f_q192_admmh": 7.400249481201172,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.180783987045288
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.8107939958572388,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.8756182193756104,
+          "best_stage_frozen": "joint",
+          "f_q192": 0.8404844403266907,
+          "f_q192_admmh": 0.9099034070968628,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.201028823852539
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 5.370115756988525,
+          "bits": {
+            "actual": 4.165207756890191,
+            "frozen": 4.154784308539496,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 5.332762718200684,
+          "best_stage_frozen": "joint",
+          "f_q192": 5.4467620849609375,
+          "f_q192_admmh": 6.106349945068359,
+          "best_stage_q192": "joint",
+          "seconds": 8.021615266799927
+        },
+        {
+          "layer_idx": 6,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 7.919687271118164,
+          "bits": {
+            "actual": 4.166612413194445,
+            "frozen": 4.152994791666667,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.7956953048706055,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.629977226257324,
+          "f_q192_admmh": 8.738601684570312,
+          "best_stage_q192": "joint",
+          "seconds": 48.894017457962036
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 3.310824394226074,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.16005113389757,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 2.271578311920166,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 2.518667459487915,
+          "f_q192_admmh": 5.321710586547852,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2012603282928467
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.06005491688847542,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.159356011284722,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.04272148758172989,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.04508254677057266,
+          "f_q192_admmh": 0.06783197820186615,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.241868495941162
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 6.765625,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 6.451168060302734,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 6.753844261169434,
+          "f_q192_admmh": 8.16063117980957,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1435701847076416
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.6091802716255188,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.166524251302083,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.6304882764816284,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.6383800506591797,
+          "f_q192_admmh": 0.6908231377601624,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1700756549835205
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 6.151467323303223,
+          "bits": {
+            "actual": 4.165213690863715,
+            "frozen": 4.1562915378146705,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 6.1778788566589355,
+          "best_stage_frozen": "joint",
+          "f_q192": 6.286937713623047,
+          "f_q192_admmh": 7.013341903686523,
+          "best_stage_q192": "joint",
+          "seconds": 8.016370296478271
+        },
+        {
+          "layer_idx": 7,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.275850296020508,
+          "bits": {
+            "actual": 4.166585286458333,
+            "frozen": 4.158033582899305,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.242390632629395,
+          "best_stage_frozen": "joint",
+          "f_q192": 8.047551155090332,
+          "f_q192_admmh": 9.11638069152832,
+          "best_stage_q192": "joint",
+          "seconds": 48.65717554092407
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 4.633462905883789,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.161831325954861,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.2748961448669434,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 3.880390167236328,
+          "f_q192_admmh": 7.811590194702148,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1766862869262695
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.06389260292053223,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.160546196831597,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.05217818543314934,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.056826502084732056,
+          "f_q192_admmh": 0.07052569836378098,
+          "best_stage_q192": "joint",
+          "seconds": 2.233522415161133
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 7.7777299880981445,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.543761253356934,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.979378700256348,
+          "f_q192_admmh": 9.461398124694824,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.142864465713501
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.9083354473114014,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.166524251302083,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.9722890853881836,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.9637236595153809,
+          "f_q192_admmh": 1.031728744506836,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2019431591033936
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 6.850921630859375,
+          "bits": {
+            "actual": 4.165213690863715,
+            "frozen": 4.159368726942274,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.027841567993164,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.134306907653809,
+          "f_q192_admmh": 7.816039085388184,
+          "best_stage_q192": "joint",
+          "seconds": 8.026049852371216
+        },
+        {
+          "layer_idx": 8,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.838672637939453,
+          "bits": {
+            "actual": 4.166585286458333,
+            "frozen": 4.161153157552083,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.889795303344727,
+          "best_stage_frozen": "joint",
+          "f_q192": 8.84157943725586,
+          "f_q192_admmh": 10.090404510498047,
+          "best_stage_q192": "joint",
+          "seconds": 48.44624137878418
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 4.175304412841797,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.162400987413195,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.1668379306793213,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 3.8000142574310303,
+          "f_q192_admmh": 7.116089820861816,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.191143274307251
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.07120303809642792,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.160997178819445,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.06170292943716049,
+          "best_stage_frozen": "joint",
+          "f_q192": 0.06537067890167236,
+          "f_q192_admmh": 0.07822147011756897,
+          "best_stage_q192": "joint",
+          "seconds": 2.2049038410186768
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 8.885884284973145,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.715140342712402,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 9.247895240783691,
+          "f_q192_admmh": 10.817314147949219,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1707916259765625
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 1.031641960144043,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.166524251302083,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 1.1079052686691284,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.0575554370880127,
+          "f_q192_admmh": 1.1423211097717285,
+          "best_stage_q192": "joint",
+          "seconds": 2.183053493499756
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 7.475619316101074,
+          "bits": {
+            "actual": 4.165213690863715,
+            "frozen": 4.158309088812934,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.738511085510254,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.771162986755371,
+          "f_q192_admmh": 8.442028045654297,
+          "best_stage_q192": "joint",
+          "seconds": 8.109699487686157
+        },
+        {
+          "layer_idx": 9,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.989572525024414,
+          "bits": {
+            "actual": 4.1666259765625,
+            "frozen": 4.165615505642361,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 9.31751823425293,
+          "best_stage_frozen": "joint",
+          "f_q192": 9.400684356689453,
+          "f_q192_admmh": 10.432794570922852,
+          "best_stage_q192": "joint",
+          "seconds": 48.58032488822937
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 4.323110103607178,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163397894965278,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 3.9317893981933594,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.275640487670898,
+          "f_q192_admmh": 7.817020416259766,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2002954483032227
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.09781152009963989,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.156582302517361,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.08817026019096375,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.09397019445896149,
+          "f_q192_admmh": 0.10994304716587067,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.230912685394287
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 8.267223358154297,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163920084635417,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.09093952178955,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 9.538318634033203,
+          "f_q192_admmh": 10.990933418273926,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.251650810241699
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 1.580702781677246,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.16912841796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 1.638961672782898,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.693631887435913,
+          "f_q192_admmh": 1.8200575113296509,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1873855590820312
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 7.89051628112793,
+          "bits": {
+            "actual": 4.165213690863715,
+            "frozen": 4.167817857530382,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.056116104125977,
+          "best_stage_frozen": "joint",
+          "f_q192": 8.230338096618652,
+          "f_q192_admmh": 8.909221649169922,
+          "best_stage_q192": "joint",
+          "seconds": 8.100653409957886
+        },
+        {
+          "layer_idx": 10,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 8.244726181030273,
+          "bits": {
+            "actual": 4.166944715711805,
+            "frozen": 4.165289984809028,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 8.49617862701416,
+          "best_stage_frozen": "joint",
+          "f_q192": 8.948654174804688,
+          "f_q192_admmh": 9.991395950317383,
+          "best_stage_q192": "joint",
+          "seconds": 49.18556356430054
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.k_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 5.180855751037598,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.163540310329861,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 4.826611518859863,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 5.658744812011719,
+          "f_q192_admmh": 7.82979154586792,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2282943725585938
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.v_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 0.10523246973752975,
+          "bits": {
+            "actual": 4.16522216796875,
+            "frozen": 4.15753173828125,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 0.09223830699920654,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 0.1010170429944992,
+          "f_q192_admmh": 0.11939945816993713,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.2092156410217285
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.q_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 7.6669206619262695,
+          "bits": {
+            "actual": 4.163920084635417,
+            "frozen": 4.16522216796875,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.893544673919678,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 8.614574432373047,
+          "f_q192_admmh": 9.523260116577148,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.218114137649536
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "self_attn.out_proj",
+          "wbits": 4,
+          "k": 1474,
+          "f_actual": 1.8322665691375732,
+          "bits": {
+            "actual": 4.166453043619792,
+            "frozen": 4.16682603624132,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 1.7229697704315186,
+          "best_stage_frozen": "joint_refit",
+          "f_q192": 1.9710110425949097,
+          "f_q192_admmh": 2.1047298908233643,
+          "best_stage_q192": "joint_refit",
+          "seconds": 2.1366734504699707
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc1",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 7.111109733581543,
+          "bits": {
+            "actual": 4.165201822916667,
+            "frozen": 4.1646728515625,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.261325359344482,
+          "best_stage_frozen": "joint",
+          "f_q192": 7.853141784667969,
+          "f_q192_admmh": 8.590581893920898,
+          "best_stage_q192": "joint",
+          "seconds": 8.107316493988037
+        },
+        {
+          "layer_idx": 11,
+          "layer_name": "fc2",
+          "wbits": 4,
+          "k": 5898,
+          "f_actual": 7.3443756103515625,
+          "bits": {
+            "actual": 4.16693115234375,
+            "frozen": 4.147705078125,
+            "q192": 4.166666666666667
+          },
+          "f_frozen": 7.406519889831543,
+          "best_stage_frozen": "joint",
+          "f_q192": 8.25255012512207,
+          "f_q192_admmh": 9.204483032226562,
+          "best_stage_q192": "joint",
+          "seconds": 48.3474543094635
+        }
+      ]
+    }
+  }
+}

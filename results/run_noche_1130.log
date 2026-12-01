@@ -1,0 +1,12 @@
+2026-11-30 23:38:24 inicio viab_best intento 1
+2026-11-30 23:45:30 error viab_best intento 1 (código 0)
+2026-11-30 23:45:58 relanzada sin la variable AOTRITON (jvp fallaba con la atención eficiente)
+2026-11-30 23:45:58 inicio viab_best intento 1
+2026-12-01 05:59:41 ok viab_best
+2026-12-01 05:59:41 inicio cascade_q128 intento 1
+2026-12-01 06:21:50 ok cascade_q128
+2026-12-01 06:21:50 inicio compare_best_s42 intento 1
+2026-12-01 08:08:56 ok compare_best_s42
+2026-12-01 08:08:56 inicio compare_best_s0 intento 1
+2026-12-01 09:56:06 ok compare_best_s0
+2026-12-01 09:56:06 fin de la cola

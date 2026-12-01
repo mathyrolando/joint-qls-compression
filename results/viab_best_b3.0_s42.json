@@ -1,0 +1,1894 @@
+{
+ "git": {
+  "commit": "21964f8",
+  "dirty": false
+ },
+ "arms": {
+  "best": {
+   "git": {
+    "commit": "21964f8",
+    "dirty": false
+   },
+   "git_state": {
+    "commit": "c6ca408",
+    "dirty": false
+   },
+   "control_a0": {
+    "0.self_attn.k_proj": 0.0,
+    "5.fc2": 0.0,
+    "11.fc2": 0.0
+   },
+   "kl_val": 0.18676795903593302,
+   "kl_val_B": 0.15905977133661509,
+   "kl_val_B_rel": -0.148356216142979,
+   "bits": 2.7607253510275003,
+   "bits_avg_base": 2.7607253510275003,
+   "bits_avg_B": 2.7606772905514565,
+   "f_base": {
+    "fit": 0.19247070948282877,
+    "held": 0.19732044637203217
+   },
+   "f_B": {
+    "fit": 0.038185324209431805,
+    "held": 0.13895767088979483
+   },
+   "per_matrix_f": {
+    "n": 72,
+    "best_vs_admmh_median": 0.745792018784492,
+    "better": 72,
+    "by_bits": {
+     "2": 0.7299202192169097,
+     "3": 0.8726816461007068,
+     "4": 0.6840363359708788,
+     "5": 0.5550797134730227
+    },
+    "rows": [
+     {
+      "key": "0.self_attn.k_proj",
+      "wbits": 2,
+      "f_admmh": 177.46888732910156,
+      "f_best": 135.8282470703125,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "0.self_attn.v_proj",
+      "wbits": 3,
+      "f_admmh": 1.181881308555603,
+      "f_best": 1.0558419227600098,
+      "best_stage": "joint"
+     },
+     {
+      "key": "0.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 54.10192108154297,
+      "f_best": 48.216697692871094,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "0.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 3.5134682655334473,
+      "f_best": 2.4352166652679443,
+      "best_stage": "joint"
+     },
+     {
+      "key": "0.fc1",
+      "wbits": 3,
+      "f_admmh": 29.758338928222656,
+      "f_best": 27.139739990234375,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "0.fc2",
+      "wbits": 2,
+      "f_admmh": 43.87102508544922,
+      "f_best": 34.747047424316406,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "1.self_attn.k_proj",
+      "wbits": 2,
+      "f_admmh": 95.35723876953125,
+      "f_best": 68.8601303100586,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "1.self_attn.v_proj",
+      "wbits": 3,
+      "f_admmh": 0.6766791343688965,
+      "f_best": 0.6237666606903076,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "1.self_attn.q_proj",
+      "wbits": 2,
+      "f_admmh": 99.59434509277344,
+      "f_best": 70.58391571044922,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "1.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 6.532966613769531,
+      "f_best": 4.51561164855957,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "1.fc1",
+      "wbits": 3,
+      "f_admmh": 9.110743522644043,
+      "f_best": 8.21094036102295,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "1.fc2",
+      "wbits": 2,
+      "f_admmh": 125.42603302001953,
+      "f_best": 71.61546325683594,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "2.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 10.79438304901123,
+      "f_best": 9.311779022216797,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "2.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.03896307200193405,
+      "f_best": 0.023789742961525917,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "2.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 10.084043502807617,
+      "f_best": 8.928443908691406,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "2.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 4.70631217956543,
+      "f_best": 3.3857011795043945,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "2.fc1",
+      "wbits": 3,
+      "f_admmh": 13.665605545043945,
+      "f_best": 12.109889030456543,
+      "best_stage": "joint"
+     },
+     {
+      "key": "2.fc2",
+      "wbits": 2,
+      "f_admmh": 131.30230712890625,
+      "f_best": 66.36469268798828,
+      "best_stage": "joint"
+     },
+     {
+      "key": "3.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 9.216707229614258,
+      "f_best": 7.762373924255371,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "3.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.055388450622558594,
+      "f_best": 0.03426284343004227,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "3.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 8.636674880981445,
+      "f_best": 7.5316643714904785,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "3.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 8.06114387512207,
+      "f_best": 5.711500644683838,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "3.fc1",
+      "wbits": 2,
+      "f_admmh": 50.318790435791016,
+      "f_best": 40.77353286743164,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "3.fc2",
+      "wbits": 2,
+      "f_admmh": 140.48135375976562,
+      "f_best": 89.48912048339844,
+      "best_stage": "joint"
+     },
+     {
+      "key": "4.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 11.008931159973145,
+      "f_best": 6.419508457183838,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "4.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.014588775113224983,
+      "f_best": 0.008011911064386368,
+      "best_stage": "joint"
+     },
+     {
+      "key": "4.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 11.582094192504883,
+      "f_best": 10.114727020263672,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "4.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 7.800937652587891,
+      "f_best": 5.7077717781066895,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "4.fc1",
+      "wbits": 2,
+      "f_admmh": 68.11430358886719,
+      "f_best": 55.97620391845703,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "4.fc2",
+      "wbits": 2,
+      "f_admmh": 110.49757385253906,
+      "f_best": 70.62437438964844,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "5.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 15.719644546508789,
+      "f_best": 12.827892303466797,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "5.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.05773387849330902,
+      "f_best": 0.034900516271591187,
+      "best_stage": "joint"
+     },
+     {
+      "key": "5.self_attn.q_proj",
+      "wbits": 2,
+      "f_admmh": 73.92929077148438,
+      "f_best": 56.820274353027344,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "5.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 7.897129058837891,
+      "f_best": 5.804743766784668,
+      "best_stage": "joint"
+     },
+     {
+      "key": "5.fc1",
+      "wbits": 2,
+      "f_admmh": 69.01285552978516,
+      "f_best": 51.817726135253906,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "5.fc2",
+      "wbits": 2,
+      "f_admmh": 86.76294708251953,
+      "f_best": 59.278656005859375,
+      "best_stage": "joint"
+     },
+     {
+      "key": "6.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 17.34470558166504,
+      "f_best": 9.454919815063477,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "6.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.020365536212921143,
+      "f_best": 0.011276759207248688,
+      "best_stage": "joint"
+     },
+     {
+      "key": "6.self_attn.q_proj",
+      "wbits": 2,
+      "f_admmh": 80.36418151855469,
+      "f_best": 61.923004150390625,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "6.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 10.674259185791016,
+      "f_best": 7.7725982666015625,
+      "best_stage": "joint"
+     },
+     {
+      "key": "6.fc1",
+      "wbits": 3,
+      "f_admmh": 15.254678726196289,
+      "f_best": 13.710649490356445,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "6.fc2",
+      "wbits": 2,
+      "f_admmh": 83.42279052734375,
+      "f_best": 58.28419876098633,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "7.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 14.081850051879883,
+      "f_best": 6.102415561676025,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "7.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.01818889006972313,
+      "f_best": 0.008026640862226486,
+      "best_stage": "joint"
+     },
+     {
+      "key": "7.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 19.57943344116211,
+      "f_best": 16.471033096313477,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "7.self_attn.out_proj",
+      "wbits": 3,
+      "f_admmh": 1.743657112121582,
+      "f_best": 1.5916996002197266,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "7.fc1",
+      "wbits": 3,
+      "f_admmh": 17.643035888671875,
+      "f_best": 15.77834701538086,
+      "best_stage": "joint"
+     },
+     {
+      "key": "7.fc2",
+      "wbits": 2,
+      "f_admmh": 88.86515808105469,
+      "f_best": 63.06836700439453,
+      "best_stage": "joint"
+     },
+     {
+      "key": "8.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 18.363719940185547,
+      "f_best": 8.619768142700195,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "8.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.017873326316475868,
+      "f_best": 0.009945463389158249,
+      "best_stage": "joint"
+     },
+     {
+      "key": "8.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 22.697343826293945,
+      "f_best": 19.13985824584961,
+      "best_stage": "joint"
+     },
+     {
+      "key": "8.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 12.120199203491211,
+      "f_best": 8.977945327758789,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "8.fc1",
+      "wbits": 2,
+      "f_admmh": 88.34042358398438,
+      "f_best": 66.3705825805664,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "8.fc2",
+      "wbits": 2,
+      "f_admmh": 92.21458435058594,
+      "f_best": 66.77244567871094,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "9.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 14.991661071777344,
+      "f_best": 8.204439163208008,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "9.self_attn.v_proj",
+      "wbits": 4,
+      "f_admmh": 0.054904449731111526,
+      "f_best": 0.04549391567707062,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "9.self_attn.q_proj",
+      "wbits": 3,
+      "f_admmh": 24.309345245361328,
+      "f_best": 21.12799644470215,
+      "best_stage": "joint"
+     },
+     {
+      "key": "9.self_attn.out_proj",
+      "wbits": 3,
+      "f_admmh": 3.0499119758605957,
+      "f_best": 2.7960710525512695,
+      "best_stage": "joint"
+     },
+     {
+      "key": "9.fc1",
+      "wbits": 2,
+      "f_admmh": 90.83233642578125,
+      "f_best": 73.31458282470703,
+      "best_stage": "joint"
+     },
+     {
+      "key": "9.fc2",
+      "wbits": 2,
+      "f_admmh": 99.30136108398438,
+      "f_best": 74.77603912353516,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "10.self_attn.k_proj",
+      "wbits": 3,
+      "f_admmh": 12.831938743591309,
+      "f_best": 9.721932411193848,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "10.self_attn.v_proj",
+      "wbits": 5,
+      "f_admmh": 0.04433296620845795,
+      "f_best": 0.016125891357660294,
+      "best_stage": "joint"
+     },
+     {
+      "key": "10.self_attn.q_proj",
+      "wbits": 2,
+      "f_admmh": 102.44770050048828,
+      "f_best": 74.36416625976562,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "10.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 20.942096710205078,
+      "f_best": 15.394237518310547,
+      "best_stage": "joint"
+     },
+     {
+      "key": "10.fc1",
+      "wbits": 2,
+      "f_admmh": 93.942626953125,
+      "f_best": 75.73482513427734,
+      "best_stage": "joint"
+     },
+     {
+      "key": "10.fc2",
+      "wbits": 2,
+      "f_admmh": 90.05294799804688,
+      "f_best": 68.23963165283203,
+      "best_stage": "joint"
+     },
+     {
+      "key": "11.self_attn.k_proj",
+      "wbits": 2,
+      "f_admmh": 81.46568298339844,
+      "f_best": 39.28677749633789,
+      "best_stage": "joint"
+     },
+     {
+      "key": "11.self_attn.v_proj",
+      "wbits": 4,
+      "f_admmh": 0.12324576079845428,
+      "f_best": 0.06648752093315125,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "11.self_attn.q_proj",
+      "wbits": 2,
+      "f_admmh": 77.39747619628906,
+      "f_best": 62.283172607421875,
+      "best_stage": "joint"
+     },
+     {
+      "key": "11.self_attn.out_proj",
+      "wbits": 2,
+      "f_admmh": 21.67381477355957,
+      "f_best": 16.45450210571289,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "11.fc1",
+      "wbits": 3,
+      "f_admmh": 19.07396697998047,
+      "f_best": 17.427005767822266,
+      "best_stage": "joint_refit"
+     },
+     {
+      "key": "11.fc2",
+      "wbits": 2,
+      "f_admmh": 109.21392822265625,
+      "f_best": 58.7669792175293,
+      "best_stage": "joint"
+     }
+    ]
+   },
+   "n_accepted": 54,
+   "per_matrix": {
+    "0.self_attn.k_proj": {
+     "alpha": 13321.446954885854,
+     "step_rel": 0.01783844269812107,
+     "gain_cont_pred": -0.009565253021531958,
+     "delta_q": -0.009463978038790325,
+     "accepted": true,
+     "bits_old": 2.291958279079861,
+     "bits_new": 2.291958279079861
+    },
+    "0.self_attn.v_proj": {
+     "alpha": 353.63136782889967,
+     "step_rel": 0.02151111327111721,
+     "gain_cont_pred": -0.011876831914711007,
+     "delta_q": -0.011789826967287809,
+     "accepted": true,
+     "bits_old": 3.2932603624131946,
+     "bits_new": 3.2932603624131946
+    },
+    "0.self_attn.q_proj": {
+     "alpha": 4148.5369975345275,
+     "step_rel": 0.008135492913424969,
+     "gain_cont_pred": -0.005659587443592202,
+     "delta_q": -0.005694154157633117,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "0.self_attn.out_proj": {
+     "alpha": 25.602206470971815,
+     "step_rel": 0.09927359968423843,
+     "gain_cont_pred": -0.015945721623025492,
+     "delta_q": -0.01529380688831831,
+     "accepted": true,
+     "bits_old": 2.2968817816840277,
+     "bits_new": 2.296858045789931
+    },
+    "0.fc1": {
+     "alpha": 26.120701932284373,
+     "step_rel": 0.0019568833522498608,
+     "gain_cont_pred": -0.007237374046656339,
+     "delta_q": -0.006992690808450182,
+     "accepted": true,
+     "bits_old": 3.2489810519748263,
+     "bits_new": 3.2489810519748263
+    },
+    "0.fc2": {
+     "alpha": 13.26336335852011,
+     "step_rel": 0.018020687624812126,
+     "gain_cont_pred": -0.00843785890911177,
+     "delta_q": -0.008027121191844344,
+     "accepted": true,
+     "bits_old": 2.2438897026909723,
+     "bits_new": 2.243740505642361
+    },
+    "1.self_attn.k_proj": {
+     "alpha": 132666.51976759825,
+     "step_rel": 0.09582540392875671,
+     "gain_cont_pred": -0.008135298634447122,
+     "delta_q": -0.008067749697753849,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "1.self_attn.v_proj": {
+     "alpha": 2473.482646144727,
+     "step_rel": 0.10586383938789368,
+     "gain_cont_pred": -0.01520508249981116,
+     "delta_q": -0.015164321598907312,
+     "accepted": true,
+     "bits_old": 3.2932603624131946,
+     "bits_new": 3.291958279079861
+    },
+    "1.self_attn.q_proj": {
+     "alpha": 93820.91609036655,
+     "step_rel": 0.07278260588645935,
+     "gain_cont_pred": -0.005727679162012527,
+     "delta_q": -0.005539668175818709,
+     "accepted": true,
+     "bits_old": 2.2903951009114585,
+     "bits_new": 2.291958279079861
+    },
+    "1.self_attn.out_proj": {
+     "alpha": 40.923893169042486,
+     "step_rel": 0.11136502772569656,
+     "gain_cont_pred": -0.005003940181038569,
+     "delta_q": -0.004600906472963591,
+     "accepted": true,
+     "bits_old": 2.292446560329861,
+     "bits_new": 2.2925177680121527
+    },
+    "1.fc1": {
+     "alpha": 452.2418165513163,
+     "step_rel": 0.003933969885110855,
+     "gain_cont_pred": -0.002854940424189253,
+     "delta_q": -0.0020218125137034804,
+     "accepted": true,
+     "bits_old": 3.245068868001302,
+     "bits_new": 3.245051066080729
+    },
+    "1.fc2": {
+     "alpha": 54.75106229056395,
+     "step_rel": 0.064693883061409,
+     "gain_cont_pred": -0.009648725089955965,
+     "delta_q": -0.009134990997457256,
+     "accepted": true,
+     "bits_old": 2.2449137369791665,
+     "bits_new": 2.2449137369791665
+    },
+    "2.self_attn.k_proj": {
+     "alpha": 17135.465988567845,
+     "step_rel": 0.012245051562786102,
+     "gain_cont_pred": -0.0015059849005470622,
+     "delta_q": -0.0013942759251222014,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.2906561957465277
+    },
+    "2.self_attn.v_proj": {
+     "alpha": 152.5915674818834,
+     "step_rel": 0.012834782712161541,
+     "gain_cont_pred": -0.001344521966560862,
+     "delta_q": -0.0013138879482236614,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "2.self_attn.q_proj": {
+     "alpha": 50815.855569504856,
+     "step_rel": 0.022417865693569183,
+     "gain_cont_pred": -0.001984342440468334,
+     "delta_q": -0.0019185670195535447,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "2.self_attn.out_proj": {
+     "alpha": 129.0718076488534,
+     "step_rel": 0.11506862193346024,
+     "gain_cont_pred": -0.006015213847749301,
+     "delta_q": -0.005269331518017377,
+     "accepted": true,
+     "bits_old": 2.295840793185764,
+     "bits_new": 2.295840793185764
+    },
+    "2.fc1": {
+     "alpha": 243.5344686351021,
+     "step_rel": 0.002396941650658846,
+     "gain_cont_pred": -0.001525466371921363,
+     "delta_q": -0.0005369581582878405,
+     "accepted": true,
+     "bits_old": 3.247020297580295,
+     "bits_new": 3.24564700656467
+    },
+    "2.fc2": {
+     "alpha": 46.5722790617371,
+     "step_rel": 0.0481809638440609,
+     "gain_cont_pred": -0.004728927740057492,
+     "delta_q": -0.0036506941445016614,
+     "accepted": true,
+     "bits_old": 2.2452189127604165,
+     "bits_new": 2.2451850043402777
+    },
+    "3.self_attn.k_proj": {
+     "alpha": 40328.6833267559,
+     "step_rel": 0.027298102155327797,
+     "gain_cont_pred": -0.0017171642767430403,
+     "delta_q": -0.0016536907884680356,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.290632459852431
+    },
+    "3.self_attn.v_proj": {
+     "alpha": 274.410596752531,
+     "step_rel": 0.029520800337195396,
+     "gain_cont_pred": -0.0022353679771381146,
+     "delta_q": -0.0022260618776878496,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "3.self_attn.q_proj": {
+     "alpha": 35346.789958418645,
+     "step_rel": 0.014119574800133705,
+     "gain_cont_pred": -0.001293592695526006,
+     "delta_q": -0.0011265955642253782,
+     "accepted": true,
+     "bits_old": 3.290632459852431,
+     "bits_new": 3.291934543185764
+    },
+    "3.self_attn.out_proj": {
+     "alpha": 169.08547666866102,
+     "step_rel": 0.08227892220020294,
+     "gain_cont_pred": -0.003915282860850183,
+     "delta_q": -0.0034731087119628987,
+     "accepted": true,
+     "bits_old": 2.291934543185764,
+     "bits_new": 2.291958279079861
+    },
+    "3.fc1": {
+     "alpha": 1605.4053234340363,
+     "step_rel": 0.007975329644978046,
+     "gain_cont_pred": -0.0020433139876926674,
+     "delta_q": -0.0005602817060813928,
+     "accepted": true,
+     "bits_old": 2.2457597520616317,
+     "bits_new": 2.245783487955729
+    },
+    "3.fc2": {
+     "alpha": 56.60689425063659,
+     "step_rel": 0.0763743668794632,
+     "gain_cont_pred": -0.0031280401871811117,
+     "delta_q": -0.0025928009708877653,
+     "accepted": true,
+     "bits_old": 2.2449273003472223,
+     "bits_new": 2.2450697157118054
+    },
+    "4.self_attn.k_proj": {
+     "alpha": 49297.43473001275,
+     "step_rel": 0.020233023911714554,
+     "gain_cont_pred": -0.0011752033579449127,
+     "delta_q": -0.0010157326056893605,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "4.self_attn.v_proj": {
+     "alpha": 501.15188823891543,
+     "step_rel": 0.013585175387561321,
+     "gain_cont_pred": -0.0013647150639334597,
+     "delta_q": -0.0013535751337864592,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "4.self_attn.q_proj": {
+     "alpha": 38924.905989211016,
+     "step_rel": 0.009774100035429,
+     "gain_cont_pred": -0.0006621183582246789,
+     "delta_q": -0.00046508761928028736,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.2906561957465277
+    },
+    "4.self_attn.out_proj": {
+     "alpha": 103.24224236534643,
+     "step_rel": 0.030935846269130707,
+     "gain_cont_pred": -0.0015603419558318885,
+     "delta_q": -0.0008841671951813623,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.290632459852431
+    },
+    "4.fc1": {
+     "alpha": 1250.4259872189257,
+     "step_rel": 0.005139841698110104,
+     "gain_cont_pred": -0.0011948675756123554,
+     "delta_q": 0.0015312380564864725,
+     "accepted": false,
+     "bits_old": 2.2472991943359375,
+     "bits_new": 2.2459733751085067
+    },
+    "4.fc2": {
+     "alpha": 41.51216146553967,
+     "step_rel": 0.028769688680768013,
+     "gain_cont_pred": -0.0025173669491323743,
+     "delta_q": -0.0009177831428435942,
+     "accepted": true,
+     "bits_old": 2.245029025607639,
+     "bits_new": 2.244967990451389
+    },
+    "5.self_attn.k_proj": {
+     "alpha": 41315.44758322329,
+     "step_rel": 0.014438457787036896,
+     "gain_cont_pred": -0.0009384224875726445,
+     "delta_q": -0.0007051915648238113,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.291958279079861
+    },
+    "5.self_attn.v_proj": {
+     "alpha": 593.3145615261044,
+     "step_rel": 0.0240889023989439,
+     "gain_cont_pred": -0.0017649567156780208,
+     "delta_q": -0.0017221474518009927,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "5.self_attn.q_proj": {
+     "alpha": 125241.46991635962,
+     "step_rel": 0.02350400947034359,
+     "gain_cont_pred": -0.0012798915331216905,
+     "delta_q": -0.0006299092153009648,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "5.self_attn.out_proj": {
+     "alpha": 306.936452480697,
+     "step_rel": 0.05374615266919136,
+     "gain_cont_pred": -0.0025556952733623854,
+     "delta_q": -0.0017778823773066204,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "5.fc1": {
+     "alpha": 1901.0975177890261,
+     "step_rel": 0.008565893396735191,
+     "gain_cont_pred": -0.0019465450908594196,
+     "delta_q": 0.0013242390317221482,
+     "accepted": false,
+     "bits_old": 2.2437667846679688,
+     "bits_new": 2.243760850694444
+    },
+    "5.fc2": {
+     "alpha": 53.36996673094957,
+     "step_rel": 0.017845388501882553,
+     "gain_cont_pred": -0.0026241895100577715,
+     "delta_q": -0.0006023715638245145,
+     "accepted": true,
+     "bits_old": 2.245083279079861,
+     "bits_new": 2.2450968424479165
+    },
+    "6.self_attn.k_proj": {
+     "alpha": 92780.42644648382,
+     "step_rel": 0.025133607909083366,
+     "gain_cont_pred": -0.0011853060468580096,
+     "delta_q": -0.0010383679158015486,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "6.self_attn.v_proj": {
+     "alpha": 1168.1755679154533,
+     "step_rel": 0.022918039932847023,
+     "gain_cont_pred": -0.0019311878209630265,
+     "delta_q": -0.0019083965429066059,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "6.self_attn.q_proj": {
+     "alpha": 48308.38644433567,
+     "step_rel": 0.009473882615566254,
+     "gain_cont_pred": -0.0005357625267261735,
+     "delta_q": 0.0002089508949817779,
+     "accepted": false,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "6.self_attn.out_proj": {
+     "alpha": 208.90789555672168,
+     "step_rel": 0.03274630382657051,
+     "gain_cont_pred": -0.0019877530582624076,
+     "delta_q": -0.0010221701231785119,
+     "accepted": true,
+     "bits_old": 2.291958279079861,
+     "bits_new": 2.2906561957465277
+    },
+    "6.fc1": {
+     "alpha": 554.6217223178029,
+     "step_rel": 0.0023553981445729733,
+     "gain_cont_pred": -0.0006010751811355153,
+     "delta_q": 0.0011083064455306157,
+     "accepted": false,
+     "bits_old": 3.243772718641493,
+     "bits_new": 3.243772718641493
+    },
+    "6.fc2": {
+     "alpha": 89.79178835032316,
+     "step_rel": 0.018410589545965195,
+     "gain_cont_pred": -0.0020043535994442117,
+     "delta_q": 0.0002139407442882657,
+     "accepted": false,
+     "bits_old": 2.245083279079861,
+     "bits_new": 2.245076497395833
+    },
+    "7.self_attn.k_proj": {
+     "alpha": 19473.236870799632,
+     "step_rel": 0.005354051943868399,
+     "gain_cont_pred": -0.00034368237062067797,
+     "delta_q": 9.142205575093007e-06,
+     "accepted": false,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "7.self_attn.v_proj": {
+     "alpha": 1180.486435009298,
+     "step_rel": 0.01071091927587986,
+     "gain_cont_pred": -0.001091360360753276,
+     "delta_q": -0.001044136860097448,
+     "accepted": true,
+     "bits_old": 5.290656195746528,
+     "bits_new": 5.290656195746528
+    },
+    "7.self_attn.q_proj": {
+     "alpha": 31098.55236995052,
+     "step_rel": 0.0061312830075621605,
+     "gain_cont_pred": -0.0005234450105480722,
+     "delta_q": -0.00013647484108029553,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "7.self_attn.out_proj": {
+     "alpha": 411.138902139559,
+     "step_rel": 0.038020096719264984,
+     "gain_cont_pred": -0.0019280703347006511,
+     "delta_q": -0.0015721464733360335,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "7.fc1": {
+     "alpha": 745.6403786371063,
+     "step_rel": 0.0026016004849225283,
+     "gain_cont_pred": -0.0012766388689544514,
+     "delta_q": 0.00024211270889888206,
+     "accepted": false,
+     "bits_old": 3.2437667846679688,
+     "bits_new": 3.243772718641493
+    },
+    "7.fc2": {
+     "alpha": 61.424545935307684,
+     "step_rel": 0.010839398019015789,
+     "gain_cont_pred": -0.0018228910359529588,
+     "delta_q": 0.00039261395189290244,
+     "accepted": false,
+     "bits_old": 2.245700412326389,
+     "bits_new": 2.2457071940104165
+    },
+    "8.self_attn.k_proj": {
+     "alpha": 13510.20967188046,
+     "step_rel": 0.004896205849945545,
+     "gain_cont_pred": -0.0007986793368213739,
+     "delta_q": -0.00034382438025204465,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "8.self_attn.v_proj": {
+     "alpha": 1059.1518759428677,
+     "step_rel": 0.007411746308207512,
+     "gain_cont_pred": -0.0007400849271331714,
+     "delta_q": -0.0006773059964568043,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.290656195746528
+    },
+    "8.self_attn.q_proj": {
+     "alpha": 182081.68005205385,
+     "step_rel": 0.024382997304201126,
+     "gain_cont_pred": -0.0014070395536564461,
+     "delta_q": -0.0011878716371332605,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "8.self_attn.out_proj": {
+     "alpha": 273.9450185157378,
+     "step_rel": 0.01635516993701458,
+     "gain_cont_pred": -0.0009027947191737781,
+     "delta_q": 0.00046736080063662183,
+     "accepted": false,
+     "bits_old": 2.2932603624131946,
+     "bits_new": 2.2932603624131946
+    },
+    "8.fc1": {
+     "alpha": 1331.6403031207878,
+     "step_rel": 0.0031012871768325567,
+     "gain_cont_pred": -0.0005494007071275551,
+     "delta_q": 0.0032942938851192594,
+     "accepted": false,
+     "bits_old": 2.243772718641493,
+     "bits_new": 2.243772718641493
+    },
+    "8.fc2": {
+     "alpha": 209.83657402334742,
+     "step_rel": 0.021279549226164818,
+     "gain_cont_pred": -0.0021377808975452392,
+     "delta_q": -3.0131816553572815e-05,
+     "accepted": true,
+     "bits_old": 2.2453681098090277,
+     "bits_new": 2.2457411024305554
+    },
+    "9.self_attn.k_proj": {
+     "alpha": 10660.91503269764,
+     "step_rel": 0.003851876361295581,
+     "gain_cont_pred": -0.0008158707275871805,
+     "delta_q": -0.0004416690765841243,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "9.self_attn.v_proj": {
+     "alpha": 1198.4880864654997,
+     "step_rel": 0.007345437537878752,
+     "gain_cont_pred": -0.0007426687440837292,
+     "delta_q": -0.0005695874788216315,
+     "accepted": true,
+     "bits_old": 4.291958279079861,
+     "bits_new": 4.291958279079861
+    },
+    "9.self_attn.q_proj": {
+     "alpha": 86191.17834305594,
+     "step_rel": 0.012470990419387817,
+     "gain_cont_pred": -0.0008267731767168006,
+     "delta_q": -0.0004619038542538571,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "9.self_attn.out_proj": {
+     "alpha": 674.8738804606747,
+     "step_rel": 0.0227653831243515,
+     "gain_cont_pred": -0.0012924522026955395,
+     "delta_q": -0.0008987580270816883,
+     "accepted": true,
+     "bits_old": 3.2932603624131946,
+     "bits_new": 3.2932603624131946
+    },
+    "9.fc1": {
+     "alpha": 10691.370610440306,
+     "step_rel": 0.015285616740584373,
+     "gain_cont_pred": -0.0028134016197703666,
+     "delta_q": 0.00021740574932967624,
+     "accepted": false,
+     "bits_old": 2.243772718641493,
+     "bits_new": 2.243772718641493
+    },
+    "9.fc2": {
+     "alpha": 362.8436496545256,
+     "step_rel": 0.023228511214256287,
+     "gain_cont_pred": -0.0027056821949073377,
+     "delta_q": -0.0007472749760684868,
+     "accepted": true,
+     "bits_old": 2.246127658420139,
+     "bits_new": 2.2461344401041665
+    },
+    "10.self_attn.k_proj": {
+     "alpha": 59500.27579404533,
+     "step_rel": 0.01355426013469696,
+     "gain_cont_pred": -0.0007737405926274318,
+     "delta_q": -0.0005859461816726252,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "10.self_attn.v_proj": {
+     "alpha": 6575.391766620785,
+     "step_rel": 0.041245874017477036,
+     "gain_cont_pred": -0.002529534028819827,
+     "delta_q": -0.0025239182674946883,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "10.self_attn.q_proj": {
+     "alpha": 99518.06868214716,
+     "step_rel": 0.015942685306072235,
+     "gain_cont_pred": -0.0009410229017722279,
+     "delta_q": -0.0001993504799126337,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "10.self_attn.out_proj": {
+     "alpha": 795.5702396423817,
+     "step_rel": 0.02090396173298359,
+     "gain_cont_pred": -0.0009560048912611643,
+     "delta_q": 0.00010816223220899701,
+     "accepted": false,
+     "bits_old": 2.2945624457465277,
+     "bits_new": 2.2945624457465277
+    },
+    "10.fc1": {
+     "alpha": 4046.2550260402672,
+     "step_rel": 0.005227568559348583,
+     "gain_cont_pred": -0.0009973617869675471,
+     "delta_q": 0.0030396308090227344,
+     "accepted": false,
+     "bits_old": 2.243772718641493,
+     "bits_new": 2.243772718641493
+    },
+    "10.fc2": {
+     "alpha": 298.85686641177597,
+     "step_rel": 0.011791685596108437,
+     "gain_cont_pred": -0.0012736551467245943,
+     "delta_q": 0.0011603467961928497,
+     "accepted": false,
+     "bits_old": 2.2460869683159723,
+     "bits_new": 2.2461344401041665
+    },
+    "11.self_attn.k_proj": {
+     "alpha": 9068.98652039847,
+     "step_rel": 0.0029188492335379124,
+     "gain_cont_pred": -0.0001895844595769808,
+     "delta_q": 0.0007133498144564024,
+     "accepted": false,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "11.self_attn.v_proj": {
+     "alpha": 827.5324237420408,
+     "step_rel": 0.003481868887320161,
+     "gain_cont_pred": -0.0004065369931078798,
+     "delta_q": -0.00026010772126028314,
+     "accepted": true,
+     "bits_old": 4.290656195746528,
+     "bits_new": 4.291958279079861
+    },
+    "11.self_attn.q_proj": {
+     "alpha": 112306.86868443928,
+     "step_rel": 0.015157907269895077,
+     "gain_cont_pred": -0.0004972138222553782,
+     "delta_q": 0.00014459112571785226,
+     "accepted": false,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "11.self_attn.out_proj": {
+     "alpha": 1781.5289739570696,
+     "step_rel": 0.022585678845643997,
+     "gain_cont_pred": -0.0009774541443172767,
+     "delta_q": 0.00016903361150374016,
+     "accepted": false,
+     "bits_old": 2.2971666124131946,
+     "bits_new": 2.2971666124131946
+    },
+    "11.fc1": {
+     "alpha": 3399.7479522882636,
+     "step_rel": 0.004428108222782612,
+     "gain_cont_pred": -0.0010236730284315107,
+     "delta_q": 0.0009434800886083394,
+     "accepted": false,
+     "bits_old": 3.2437667846679688,
+     "bits_new": 3.243760850694444
+    },
+    "11.fc2": {
+     "alpha": 1267.2931532496182,
+     "step_rel": 0.036346327513456345,
+     "gain_cont_pred": -0.0029635636234714244,
+     "delta_q": -0.001054908517592897,
+     "accepted": true,
+     "bits_old": 2.2456732855902777,
+     "bits_new": 2.245273166232639
+    }
+   },
+   "seconds": 11395.965222597122
+  },
+  "ref": {
+   "git": {
+    "commit": "21964f8",
+    "dirty": false
+   },
+   "git_state": {
+    "commit": "21964f8",
+    "dirty": false
+   },
+   "control_a0": {
+    "0.self_attn.k_proj": 0.0,
+    "5.fc2": 0.0,
+    "11.fc2": 0.0
+   },
+   "kl_val": 0.2211894104257226,
+   "kl_val_B": 0.21128982678055763,
+   "kl_val_B_rel": -0.04475613740328377,
+   "bits": 2.7606757364155334,
+   "bits_avg_base": 2.7606757364155334,
+   "bits_avg_B": 2.760734581652983,
+   "f_base": {
+    "fit": 0.22168089946111044,
+    "held": 0.2252817302942276
+   },
+   "f_B": {
+    "fit": 0.05467789278676113,
+    "held": 0.18065141513943672
+   },
+   "per_matrix_f": {},
+   "n_accepted": 56,
+   "per_matrix": {
+    "0.self_attn.k_proj": {
+     "alpha": 15195.457748382327,
+     "step_rel": 0.01639171503484249,
+     "gain_cont_pred": -0.005501166293931704,
+     "delta_q": -0.005663158566070099,
+     "accepted": true,
+     "bits_old": 2.291958279079861,
+     "bits_new": 2.291958279079861
+    },
+    "0.self_attn.v_proj": {
+     "alpha": 522.5320097928021,
+     "step_rel": 0.0291873961687088,
+     "gain_cont_pred": -0.014999782944993675,
+     "delta_q": -0.015498039254453033,
+     "accepted": true,
+     "bits_old": 3.2932603624131946,
+     "bits_new": 3.2932366265190973
+    },
+    "0.self_attn.q_proj": {
+     "alpha": 4172.670180222287,
+     "step_rel": 0.008162282407283783,
+     "gain_cont_pred": -0.00578380699492041,
+     "delta_q": -0.005800995656803328,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "0.self_attn.out_proj": {
+     "alpha": 49.72562271701562,
+     "step_rel": 0.18109887838363647,
+     "gain_cont_pred": -0.025446347020578255,
+     "delta_q": -0.02492833323776722,
+     "accepted": true,
+     "bits_old": 2.2968343098958335,
+     "bits_new": 2.296810574001736
+    },
+    "0.fc1": {
+     "alpha": 23.57786594361372,
+     "step_rel": 0.0018206064123660326,
+     "gain_cont_pred": -0.0062964096516049395,
+     "delta_q": -0.005717395445875202,
+     "accepted": true,
+     "bits_old": 3.248975118001302,
+     "bits_new": 3.248975118001302
+    },
+    "0.fc2": {
+     "alpha": 17.25034997335243,
+     "step_rel": 0.023207129910588264,
+     "gain_cont_pred": -0.010785215886647556,
+     "delta_q": -0.010027365759015083,
+     "accepted": true,
+     "bits_old": 2.2440117730034723,
+     "bits_new": 2.244052463107639
+    },
+    "1.self_attn.k_proj": {
+     "alpha": 125883.0731746177,
+     "step_rel": 0.08438268303871155,
+     "gain_cont_pred": -0.006179408303311383,
+     "delta_q": -0.006283221744524781,
+     "accepted": true,
+     "bits_old": 2.291958279079861,
+     "bits_new": 2.291958279079861
+    },
+    "1.self_attn.v_proj": {
+     "alpha": 1694.4813714147324,
+     "step_rel": 0.07058063894510269,
+     "gain_cont_pred": -0.008644348770791748,
+     "delta_q": -0.00841644136623169,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "1.self_attn.q_proj": {
+     "alpha": 53065.06340511317,
+     "step_rel": 0.052911996841430664,
+     "gain_cont_pred": -0.0049611271135798374,
+     "delta_q": -0.004701685410206362,
+     "accepted": true,
+     "bits_old": 2.2918633355034723,
+     "bits_new": 2.2905375162760415
+    },
+    "1.self_attn.out_proj": {
+     "alpha": 104.52085290547225,
+     "step_rel": 0.26200070977211,
+     "gain_cont_pred": -0.011762164757830687,
+     "delta_q": -0.011222138884477317,
+     "accepted": true,
+     "bits_old": 2.2926127115885415,
+     "bits_new": 2.291334364149306
+    },
+    "1.fc1": {
+     "alpha": 427.56542372080435,
+     "step_rel": 0.0047991531901061535,
+     "gain_cont_pred": -0.004314129676611059,
+     "delta_q": -0.003139618861799439,
+     "accepted": true,
+     "bits_old": 3.245045132107205,
+     "bits_new": 3.245068868001302
+    },
+    "1.fc2": {
+     "alpha": 21.74188171290001,
+     "step_rel": 0.027345428243279457,
+     "gain_cont_pred": -0.0045223917732799416,
+     "delta_q": -0.002280183737942328,
+     "accepted": true,
+     "bits_old": 2.245042588975694,
+     "bits_new": 2.244859483506944
+    },
+    "2.self_attn.k_proj": {
+     "alpha": 8929.751396280359,
+     "step_rel": 0.008813929744064808,
+     "gain_cont_pred": -0.001266535762988412,
+     "delta_q": -0.0011060206100713306,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "2.self_attn.v_proj": {
+     "alpha": 81.74561704198287,
+     "step_rel": 0.008685624226927757,
+     "gain_cont_pred": -0.001039939883703708,
+     "delta_q": -0.0010361008753534406,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "2.self_attn.q_proj": {
+     "alpha": 51059.80744586412,
+     "step_rel": 0.025783667340874672,
+     "gain_cont_pred": -0.002288291225946092,
+     "delta_q": -0.002231385098032964,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.2906561957465277
+    },
+    "2.self_attn.out_proj": {
+     "alpha": 23.37853356311363,
+     "step_rel": 0.03148535266518593,
+     "gain_cont_pred": -0.00191508711114187,
+     "delta_q": -0.0010964265966322273,
+     "accepted": true,
+     "bits_old": 2.295864529079861,
+     "bits_new": 2.295864529079861
+    },
+    "2.fc1": {
+     "alpha": 194.86894197596365,
+     "step_rel": 0.0017161648720502853,
+     "gain_cont_pred": -0.000961272932095427,
+     "delta_q": 0.00016774160515827438,
+     "accepted": false,
+     "bits_old": 3.2457716200086804,
+     "bits_new": 3.2458487616644964
+    },
+    "2.fc2": {
+     "alpha": 24.68671979936021,
+     "step_rel": 0.04451080039143562,
+     "gain_cont_pred": -0.003956816330017542,
+     "delta_q": -0.0027175332264353833,
+     "accepted": true,
+     "bits_old": 2.2452799479166665,
+     "bits_new": 2.245212131076389
+    },
+    "3.self_attn.k_proj": {
+     "alpha": 59263.16266860085,
+     "step_rel": 0.03894147649407387,
+     "gain_cont_pred": -0.0024169097200798357,
+     "delta_q": -0.002409136553372567,
+     "accepted": true,
+     "bits_old": 3.2918870713975696,
+     "bits_new": 3.291958279079861
+    },
+    "3.self_attn.v_proj": {
+     "alpha": 121.3835448368396,
+     "step_rel": 0.019260965287685394,
+     "gain_cont_pred": -0.0019840958158654606,
+     "delta_q": -0.001957284514598238,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.293260362413194
+    },
+    "3.self_attn.q_proj": {
+     "alpha": 108256.24717068256,
+     "step_rel": 0.03915499150753021,
+     "gain_cont_pred": -0.0026985754923478373,
+     "delta_q": -0.002565799431370882,
+     "accepted": true,
+     "bits_old": 3.290632459852431,
+     "bits_new": 3.291958279079861
+    },
+    "3.self_attn.out_proj": {
+     "alpha": 135.09837132970088,
+     "step_rel": 0.0880330353975296,
+     "gain_cont_pred": -0.005647890193294663,
+     "delta_q": -0.004735921538667753,
+     "accepted": true,
+     "bits_old": 2.291934543185764,
+     "bits_new": 2.291958279079861
+    },
+    "3.fc1": {
+     "alpha": 1362.7688686986955,
+     "step_rel": 0.008156566880643368,
+     "gain_cont_pred": -0.002214573458822805,
+     "delta_q": 0.0002742694438590358,
+     "accepted": false,
+     "bits_old": 2.2456944783528643,
+     "bits_new": 2.2457300821940103
+    },
+    "3.fc2": {
+     "alpha": 24.74821456360385,
+     "step_rel": 0.05715510994195938,
+     "gain_cont_pred": -0.00360676303074906,
+     "delta_q": -0.002448858072360357,
+     "accepted": true,
+     "bits_old": 2.245090060763889,
+     "bits_new": 2.244649251302083
+    },
+    "4.self_attn.k_proj": {
+     "alpha": 71723.08492697284,
+     "step_rel": 0.03418741002678871,
+     "gain_cont_pred": -0.002322618850594941,
+     "delta_q": -0.0022104627472193292,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.291958279079861
+    },
+    "4.self_attn.v_proj": {
+     "alpha": 371.73341287446556,
+     "step_rel": 0.011686785146594048,
+     "gain_cont_pred": -0.0014987527836543247,
+     "delta_q": -0.0015201416220709991,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "4.self_attn.q_proj": {
+     "alpha": 82230.86794022306,
+     "step_rel": 0.021802255883812904,
+     "gain_cont_pred": -0.0015888387626877398,
+     "delta_q": -0.0014464682899415493,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "4.self_attn.out_proj": {
+     "alpha": 164.38131291733842,
+     "step_rel": 0.06115007400512695,
+     "gain_cont_pred": -0.0037943627051678,
+     "delta_q": -0.002820847206749022,
+     "accepted": true,
+     "bits_old": 2.290632459852431,
+     "bits_new": 2.291958279079861
+    },
+    "4.fc1": {
+     "alpha": 1276.8202923591405,
+     "step_rel": 0.006466420833021402,
+     "gain_cont_pred": -0.002391266510610935,
+     "delta_q": 0.0016056844033300877,
+     "accepted": false,
+     "bits_old": 2.2472813924153643,
+     "bits_new": 2.245997111002604
+    },
+    "4.fc2": {
+     "alpha": 21.966144211448494,
+     "step_rel": 0.02585538662970066,
+     "gain_cont_pred": -0.002602868705478361,
+     "delta_q": 0.00025463242006177705,
+     "accepted": false,
+     "bits_old": 2.2452392578125,
+     "bits_new": 2.244656032986111
+    },
+    "5.self_attn.k_proj": {
+     "alpha": 32135.90747018635,
+     "step_rel": 0.01674726791679859,
+     "gain_cont_pred": -0.001770395817161703,
+     "delta_q": -0.0015535036194099423,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "5.self_attn.v_proj": {
+     "alpha": 913.2212006129822,
+     "step_rel": 0.040768932551145554,
+     "gain_cont_pred": -0.0032926226059444876,
+     "delta_q": -0.0032620756295121587,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "5.self_attn.q_proj": {
+     "alpha": 98117.16647099721,
+     "step_rel": 0.023310603573918343,
+     "gain_cont_pred": -0.0017034190014900863,
+     "delta_q": -0.0011460454794966306,
+     "accepted": true,
+     "bits_old": 2.291958279079861,
+     "bits_new": 2.291958279079861
+    },
+    "5.self_attn.out_proj": {
+     "alpha": 252.275727856699,
+     "step_rel": 0.055429790169000626,
+     "gain_cont_pred": -0.003477094814458435,
+     "delta_q": -0.0025641622487455606,
+     "accepted": true,
+     "bits_old": 2.291958279079861,
+     "bits_new": 2.291958279079861
+    },
+    "5.fc1": {
+     "alpha": 1422.9349814197624,
+     "step_rel": 0.007362246513366699,
+     "gain_cont_pred": -0.0022295103450319857,
+     "delta_q": 0.002583613289364924,
+     "accepted": false,
+     "bits_old": 2.2437667846679688,
+     "bits_new": 2.2437667846679688
+    },
+    "5.fc2": {
+     "alpha": 52.32446500882839,
+     "step_rel": 0.019984573125839233,
+     "gain_cont_pred": -0.0030915703602053435,
+     "delta_q": 0.00045931036584079266,
+     "accepted": false,
+     "bits_old": 2.24505615234375,
+     "bits_new": 2.2451171875
+    },
+    "6.self_attn.k_proj": {
+     "alpha": 69502.30656329342,
+     "step_rel": 0.025771813467144966,
+     "gain_cont_pred": -0.0018193309836560412,
+     "delta_q": -0.0015552944096270949,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "6.self_attn.v_proj": {
+     "alpha": 1193.461640981513,
+     "step_rel": 0.02591756358742714,
+     "gain_cont_pred": -0.0023340098019069993,
+     "delta_q": -0.0022796542616561055,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "6.self_attn.q_proj": {
+     "alpha": 53492.0569940611,
+     "step_rel": 0.011897859163582325,
+     "gain_cont_pred": -0.0008245217938050156,
+     "delta_q": 0.00010131072485819459,
+     "accepted": false,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "6.self_attn.out_proj": {
+     "alpha": 100.94218354536791,
+     "step_rel": 0.024092407897114754,
+     "gain_cont_pred": -0.0017509104338934063,
+     "delta_q": -0.000350550787212948,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "6.fc1": {
+     "alpha": 667.4582129975323,
+     "step_rel": 0.0034838919527828693,
+     "gain_cont_pred": -0.0009368485655468993,
+     "delta_q": 0.0004461503413040191,
+     "accepted": false,
+     "bits_old": 3.243772718641493,
+     "bits_new": 3.243772718641493
+    },
+    "6.fc2": {
+     "alpha": 107.25206801026107,
+     "step_rel": 0.028091486543416977,
+     "gain_cont_pred": -0.0036658095957052728,
+     "delta_q": -0.0009478670544922352,
+     "accepted": true,
+     "bits_old": 2.245083279079861,
+     "bits_new": 2.2451104058159723
+    },
+    "7.self_attn.k_proj": {
+     "alpha": 19263.690043134495,
+     "step_rel": 0.009691005572676659,
+     "gain_cont_pred": -0.0011937811538059876,
+     "delta_q": -0.00018489660578779876,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.291958279079861
+    },
+    "7.self_attn.v_proj": {
+     "alpha": 1078.2701285839348,
+     "step_rel": 0.013279593549668789,
+     "gain_cont_pred": -0.001774517001781297,
+     "delta_q": -0.0016787297451325383,
+     "accepted": true,
+     "bits_old": 5.290656195746528,
+     "bits_new": 5.291958279079861
+    },
+    "7.self_attn.q_proj": {
+     "alpha": 27042.32194628298,
+     "step_rel": 0.007974930107593536,
+     "gain_cont_pred": -0.0008634494880504991,
+     "delta_q": -0.00034160169404155266,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.291958279079861
+    },
+    "7.self_attn.out_proj": {
+     "alpha": 221.86526113783822,
+     "step_rel": 0.031154999509453773,
+     "gain_cont_pred": -0.0020412817308032476,
+     "delta_q": -0.0016733625040311988,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "7.fc1": {
+     "alpha": 921.0580276333131,
+     "step_rel": 0.0033427763264626265,
+     "gain_cont_pred": -0.0015980023688058776,
+     "delta_q": 0.0002658517429760347,
+     "accepted": false,
+     "bits_old": 3.243772718641493,
+     "bits_new": 3.243772718641493
+    },
+    "7.fc2": {
+     "alpha": 75.69421945196846,
+     "step_rel": 0.01547922845929861,
+     "gain_cont_pred": -0.002750379456929387,
+     "delta_q": 0.0005963994966199001,
+     "accepted": false,
+     "bits_old": 2.2456732855902777,
+     "bits_new": 2.2457275390625
+    },
+    "8.self_attn.k_proj": {
+     "alpha": 16535.875621874722,
+     "step_rel": 0.005706667434424162,
+     "gain_cont_pred": -0.0007905924995427858,
+     "delta_q": -0.00010629303384727488,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "8.self_attn.v_proj": {
+     "alpha": 986.4546225303349,
+     "step_rel": 0.00887592975050211,
+     "gain_cont_pred": -0.001068042391760232,
+     "delta_q": -0.0009896511013115135,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.290656195746528
+    },
+    "8.self_attn.q_proj": {
+     "alpha": 141926.87192791974,
+     "step_rel": 0.024409247562289238,
+     "gain_cont_pred": -0.001881567681003225,
+     "delta_q": -0.001555451153156658,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "8.self_attn.out_proj": {
+     "alpha": 239.88499220481236,
+     "step_rel": 0.01872968301177025,
+     "gain_cont_pred": -0.0012665484924761882,
+     "delta_q": 0.0005210122811452796,
+     "accepted": false,
+     "bits_old": 2.2932603624131946,
+     "bits_new": 2.2932603624131946
+    },
+    "8.fc1": {
+     "alpha": 808.4620259743633,
+     "step_rel": 0.0022941376082599163,
+     "gain_cont_pred": -0.0005442580059752682,
+     "delta_q": 0.004822889595137288,
+     "accepted": false,
+     "bits_old": 2.243772718641493,
+     "bits_new": 2.243772718641493
+    },
+    "8.fc2": {
+     "alpha": 227.67440611560505,
+     "step_rel": 0.025324499234557152,
+     "gain_cont_pred": -0.003467048861428164,
+     "delta_q": -0.0006918585083136956,
+     "accepted": true,
+     "bits_old": 2.24566650390625,
+     "bits_new": 2.245388454861111
+    },
+    "9.self_attn.k_proj": {
+     "alpha": 8839.45001781325,
+     "step_rel": 0.004089482128620148,
+     "gain_cont_pred": -0.0011603992517041568,
+     "delta_q": -0.0005754152225563303,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.2906561957465277
+    },
+    "9.self_attn.v_proj": {
+     "alpha": 804.388790815399,
+     "step_rel": 0.006363926455378532,
+     "gain_cont_pred": -0.0008449972189297567,
+     "delta_q": -0.0007593193270925743,
+     "accepted": true,
+     "bits_old": 4.291958279079861,
+     "bits_new": 4.290656195746528
+    },
+    "9.self_attn.q_proj": {
+     "alpha": 86710.81950324708,
+     "step_rel": 0.014933624304831028,
+     "gain_cont_pred": -0.001217245642113984,
+     "delta_q": -0.0009290601786536475,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "9.self_attn.out_proj": {
+     "alpha": 711.7064391196955,
+     "step_rel": 0.0315885953605175,
+     "gain_cont_pred": -0.0021159956738733116,
+     "delta_q": -0.0016515403985977173,
+     "accepted": true,
+     "bits_old": 3.291958279079861,
+     "bits_new": 3.291958279079861
+    },
+    "9.fc1": {
+     "alpha": 9352.214403605496,
+     "step_rel": 0.01589619182050228,
+     "gain_cont_pred": -0.003848283712638148,
+     "delta_q": -6.954236111293237e-05,
+     "accepted": true,
+     "bits_old": 2.2437667846679688,
+     "bits_new": 2.243772718641493
+    },
+    "9.fc2": {
+     "alpha": 269.15998194448895,
+     "step_rel": 0.024018727242946625,
+     "gain_cont_pred": -0.0037374475310522934,
+     "delta_q": -0.0010285963265535731,
+     "accepted": true,
+     "bits_old": 2.24609375,
+     "bits_new": 2.2461480034722223
+    },
+    "10.self_attn.k_proj": {
+     "alpha": 59304.69378984449,
+     "step_rel": 0.014774807728827,
+     "gain_cont_pred": -0.0012027247482586088,
+     "delta_q": -0.0009499140384529406,
+     "accepted": true,
+     "bits_old": 3.2906561957465277,
+     "bits_new": 3.2906561957465277
+    },
+    "10.self_attn.v_proj": {
+     "alpha": 6017.439702282357,
+     "step_rel": 0.04726134613156319,
+     "gain_cont_pred": -0.0036838846223394978,
+     "delta_q": -0.003709918208187446,
+     "accepted": true,
+     "bits_old": 5.291958279079861,
+     "bits_new": 5.291958279079861
+    },
+    "10.self_attn.q_proj": {
+     "alpha": 111863.0960140975,
+     "step_rel": 0.01908302493393421,
+     "gain_cont_pred": -0.0011352011249752293,
+     "delta_q": -0.00030865109874866903,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "10.self_attn.out_proj": {
+     "alpha": 518.0875427222294,
+     "step_rel": 0.020919576287269592,
+     "gain_cont_pred": -0.001240256981137013,
+     "delta_q": 0.0001380427177840223,
+     "accepted": false,
+     "bits_old": 2.2945624457465277,
+     "bits_new": 2.2945624457465277
+    },
+    "10.fc1": {
+     "alpha": 1772.2926601423053,
+     "step_rel": 0.00289731053635478,
+     "gain_cont_pred": -0.000580772205178412,
+     "delta_q": 0.0039224129674645765,
+     "accepted": false,
+     "bits_old": 2.243772718641493,
+     "bits_new": 2.243772718641493
+    },
+    "10.fc2": {
+     "alpha": 500.4835703828929,
+     "step_rel": 0.0239669568836689,
+     "gain_cont_pred": -0.003112540002564917,
+     "delta_q": -6.3336143891016645e-06,
+     "accepted": true,
+     "bits_old": 2.246120876736111,
+     "bits_new": 2.2460869683159723
+    },
+    "11.self_attn.k_proj": {
+     "alpha": 9682.846032460158,
+     "step_rel": 0.00445417407900095,
+     "gain_cont_pred": -0.0005616638406646899,
+     "delta_q": 0.0010549185802422774,
+     "accepted": false,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.2906561957465277
+    },
+    "11.self_attn.v_proj": {
+     "alpha": 384.84349369530554,
+     "step_rel": 0.002599552972242236,
+     "gain_cont_pred": -0.0005202701920979919,
+     "delta_q": -0.00033436542192551616,
+     "accepted": true,
+     "bits_old": 4.291958279079861,
+     "bits_new": 4.291958279079861
+    },
+    "11.self_attn.q_proj": {
+     "alpha": 134484.90519081056,
+     "step_rel": 0.022861192002892494,
+     "gain_cont_pred": -0.0011467130375460387,
+     "delta_q": -0.00021327650756575167,
+     "accepted": true,
+     "bits_old": 2.2906561957465277,
+     "bits_new": 2.291958279079861
+    },
+    "11.self_attn.out_proj": {
+     "alpha": 1363.4631390691388,
+     "step_rel": 0.02296556904911995,
+     "gain_cont_pred": -0.0012723233502713604,
+     "delta_q": 0.0003391529996103297,
+     "accepted": false,
+     "bits_old": 2.2971666124131946,
+     "bits_new": 2.2971666124131946
+    },
+    "11.fc1": {
+     "alpha": 5203.549085273765,
+     "step_rel": 0.007928010076284409,
+     "gain_cont_pred": -0.002174843413387155,
+     "delta_q": -0.0002370908623561263,
+     "accepted": true,
+     "bits_old": 3.242440965440538,
+     "bits_new": 3.2437667846679688
+    },
+    "11.fc2": {
+     "alpha": 1393.1029644968926,
+     "step_rel": 0.04454420506954193,
+     "gain_cont_pred": -0.005301074202755947,
+     "delta_q": -0.001368047126258413,
+     "accepted": true,
+     "bits_old": 2.2449408637152777,
+     "bits_new": 2.24591064453125
+    }
+   },
+   "seconds": 22415.04915547371
+  }
+ },
+ "summary": {
+  "bestB_vs_best": -0.148356216142979,
+  "refB_vs_ref": -0.04475613740328377,
+  "bestB_vs_refB": -0.2471962623083973,
+  "best_vs_ref": -0.1556197980886097
+ }
+}

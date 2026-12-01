@@ -1,0 +1,86 @@
+{
+ "git": {
+  "commit": "665c3c7",
+  "dirty": true
+ },
+ "n_cal": 16,
+ "samples_per_token": 8,
+ "gn_cal": {
+  "actual": 0.24143788230328428,
+  "hybrid": 0.24900319790612352,
+  "select": 0.21806082254107223,
+  "control": 0.24612889740257765
+ },
+ "kl_val": {
+  "actual": 0.24838453717529774,
+  "hybrid": 0.25554565992206335,
+  "select": 0.23411528300493956,
+  "control": 0.24740602541714907
+ },
+ "kl_val_vs_actual": {
+  "actual": 0.0,
+  "hybrid": 0.02883079127309629,
+  "select": -0.05744823865701287,
+  "control": -0.003939503518522458
+ },
+ "search": {
+  "from_actual": 0.21806082254107223,
+  "from_hybrid": 0.21807696140369692
+ },
+ "n_hybrid": {
+  "actual": 0,
+  "hybrid": 72,
+  "select": 29,
+  "control": 53
+ },
+ "select_hybrid_by_bits": {
+  "2": {
+   "n": 36,
+   "hybrid": 16
+  },
+  "3": {
+   "n": 26,
+   "hybrid": 10
+  },
+  "5": {
+   "n": 8,
+   "hybrid": 3
+  },
+  "4": {
+   "n": 2,
+   "hybrid": 0
+  }
+ },
+ "select_hybrid_keys": [
+  "0|self_attn.k_proj",
+  "0|self_attn.q_proj",
+  "0|fc1",
+  "1|self_attn.k_proj",
+  "1|self_attn.out_proj",
+  "2|self_attn.q_proj",
+  "2|self_attn.out_proj",
+  "2|fc2",
+  "3|self_attn.q_proj",
+  "4|self_attn.k_proj",
+  "4|self_attn.v_proj",
+  "4|self_attn.q_proj",
+  "4|fc1",
+  "5|self_attn.v_proj",
+  "5|fc1",
+  "6|self_attn.q_proj",
+  "6|self_attn.out_proj",
+  "6|fc1",
+  "7|self_attn.out_proj",
+  "7|fc2",
+  "8|self_attn.q_proj",
+  "8|self_attn.out_proj",
+  "9|fc1",
+  "10|self_attn.v_proj",
+  "10|self_attn.q_proj",
+  "10|fc1",
+  "11|self_attn.q_proj",
+  "11|self_attn.out_proj",
+  "11|fc1"
+ ],
+ "seconds": 4017.5833938121796
+}
