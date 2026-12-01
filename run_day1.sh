@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Referencias FP16, ruido de corrida del tubo y r=8 contra r=16 en validación. Retoma solo.
+# Día 1 (antes de la entrega): referencias FP16, ruido del tubo y r8 contra r16 en validación. Retoma solo.
 cd "$(dirname "$0")"
 PY=${PYTHON:-python}
 $PY -u test_shift.py --seed 42 --only fp16

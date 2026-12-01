@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Orquestador Unificado de Barridos de Pareto:
+Orquestador Unificado de Barridos de Pareto (Exp 43):
 Fuente de verdad única para todas las familias evaluadas en la tesis:
 - gptq, gptq_g64, triad_quant_only, awq
 - oats_fp16, basil_fp16
@@ -113,7 +113,7 @@ def entry_matches_config(entry: Dict[str, Any], target_cfg: Dict[str, Any]) -> b
         return False
     if "config" in entry and isinstance(entry["config"], dict):
         return configs_match(entry["config"], target_cfg)
-    
+
     # Comparación semántica sobre campos sueltos de entradas existentes
     if target_cfg.get("iterations", 30) != 30:
         return False   # las entradas viejas se calcularon con 30

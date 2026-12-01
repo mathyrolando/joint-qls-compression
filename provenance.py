@@ -27,3 +27,21 @@ def git_info() -> dict:
 
 
 GIT = git_info()
+
+
+# Archivos que determinan el resultado de una compresión. El punto de control de pipeline.run_compression_mode se
+# valida contra el contenido de estos archivos y no contra el commit: commitear notas, documentos u otros scripts
+# no invalida una corrida frenada.
+CORE_FILES = ["pipeline.py", "tube.py", "engine.py", "alternate.py", "srr.py", "determinism.py", "token_weights.py",
+              "common/data_loader.py"]
+
+
+def code_hash() -> str:
+    """sha256 (16 hex) del contenido de CORE_FILES y de vendor/gptq/**/*.py."""
+    import hashlib
+    h = hashlib.sha256()
+    files = [LAB_DIR / f for f in CORE_FILES] + sorted((LAB_DIR / "vendor" / "gptq").rglob("*.py"))
+    for f in files:
+        h.update(str(f.relative_to(LAB_DIR)).encode())
+        h.update(f.read_bytes())
+    return h.hexdigest()[:16]

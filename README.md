@@ -2,24 +2,29 @@
 
 Código y resultados de la tesis de Licenciatura en Ciencia de Datos (FCEyN, UBA) *Compresión conjunta de modelos de lenguaje grandes mediante cuantización, rango bajo y esparsidad*, de Mathías Rolando, dirigida por Martín Maas.
 
-*Tube decomposition: joint compression of LLM weights as quantization plus low rank plus sparse, where the low-rank and sparse terms are chosen to make the residual easy to quantize.*
+*Joint compression of LLM weights as quantization plus low rank plus sparse: the low-rank and sparse terms are chosen to make the residual easy to quantize, and the residual is quantized with an ADMM whose projection updates each group's scale and zero point.*
 
 ## Qué hay acá
 
-Cada matriz de pesos se aproxima como `W ≈ Q + L + S`, con `Q` cuantizada por grupos, `L` de rango bajo y `S` esparsa. En la descomposición por tubo, `L` y `S` se eligen para que el residuo `W - L - S` sea fácil de cuantizar. Para eso minimizan un modelo del error de cuantización, formado por el ancho del intervalo de cada grupo y por lo que se sale de él, ponderados por los pivotes de GPTQ. El cuantizador (GPTQ o ADMM-Q) corre al final. Todas las comparaciones cobran a cada término su costo real en bits.
+Cada matriz de pesos se aproxima como `W ≈ Q + L + S`, con `Q` cuantizada por grupos, `L` de rango bajo con factores a 3 bits y `S` rala con valores a 4 bits. El método tiene dos pasos.
 
-Los archivos principales son estos.
+1. La descomposición por tubo elige `L` y `S`. Las dos minimizan un modelo del error de cuantizar `W - L - S`, formado por el ancho del intervalo de cada grupo y por lo que se sale de él.
+2. Con `L` y `S` fijas y ya cuantizadas, un ADMM cuantiza `W - L - S`. La escala y el cero de cada grupo son variables de la proyección, y al final se reajustan en la vara completa.
+
+El error se mide en la vara `H_w`, la Hessiana de la capa pesada por el gradiente de la pérdida en cada token. Todas las comparaciones cobran a cada término su costo real en bits (escalas, factores de `L`, valores e índices de `S`).
 
 | Archivo | Contenido |
 | --- | --- |
 | `tube.py` | La descomposición por tubo |
-| `engine.py` | Motor por matriz: Hessiana, Cholesky, GPTQ con búsqueda de escala, ADMM-Q, rango bajo ponderado, componente esparsa y contabilidad de bits |
-| `pipeline.py` | Compresión bloque por bloque del modelo y evaluación de perplejidad |
-| `srr.py` | Reimplementación de SRR (arXiv 2602.02001) en el mismo motor |
-| `test_*.py` | Experimentos; cada uno guarda sus resultados en `results/` |
-| `run_*.sh` | Las corridas que producen las cifras de la tesis |
+| `joint_q_free_scale.py` | El cuantizador del método: ADMM con escala y cero por grupo dentro de la proyección |
+| `joint_admm.py` | La vara por matriz (`Metric`) y el ADMM conjunto de `Q + L + S` |
+| `engine.py` | Motor por matriz: Hessiana, GPTQ con búsqueda de escala, ADMM-Q, rango bajo ponderado, componente rala y contabilidad de bits |
+| `pipeline.py` | Compresión bloque por bloque del modelo y evaluación |
+| `token_weights.py` | Pesos por token de la vara `H_w` |
+| `srr.py`, `awq_runner.py` | Rivales en el mismo protocolo |
 | `sensitivities/` | Sensibilidades K-FAC por matriz y el script que las calcula |
 | `vendor/` | GPTQ vendorizado y cómo obtener ADMM-Q y AWQ (ver `vendor/README.md`) |
+| `results/` | JSON y registros de todas las corridas |
 
 ## Instalación
 
@@ -34,18 +39,22 @@ ADMM-Q y AWQ no se incluyen. Para usarlos hay que clonarlos en `external/` como 
 
 ## Reproducir los resultados
 
-Los scripts se corren desde la raíz del repositorio y usan el intérprete de `$PYTHON` (por defecto, `python`). Todos retoman solos si se interrumpen. Los resultados de la tesis salen de estas corridas.
+Los scripts se corren desde la raíz del repositorio (`python <script>.py`, o con los `run_*.sh`, que usan el intérprete de `$PYTHON`). Cada uno escribe su resultado en `results/` con el mismo nombre, y los largos retoman solos si se interrumpen. El encabezado de cada script dice qué mide y con qué brazos.
 
-| Resultado | Script |
+| Resultado | Scripts |
 | --- | --- |
-| Tubo contra cuantización sola con ADMM-Q, a igual costo | `run_admmH_seeds.sh`, `run_equal_bits.sh` |
-| Codificación por entropía | `run_admm_entropy.sh`, `run_tube_g1024.sh`, `run_entropy_seeds.sh` |
-| Comparación con SRR | `run_srr.sh`, `srr_diagnostics.py` |
-| Perplejidad en C4 y divergencia KL | `run_c4kl.sh` |
-| Elección del rango por validación y ruido de corrida | `run_day1.sh`, `run_val_recheck.sh` |
-| OPT-1.3B | `run_opt13b.sh`, `run_opt13b_admm.sh`, `run_opt13b_admm_s0.sh` |
+| Mapa de bits por matriz | `sensitivities/extract_output_sensitivities.py`, `test_rd_alloc.py` |
+| Aporte de cada componente por matriz | `compare_l.py`, `compare_s.py`, `compare_s_choice.py`, `compare_bits_x.py`, `test_spectrum.py`, `spectrum_method.py`, `intrinsic_pivots.py` |
+| Variantes del ADMM que no funcionaron | `joint_diag.py`, `compare_qs.py`, `compare_qs_v3.py`, `compare_refit.py`, `compare_frozen.py` |
+| El método por matriz, contra tubo + ADMM-H y cuantización pura | `compare_best.py` |
+| El método en el modelo entero | `viab_best.py`, `eval_viab_best.py`, `cascade_q128.py` |
+| Rivales publicados | `rivals_cascade.py` |
+| Vara `H` contra `H_w` | `cascade_h.py`, `cascade_best_h.py` |
+| Interacción entre matrices | `cascade_v3.py`, `fisher_v3.py`, `fisher_v3_val.py`, `diag_save.py`, `diag_swap.py`, `diag_ctx.py`, `diag_fisher_ctx.py`, `diag_gn_total.py`, `diag_select.py`, `diag_cross_split.py` |
+| Reparto con cruces y corrección en orden | `alloc_cross_save.py`, `alloc_cross.py`, `alloc_cross_val.py`, `alloc_cross_more.py`, `cascade_cross.py`, `viab_ceiling.py`, `viab_seq.py` |
+| Resultados anteriores con el tubo y ADMM-Q (codificación por entropía, SRR, C4 y KL, OPT-1.3B) | `test_shift.py` y los `run_*.sh` |
 
-Cada entrada de `results/shift_comparison.json` y de los demás archivos guarda la configuración, la semilla, la perplejidad de validación y de prueba y los bits.
+Cada resultado guarda la configuración, la semilla, las métricas y los bits por peso.
 
 ## Licencia
 

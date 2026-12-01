@@ -2,7 +2,7 @@
 """
 Activaciones atípicas, concentración de energía de H = X X^T y gaussianidad de los pesos (OPT), en CPU.
 
-Calibración: la del pipeline (WikiText-2 train, 128 secuencias de 2048 tokens, semilla 42), modelo SIN comprimir
+Calibración: la de este repositorio (WikiText-2 train, 128 secuencias de 2048 tokens, semilla 42), modelo SIN comprimir
 en float16 (como en el pipeline). Las entradas X se capturan con hooks en las 6 capas lineales de cada bloque;
 q/k/v comparten entrada (salida de self_attn_layer_norm) y fc1 recibe la salida de final_layer_norm.
 

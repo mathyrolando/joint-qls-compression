@@ -72,15 +72,15 @@ def quantize_matrix_uniform(
     m, n = orig_shape
     # Si groupsize es <= 0 o mayor a n, usamos n
     g = n if (groupsize <= 0 or groupsize > n) else groupsize
-    
+
     # Pad n to multiple of g if needed
     pad = (g - (n % g)) % g
     if pad > 0:
         tensor = torch.nn.functional.pad(tensor, (0, pad))
-    
+
     m_p, n_p = tensor.shape
     tensor_reshaped = tensor.view(-1, g)
-    
+
     # Si es simétrica
     if symmetric:
         # Tomo el máximo absoluto
@@ -96,7 +96,7 @@ def quantize_matrix_uniform(
         # Reconstruyo el tensor
         rec = q * scale
         # escala en fp16 por grupo
-        overhead_bits = (16.0 / g)  
+        overhead_bits = (16.0 / g)
     else:
         min_val = torch.min(tensor_reshaped, dim=-1, keepdim=True)[0]
         max_val = torch.max(tensor_reshaped, dim=-1, keepdim=True)[0]
@@ -531,7 +531,7 @@ class BipartiteQuantEngine:
         self.W_orig = W.float()
         self.rows = W.shape[0]     # d_out (m)
         self.columns = W.shape[1]  # d_in  (n)
-        
+
         # Estadísticas de activación
         self.H = torch.zeros((self.columns, self.columns), device=self.dev, dtype=torch.float32)
         self.nsamples = 0
@@ -543,7 +543,7 @@ class BipartiteQuantEngine:
         if len(inp.shape) == 3:
             inp = inp.reshape((-1, inp.shape[-1]))
         inp = inp.t()
-        
+
         self.H *= self.nsamples / (self.nsamples + tmp)
         self.nsamples += tmp
         inp = math.sqrt(2 / self.nsamples) * inp.float()
@@ -614,7 +614,7 @@ class BipartiteQuantEngine:
         d_geom = (m * n) / (m + n)
         r = max(1, int(kappa * (1.0 - rho) * d_geom))
         k = max(1, int((1.0 - kappa) * (1.0 - rho) * m * n))
-        
+
         if use_cholesky:
             L_H, L_H_inv = self.get_cholesky()
             W_weighted = self.W_orig @ L_H
@@ -625,14 +625,14 @@ class BipartiteQuantEngine:
         # Alternating Thresholding
         L = torch.zeros_like(W_weighted)
         S = torch.zeros_like(W_weighted)
-        
+
         for it in range(iterations):
             # Paso Low-Rank: SVT sobre (W_weighted - S)
             R_L = W_weighted - S
             U, s_vals, Vh = torch.linalg.svd(R_L, full_matrices=False)
             r_cur = min(r, s_vals.shape[0])
             L = (U[:, :r_cur] * s_vals[:r_cur].unsqueeze(0)) @ Vh[:r_cur, :]
-            
+
             # Paso Sparse: Hard-thresholding sobre (W_weighted - L)
             R_S = W_weighted - L
             if per_row:
@@ -726,7 +726,7 @@ class BipartiteQuantEngine:
         H = self.H.to(cpu_dev)
         X_norm = torch.diag(H).sqrt().clamp(min=1e-8)
         H_norm = (H / X_norm).t() / X_norm
-        
+
         # Damping ridge
         damp = 0.01
         diag_idx = torch.arange(n, device=cpu_dev)
@@ -867,7 +867,7 @@ class BipartiteQuantEngine:
         U_factor = res_oats["U_factor"]  # m x r
         V_factor = res_oats["V_factor"]  # n x r
         W_S = res_oats["S_unweighted"]    # m x n (sparse)
-        
+
         H_S = self.H
         H_U = V_factor.t() @ H_S @ V_factor  # r x r
 
@@ -1236,10 +1236,17 @@ class BipartiteQuantEngine:
         return best_scale, best_zero, maxq
 
     def run_admmq(self, wbits: int = 3, groupsize: int = 256, percdamp: float = 0.01,
-                  scale: str = "admm", alpha_min: float = 0.70) -> Dict[str, Any]:
+                  scale: str = "admm", alpha_min: float = 0.70, fixed_interval=None,
+                  fixed_grid=None) -> Dict[str, Any]:
         """Q sola con ADMM-Q (Lucas et al., COLM 2026), código oficial en external/admm-q.
         scale="hessian" reemplaza su escala inicial (MSE sobre W) por la búsqueda ponderada
-        por diag(H) de run_triad_quant_only, sin tocar el archivo original."""
+        por diag(H) de run_triad_quant_only, sin tocar el archivo original.
+        fixed_interval=(lo, hi), cada uno [filas, grupos] en unidades de W, reemplaza la escala inicial
+        por la de ese intervalo (escala = (hi - lo) / maxq, cero = round(-lo / escala)), sin búsqueda.
+        fixed_grid=(escala, cero), cada uno [filas, grupos] en unidades de W, fija la grilla tal cual (alternate.py).
+        El cero puede ser no entero: la grilla es s (k - z), k entero en [0, maxq]; para eso el redondeo pasa a ser
+        round(x / s + z) en lugar del round(x / s) + z de ADMM-Q (idénticos con z entero).
+        El reajuste de ADMM-Q al estancarse sigue activo: solo se acepta si baja el error real."""
         # ADMM-Q exige que g divida las columnas; con g > n queda un grupo por fila, como en GPTQ.
         groupsize = min(groupsize, self.columns)
         n_groups = -(-self.columns // groupsize)
@@ -1259,11 +1266,33 @@ class BipartiteQuantEngine:
                     sc[:, g0:g1], zr[:, g0:g1] = s_g.unsqueeze(1), z_g.unsqueeze(1)
                 return sc, zr
             solvers.compute_scale_zero = hessian_scale
+        if fixed_interval is not None:
+            f_lo, f_hi = fixed_interval
+            maxq_f = 2 ** wbits - 1
+            def interval_scale(W, maxq, sym=False, mse=True, groupsize=-1, **kw):
+                lo = f_lo.to(W).clamp(max=0)
+                hi = f_hi.to(W).clamp(min=0)
+                empty = (hi - lo) <= 0
+                lo, hi = torch.where(empty, -torch.ones_like(lo), lo), torch.where(empty, torch.ones_like(hi), hi)
+                s = (hi - lo) / maxq_f
+                z = torch.round(-lo / s).clamp(0, maxq_f)
+                cols = torch.arange(W.shape[1], device=W.device) // groupsize
+                return s[:, cols], z[:, cols]
+            solvers.compute_scale_zero = interval_scale
+        if fixed_grid is not None:
+            g_s, g_z = fixed_grid
+            def grid_scale(W, maxq, sym=False, mse=True, groupsize=-1, **kw):
+                cols = torch.arange(W.shape[1], device=W.device) // groupsize
+                return g_s.to(W)[:, cols], g_z.to(W)[:, cols]
+            solvers.compute_scale_zero = grid_scale
         # Guarda la última grilla (escala, cero) con la forma de W para recuperar los índices enteros.
         original_fq, grid = solvers.fake_quant, {}
         def recording_fq(x, sc, zr, maxq, sym):
             if sc.shape == self.W_orig.shape:
                 grid["scale"], grid["zero"] = sc, zr
+            if fixed_grid is not None and not sym:
+                sc, zr = sc.to(x.device), zr.to(x.device)
+                return sc * (torch.clamp(torch.round(x / sc + zr), 0, maxq) - zr)
             return original_fq(x, sc, zr, maxq, sym)
         solvers.fake_quant = recording_fq
         # hipsolver falla en eigh de 8192x8192 (fc2 de OPT-1.3B); MAGMA no. Las chicas quedan como estaban.
@@ -1301,7 +1330,9 @@ class BipartiteQuantEngine:
         Q_idx = Q_zero = None
         if grid:
             sc, zr = grid["scale"].to(Q_res), grid["zero"].to(Q_res)
-            Q_idx = torch.round(Q_res / sc)
+            # Índice relativo al cero (k - z): entero si z es entero; con cero continuo se guarda k - z igual,
+            # y K = Q_idx + zr es el entero de la grilla.
+            Q_idx = torch.round(Q_res / sc + zr) - zr
             if (sc * Q_idx - Q_res).abs().max() <= 1e-3 * sc.abs().max():
                 Q_zero = zr
             else:
@@ -1315,6 +1346,7 @@ class BipartiteQuantEngine:
             "W_approx": Q_res,
             "Q_idx": Q_idx,
             "Q_zero": Q_zero,
+            "Q_scale": grid.get("scale"), "Q_zero_grid": grid.get("zero"),
         }
 
     def run_triad_quant_only(

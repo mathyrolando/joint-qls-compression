@@ -56,6 +56,8 @@ def main():
     ap.add_argument("--model", default="facebook/opt-125m")
     ap.add_argument("--extra", action="store_true",
                     help="además mide PPL en C4 y KL respecto de FP16; guarda con sufijo ' +c4kl'")
+    ap.add_argument("--save-layers", action="store_true",
+                    help="guarda bloque, matriz, bits y error funcional de cada matriz")
     args = ap.parse_args()
     tag = args.model.split("/")[-1].replace("-", "")
     alloc = RESULTS_DIR / ("rd_alloc.json" if tag == "opt125m" else f"rd_alloc_{tag}.json")
@@ -121,6 +123,22 @@ def main():
     # r=8 elegido por validación (run_day1.sh: margen medio -1.61 contra -1.07 de r=16, 3 semillas).
     for budget in (2.5, 3.0, 3.5, 4.0, 4.5):
         jobs[f"tubo r8 admmH kfac {budget} g256"] = dict(TUBE, r=8, bit_map=maps[budget], quantizer="admm_h")
+    # Q con el intervalo del tubo reoptimizado sobre el target final (tube_compress grid="tube_refit");
+    # tube_interval.py: 62/72 matrices con menos error funcional, mediana 0.984x. Mismo tubo que la base (r=16).
+    for budget in (3.0, 3.5):
+        jobs[f"tubo admmH kfac {budget} g256 refit"] = dict(TUBE, bit_map=maps[budget], quantizer="admm_h",
+                                                             grid="tube_refit")
+    # Mismo par con el error funcional de cada matriz guardado (--save-layers), para comparar en la corrida real.
+    jobs["tubo admmH kfac 3.0 g256 search layers"] = dict(TUBE, bit_map=maps[3.0], quantizer="admm_h")
+    jobs["tubo admmH kfac 3.0 g256 refit layers"] = dict(TUBE, bit_map=maps[3.0], quantizer="admm_h",
+                                                          grid="tube_refit")
+    # Calibración con peso por token ||g_t||^2 (token_weights.py): H_w reemplaza a H en Q, el tubo y su error.
+    for budget in (3.0, 3.5):
+        jobs[f"tubo admmH kfac {budget} g256 tokw"] = dict(TUBE, bit_map=maps[budget], quantizer="admm_h", tokw=True)
+        jobs[f"tubo admmH kfac {budget} g256 refit tokw"] = dict(TUBE, bit_map=maps[budget], quantizer="admm_h",
+                                                                 grid="tube_refit", tokw=True)
+        jobs[f"Q admmH kfac {budget} g128 tokw"] = dict(mode="q_bitmap", groupsize=128, bit_map=maps[budget],
+                                                        quantizer="admm_h", tokw=True)
     jobs["fp16"] = None  # referencia sin comprimir
     if args.only:
         jobs = {k: v for k, v in jobs.items() if k in args.only}
@@ -133,6 +151,7 @@ def main():
     dataloader, testenc = get_wikitext2(nsamples=128, seed=args.seed, model=args.model)
     valenc = get_wikitext2_val(args.model)
     c4enc = get_c4(nsamples=1, seed=0, model=args.model)[1] if args.extra else None
+    tokw_cache = {}
     for name, cfg in jobs.items():
         if (name, args.seed, args.model) in done:
             continue
@@ -151,6 +170,12 @@ def main():
             del model
             torch.cuda.empty_cache()
             continue
+        cfg = dict(cfg)
+        if cfg.pop("tokw", False):
+            if tokw_cache.get("w") is None:
+                from token_weights import compute_token_weights
+                tokw_cache["w"] = compute_token_weights(dataloader, 128, DEV, model_id=args.model, seed=args.seed)
+            cfg["token_weights"] = tokw_cache["w"]
         out = run_compression_mode(model, dataloader, DEV, nsamples=128, **cfg)
         ppl_val = evaluate_ppl(model, valenc, DEV)
         ppl = evaluate_ppl(model, testenc, DEV)
@@ -167,6 +192,9 @@ def main():
         rec = {"config": name, "seed": args.seed, "model": args.model, "gamma": cfg.get("shift_gamma", 0.0),
                "ppl_val": ppl_val, "ppl": ppl, "bits": out["avg_effective_bits"],
                "wbits": mean(lambda s: s.get("wbits", 0)), **extra, "git": GIT}
+        if args.save_layers:
+            rec["layers"] = [{"layer": s["layer_idx"], "matrix": s["layer_name"], "wbits": s.get("wbits"),
+                              "err": s["functional_error"], "bits": s["effective_bits"]} for s in stats]
         if all("entropy" in s for s in stats):
             rec["H_zero"] = mean(lambda s: s["entropy"]["zero"])
             rec["bits_zero"] = rec["bits"] - rec["wbits"] + rec["H_zero"]
