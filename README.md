@@ -1,4 +1,4 @@
-# Descomposición por tubo
+# Compresión conjunta Q + L + S
 
 Código y resultados de la tesis de Licenciatura en Ciencia de Datos (FCEyN, UBA) *Compresión conjunta de modelos de lenguaje grandes mediante cuantización, rango bajo y esparsidad*, de Mathías Rolando, dirigida por Martín Maas.
 
