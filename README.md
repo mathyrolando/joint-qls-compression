@@ -1,12 +1,12 @@
 # Compresión conjunta Q + L + S
 
-Código y resultados de la tesis de Licenciatura en Ciencia de Datos (FCEyN, UBA) *Compresión conjunta de modelos de lenguaje grandes mediante cuantización, rango bajo y esparsidad*, de Mathías Rolando, dirigida por Martín Maas.
+Código y resultados de la tesis de Licenciatura en Ciencias de Datos (FCEyN, UBA) *Compresión de grandes modelos de lenguaje: cuantización, bajo rango y esparsidad*, de Mathías Rolando, dirigida por Martín Maas.
 
 *Joint compression of LLM weights as quantization plus low rank plus sparse: the low-rank and sparse terms are chosen to make the residual easy to quantize, and the residual is quantized with an ADMM whose projection updates each group's scale and zero point.*
 
 ## Qué hay acá
 
-Cada matriz de pesos se aproxima como `W ≈ Q + L + S`, con `Q` cuantizada por grupos, `L` de rango bajo con factores a 3 bits y `S` rala con valores a 4 bits. El método tiene dos pasos.
+Cada matriz de pesos se aproxima como `W ≈ Q + L + S`, con `Q` cuantizada por grupos, `L` de bajo rango con factores a 3 bits y `S` rala con valores a 4 bits. El método tiene dos pasos.
 
 1. La descomposición por tubo elige `L` y `S`. Las dos minimizan un modelo del error de cuantizar `W - L - S`, formado por el ancho del intervalo de cada grupo y por lo que se sale de él.
 2. Con `L` y `S` fijas y ya cuantizadas, un ADMM cuantiza `W - L - S`. La escala y el cero de cada grupo son variables de la proyección, y al final se reajustan en la vara completa.
@@ -18,7 +18,7 @@ El error se mide en la vara `H_w`, la Hessiana de la capa pesada por el gradient
 | `tube.py` | La descomposición por tubo |
 | `joint_q_free_scale.py` | El cuantizador del método: ADMM con escala y cero por grupo dentro de la proyección |
 | `joint_admm.py` | La vara por matriz (`Metric`) y el ADMM conjunto de `Q + L + S` |
-| `engine.py` | Motor por matriz: Hessiana, GPTQ con búsqueda de escala, ADMM-Q, rango bajo ponderado, componente rala y contabilidad de bits |
+| `engine.py` | Motor por matriz: Hessiana, GPTQ con búsqueda de escala, ADMM-Q, bajo rango ponderado, componente rala y contabilidad de bits |
 | `pipeline.py` | Compresión bloque por bloque del modelo y evaluación |
 | `token_weights.py` | Pesos por token de la vara `H_w` |
 | `srr.py`, `awq_runner.py` | Rivales en el mismo protocolo |
