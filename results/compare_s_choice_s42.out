@@ -1,0 +1,2168 @@
+/opt/amdgpu/share/libdrm/amdgpu.ids: No such file or directory
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CUDA extension not installed.
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 46057.85it/s]
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Flash Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:287.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+.venv/lib/python3.11/site-packages/transformers/integrations/sdpa_attention.py:158: UserWarning: Mem Efficient attention on Current AMD GPU is still experimental. Enable it with TORCH_ROCM_AOTRITON_ENABLE_EXPERIMENTAL=1. (Triggered internally at /pytorch/aten/src/ATen/native/transformers/hip/sdp_utils.cpp:338.)
+  attn_output = torch.nn.functional.scaled_dot_product_attention(
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 42939.14it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=16, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 6.5466e+04
+[] ADMM recon: 6.5466e+04
+[] ADMM recon: 6.5179e+04
+[] ADMM recon: 7.6025e+04
+[] ADMM recon: 6.4929e+04
+mat (768, 768) 2 {'mag_L0': 0.9817, 'mag_L1': 0.9905} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.9464e+03
+[] ADMM recon: 1.9464e+03
+[] ADMM recon: 1.7126e+03
+[] ADMM recon: 1.9079e+03
+[] ADMM recon: 1.9593e+03
+mat (768, 768) 2 {'mag_L0': 0.9604, 'mag_L1': 0.9712} {'full': 0.0428, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] ADMM recon: 8.3349e+04
+[] ADMM recon: 8.3349e+04
+[] ADMM recon: 8.3062e+04
+[] ADMM recon: 9.9685e+04
+[] ADMM recon: 8.3181e+04
+mat (768, 768) 2 {'mag_L0': 0.9645, 'mag_L1': 0.9696} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 3.3065e+01
+[] ADMM recon: 3.3065e+01
+[] ADMM recon: 3.4836e+01
+[] ADMM recon: 3.8704e+01
+[] ADMM recon: 3.3299e+01
+mat (768, 768) 2 {'mag_L0': 0.9323, 'mag_L1': 0.9504} {'full': 0.0453, 'mag_L0': 0.0334, 'mag_L1': 0.0363} 4 s
+[] ADMM recon: 9.1866e+03
+[] ADMM recon: 9.1866e+03
+[] ADMM recon: 9.1216e+03
+[] ADMM recon: 1.0079e+04
+[] ADMM recon: 9.2340e+03
+mat (3072, 768) 2 {'mag_L0': 0.9899, 'mag_L1': 0.9906} {'full': 0.0454, 'mag_L0': 0.0438, 'mag_L1': 0.0444} 15 s
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5028e+02
+[-pairswap] round 1: flips=688, recon=1.5008e+02, time=0.1s
+[-pairswap] round 2: flips=256, recon=1.5006e+02, time=0.2s
+[-pairswap] round 3: flips=236, recon=1.5003e+02, time=0.3s
+[-pairswap] round 4: flips=338, recon=1.5001e+02, time=0.3s
+[-pairswap] round 5: flips=188, recon=1.5000e+02, time=0.4s
+[-pairswap] FINAL: recon=1.5000e+02, total_flips=1706, time=0.4s
+[] ADMM recon: 1.5000e+02
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5028e+02
+[-pairswap] round 1: flips=737, recon=1.5012e+02, time=0.1s
+[-pairswap] round 2: flips=278, recon=1.5008e+02, time=0.2s
+[-pairswap] round 3: flips=263, recon=1.5004e+02, time=0.3s
+[-pairswap] round 4: flips=160, recon=1.5003e+02, time=0.3s
+[-pairswap] round 5: flips=169, recon=1.5002e+02, time=0.4s
+[-pairswap] FINAL: recon=1.5002e+02, total_flips=1607, time=0.4s
+[] ADMM recon: 1.5002e+02
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5447e+02
+[-pairswap] round 1: flips=628, recon=1.5427e+02, time=0.1s
+[-pairswap] round 2: flips=772, recon=1.5378e+02, time=0.2s
+[-pairswap] round 3: flips=228, recon=1.5376e+02, time=0.3s
+[-pairswap] round 4: flips=348, recon=1.5374e+02, time=0.4s
+[-pairswap] round 5: flips=484, recon=1.5372e+02, time=0.4s
+[-pairswap] FINAL: recon=1.5372e+02, total_flips=2460, time=0.4s
+[] ADMM recon: 1.5372e+02
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8309e+02
+[-pairswap] round 1: flips=626, recon=1.8289e+02, time=0.1s
+[-pairswap] round 2: flips=373, recon=1.8285e+02, time=0.2s
+[-pairswap] round 3: flips=234, recon=1.8283e+02, time=0.3s
+[-pairswap] round 4: flips=279, recon=1.8280e+02, time=0.3s
+[-pairswap] round 5: flips=331, recon=1.8279e+02, time=0.4s
+[-pairswap] FINAL: recon=1.8279e+02, total_flips=1843, time=0.4s
+[] ADMM recon: 1.8279e+02
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5677e+02
+[-pairswap] round 1: flips=659, recon=1.5659e+02, time=0.1s
+[-pairswap] round 2: flips=296, recon=1.5654e+02, time=0.2s
+[-pairswap] round 3: flips=280, recon=1.5652e+02, time=0.3s
+[-pairswap] round 4: flips=225, recon=1.5650e+02, time=0.3s
+[-pairswap] round 5: flips=192, recon=1.5649e+02, time=0.4s
+[-pairswap] FINAL: recon=1.5649e+02, total_flips=1652, time=0.4s
+[] ADMM recon: 1.5649e+02
+mat (768, 3072) 2 {'mag_L0': 0.9641, 'mag_L1': 0.958} {'full': 0.0407, 'mag_L0': 0.0263, 'mag_L1': 0.0337} 143 s
+[] ADMM recon: 2.9638e+04
+[] ADMM recon: 2.9638e+04
+[] ADMM recon: 3.0255e+04
+[] ADMM recon: 3.1730e+04
+[] ADMM recon: 2.8787e+04
+mat (768, 768) 2 {'mag_L0': 0.9857, 'mag_L1': 0.9993} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] ADMM recon: 7.0555e+02
+[] ADMM recon: 7.0555e+02
+[] ADMM recon: 8.0351e+02
+[] ADMM recon: 7.5390e+02
+[] ADMM recon: 7.4039e+02
+mat (768, 768) 2 {'mag_L0': 0.9491, 'mag_L1': 0.9651} {'full': 0.0415, 'mag_L0': 0.0352, 'mag_L1': 0.0352} 4 s
+[] ADMM recon: 3.3022e+04
+[] ADMM recon: 3.3022e+04
+[] ADMM recon: 3.4500e+04
+[] ADMM recon: 3.6238e+04
+[] ADMM recon: 3.2930e+04
+mat (768, 768) 2 {'mag_L0': 0.9654, 'mag_L1': 0.9814} {'full': 0.0401, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] ADMM recon: 3.3639e+01
+[] ADMM recon: 3.3639e+01
+[] ADMM recon: 3.4268e+01
+[] ADMM recon: 3.9616e+01
+[] ADMM recon: 3.3377e+01
+mat (768, 768) 2 {'mag_L0': 1.0337, 'mag_L1': 1.0503} {'full': 0.0407, 'mag_L0': 0.0278, 'mag_L1': 0.0308} 4 s
+[] ADMM recon: 1.9587e+04
+[] ADMM recon: 1.9587e+04
+[] ADMM recon: 2.1435e+04
+[] ADMM recon: 2.2487e+04
+[] ADMM recon: 2.0984e+04
+mat (3072, 768) 2 {'mag_L0': 0.9626, 'mag_L1': 0.9548} {'full': 0.0415, 'mag_L0': 0.0229, 'mag_L1': 0.0216} 15 s
+[] ADMM recon: 1.8147e+02
+[] ADMM recon: 1.8147e+02
+[] ADMM recon: 1.9842e+02
+[] ADMM recon: 2.1154e+02
+[] ADMM recon: 2.0780e+02
+mat (768, 3072) 2 {'mag_L0': 0.9428, 'mag_L1': 0.9493} {'full': 0.0416, 'mag_L0': 0.024, 'mag_L1': 0.0319} 88 s
+[] ADMM recon: 4.1442e+04
+[] ADMM recon: 4.1442e+04
+[] ADMM recon: 4.3577e+04
+[] ADMM recon: 4.5316e+04
+[] ADMM recon: 4.1360e+04
+mat (768, 768) 2 {'mag_L0': 0.9542, 'mag_L1': 0.9672} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.4308e+02
+[] ADMM recon: 2.4308e+02
+[] ADMM recon: 2.4628e+02
+[] ADMM recon: 2.5666e+02
+[] ADMM recon: 2.4240e+02
+mat (768, 768) 2 {'mag_L0': 0.9572, 'mag_L1': 0.9658} {'full': 0.0402, 'mag_L0': 0.0315, 'mag_L1': 0.0332} 5 s
+[] ADMM recon: 6.1764e+04
+[] ADMM recon: 6.1764e+04
+[] ADMM recon: 6.4986e+04
+[] ADMM recon: 6.7213e+04
+[] ADMM recon: 6.0452e+04
+mat (768, 768) 2 {'mag_L0': 0.967, 'mag_L1': 0.9837} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.9511e+01
+[] ADMM recon: 3.9511e+01
+[] ADMM recon: 4.4544e+01
+[] ADMM recon: 4.4759e+01
+[] ADMM recon: 4.2068e+01
+mat (768, 768) 2 {'mag_L0': 0.9456, 'mag_L1': 0.9536} {'full': 0.0441, 'mag_L0': 0.038, 'mag_L1': 0.0393} 5 s
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.9399e+04
+[-pairswap] round 1: flips=417, recon=1.9382e+04, time=0.0s
+[-pairswap] round 2: flips=120, recon=1.9378e+04, time=0.1s
+[-pairswap] round 3: flips=179, recon=1.9375e+04, time=0.1s
+[-pairswap] round 4: flips=78, recon=1.9372e+04, time=0.1s
+[-pairswap] round 5: flips=83, recon=1.9371e+04, time=0.1s
+[-pairswap] FINAL: recon=1.9371e+04, total_flips=877, time=0.1s
+[] ADMM recon: 1.9371e+04
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.9399e+04
+[-pairswap] round 1: flips=473, recon=1.9382e+04, time=0.0s
+[-pairswap] round 2: flips=71, recon=1.9379e+04, time=0.1s
+[-pairswap] round 3: flips=147, recon=1.9374e+04, time=0.1s
+[-pairswap] round 4: flips=99, recon=1.9372e+04, time=0.1s
+[-pairswap] round 5: flips=66, recon=1.9370e+04, time=0.1s
+[-pairswap] FINAL: recon=1.9370e+04, total_flips=856, time=0.1s
+[] ADMM recon: 1.9370e+04
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.0058e+04
+[-pairswap] round 1: flips=290, recon=2.0045e+04, time=0.0s
+[-pairswap] round 2: flips=208, recon=2.0038e+04, time=0.1s
+[-pairswap] round 3: flips=119, recon=2.0035e+04, time=0.1s
+[-pairswap] round 4: flips=115, recon=2.0031e+04, time=0.1s
+[-pairswap] round 5: flips=137, recon=2.0027e+04, time=0.1s
+[-pairswap] FINAL: recon=2.0027e+04, total_flips=869, time=0.1s
+[] ADMM recon: 2.0027e+04
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2814e+04
+[-pairswap] round 1: flips=375, recon=2.2797e+04, time=0.0s
+[-pairswap] round 2: flips=99, recon=2.2792e+04, time=0.1s
+[-pairswap] round 3: flips=194, recon=2.2786e+04, time=0.1s
+[-pairswap] round 4: flips=170, recon=2.2781e+04, time=0.1s
+[-pairswap] round 5: flips=51, recon=2.2779e+04, time=0.1s
+[-pairswap] FINAL: recon=2.2779e+04, total_flips=889, time=0.1s
+[] ADMM recon: 2.2779e+04
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7126e+04
+[-pairswap] round 1: flips=224, recon=1.7120e+04, time=0.0s
+[-pairswap] round 2: flips=129, recon=1.7118e+04, time=0.1s
+[-pairswap] round 3: flips=146, recon=1.7115e+04, time=0.1s
+[-pairswap] round 4: flips=118, recon=1.7113e+04, time=0.1s
+[-pairswap] round 5: flips=60, recon=1.7111e+04, time=0.1s
+[-pairswap] FINAL: recon=1.7111e+04, total_flips=677, time=0.1s
+[] ADMM recon: 1.7111e+04
+mat (3072, 768) 2 {'mag_L0': 0.9933, 'mag_L1': 0.9916} {'full': 0.0417, 'mag_L0': 0.032, 'mag_L1': 0.0336} 18 s
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8974e+02
+[-pairswap] round 1: flips=9042, recon=1.8964e+02, time=0.1s
+[-pairswap] round 2: flips=8462, recon=1.8956e+02, time=0.2s
+[-pairswap] round 3: flips=5919, recon=1.8951e+02, time=0.3s
+[-pairswap] round 4: flips=7036, recon=1.8946e+02, time=0.3s
+[-pairswap] round 5: flips=5187, recon=1.8941e+02, time=0.4s
+[-pairswap] FINAL: recon=1.8941e+02, total_flips=35646, time=0.4s
+[] ADMM recon: 1.8941e+02
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8974e+02
+[-pairswap] round 1: flips=8121, recon=1.8964e+02, time=0.1s
+[-pairswap] round 2: flips=7384, recon=1.8957e+02, time=0.2s
+[-pairswap] round 3: flips=7892, recon=1.8950e+02, time=0.3s
+[-pairswap] round 4: flips=7311, recon=1.8944e+02, time=0.3s
+[-pairswap] round 5: flips=5574, recon=1.8939e+02, time=0.4s
+[-pairswap] FINAL: recon=1.8939e+02, total_flips=36282, time=0.4s
+[] ADMM recon: 1.8939e+02
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.1075e+02
+[-pairswap] round 1: flips=8814, recon=2.1064e+02, time=0.1s
+[-pairswap] round 2: flips=9432, recon=2.1055e+02, time=0.2s
+[-pairswap] round 3: flips=8075, recon=2.1048e+02, time=0.3s
+[-pairswap] round 4: flips=5784, recon=2.1042e+02, time=0.3s
+[-pairswap] round 5: flips=5001, recon=2.1037e+02, time=0.4s
+[-pairswap] FINAL: recon=2.1037e+02, total_flips=37106, time=0.4s
+[] ADMM recon: 2.1037e+02
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.0485e+02
+[-pairswap] round 1: flips=9071, recon=2.0475e+02, time=0.1s
+[-pairswap] round 2: flips=9042, recon=2.0466e+02, time=0.2s
+[-pairswap] round 3: flips=6696, recon=2.0459e+02, time=0.3s
+[-pairswap] round 4: flips=7436, recon=2.0453e+02, time=0.3s
+[-pairswap] round 5: flips=4651, recon=2.0448e+02, time=0.4s
+[-pairswap] FINAL: recon=2.0448e+02, total_flips=36896, time=0.4s
+[] ADMM recon: 2.0448e+02
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.0405e+02
+[-pairswap] round 1: flips=8563, recon=2.0395e+02, time=0.1s
+[-pairswap] round 2: flips=9250, recon=2.0387e+02, time=0.2s
+[-pairswap] round 3: flips=7443, recon=2.0380e+02, time=0.3s
+[-pairswap] round 4: flips=6077, recon=2.0374e+02, time=0.3s
+[-pairswap] round 5: flips=5640, recon=2.0368e+02, time=0.4s
+[-pairswap] FINAL: recon=2.0368e+02, total_flips=36973, time=0.4s
+[] ADMM recon: 2.0368e+02
+mat (768, 3072) 2 {'mag_L0': 0.9419, 'mag_L1': 0.9551} {'full': 0.0419, 'mag_L0': 0.0281, 'mag_L1': 0.0308} 109 s
+[] ADMM recon: 3.3069e+04
+[] ADMM recon: 3.3069e+04
+[] ADMM recon: 3.2823e+04
+[] ADMM recon: 3.6848e+04
+[] ADMM recon: 3.0880e+04
+mat (768, 768) 2 {'mag_L0': 1.0411, 'mag_L1': 1.0549} {'full': 0.0387, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.5270e+02
+[] ADMM recon: 1.5270e+02
+[] ADMM recon: 1.5099e+02
+[] ADMM recon: 1.6406e+02
+[] ADMM recon: 1.5147e+02
+mat (768, 768) 2 {'mag_L0': 0.9699, 'mag_L1': 0.9667} {'full': 0.0402, 'mag_L0': 0.0278, 'mag_L1': 0.0347} 4 s
+[] ADMM recon: 6.3275e+04
+[] ADMM recon: 6.3275e+04
+[] ADMM recon: 6.3834e+04
+[] ADMM recon: 7.1213e+04
+[] ADMM recon: 5.8911e+04
+mat (768, 768) 2 {'mag_L0': 1.0271, 'mag_L1': 1.0415} {'full': 0.0388, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 5.1427e+01
+[] ADMM recon: 5.1427e+01
+[] ADMM recon: 5.8234e+01
+[] ADMM recon: 5.5840e+01
+[] ADMM recon: 5.4805e+01
+mat (768, 768) 2 {'mag_L0': 0.9527, 'mag_L1': 0.9658} {'full': 0.0402, 'mag_L0': 0.0401, 'mag_L1': 0.0413} 4 s
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3396e+04
+[-pairswap] round 1: flips=362, recon=1.3390e+04, time=0.0s
+[-pairswap] round 2: flips=225, recon=1.3387e+04, time=0.1s
+[-pairswap] round 3: flips=220, recon=1.3384e+04, time=0.1s
+[-pairswap] round 4: flips=64, recon=1.3383e+04, time=0.1s
+[-pairswap] round 5: flips=149, recon=1.3381e+04, time=0.1s
+[-pairswap] FINAL: recon=1.3381e+04, total_flips=1020, time=0.1s
+[] ADMM recon: 1.3381e+04
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3396e+04
+[-pairswap] round 1: flips=300, recon=1.3390e+04, time=0.0s
+[-pairswap] round 2: flips=81, recon=1.3388e+04, time=0.1s
+[-pairswap] round 3: flips=171, recon=1.3386e+04, time=0.1s
+[-pairswap] round 4: flips=314, recon=1.3383e+04, time=0.1s
+[-pairswap] round 5: flips=113, recon=1.3381e+04, time=0.1s
+[-pairswap] FINAL: recon=1.3381e+04, total_flips=979, time=0.1s
+[] ADMM recon: 1.3381e+04
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3738e+04
+[-pairswap] round 1: flips=380, recon=1.3731e+04, time=0.0s
+[-pairswap] round 2: flips=152, recon=1.3729e+04, time=0.1s
+[-pairswap] round 3: flips=151, recon=1.3727e+04, time=0.1s
+[-pairswap] round 4: flips=180, recon=1.3725e+04, time=0.1s
+[-pairswap] round 5: flips=70, recon=1.3723e+04, time=0.2s
+[-pairswap] FINAL: recon=1.3723e+04, total_flips=933, time=0.2s
+[] ADMM recon: 1.3723e+04
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4842e+04
+[-pairswap] round 1: flips=323, recon=1.4835e+04, time=0.0s
+[-pairswap] round 2: flips=203, recon=1.4831e+04, time=0.1s
+[-pairswap] round 3: flips=241, recon=1.4828e+04, time=0.1s
+[-pairswap] round 4: flips=126, recon=1.4827e+04, time=0.1s
+[-pairswap] round 5: flips=211, recon=1.4824e+04, time=0.1s
+[-pairswap] FINAL: recon=1.4824e+04, total_flips=1104, time=0.1s
+[] ADMM recon: 1.4824e+04
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3963e+04
+[-pairswap] round 1: flips=381, recon=1.3956e+04, time=0.0s
+[-pairswap] round 2: flips=211, recon=1.3954e+04, time=0.1s
+[-pairswap] round 3: flips=263, recon=1.3950e+04, time=0.1s
+[-pairswap] round 4: flips=179, recon=1.3948e+04, time=0.1s
+[-pairswap] round 5: flips=120, recon=1.3946e+04, time=0.1s
+[-pairswap] FINAL: recon=1.3946e+04, total_flips=1154, time=0.1s
+[] ADMM recon: 1.3946e+04
+mat (3072, 768) 2 {'mag_L0': 0.9704, 'mag_L1': 0.968} {'full': 0.0421, 'mag_L0': 0.0381, 'mag_L1': 0.0394} 19 s
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0660e+02
+[-pairswap] round 1: flips=10519, recon=1.0656e+02, time=0.1s
+[-pairswap] round 2: flips=9306, recon=1.0653e+02, time=0.2s
+[-pairswap] round 3: flips=5982, recon=1.0651e+02, time=0.3s
+[-pairswap] round 4: flips=5507, recon=1.0649e+02, time=0.3s
+[-pairswap] round 5: flips=4467, recon=1.0647e+02, time=0.4s
+[-pairswap] FINAL: recon=1.0647e+02, total_flips=35781, time=0.4s
+[] ADMM recon: 1.0647e+02
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0660e+02
+[-pairswap] round 1: flips=10495, recon=1.0656e+02, time=0.1s
+[-pairswap] round 2: flips=8728, recon=1.0653e+02, time=0.2s
+[-pairswap] round 3: flips=7707, recon=1.0650e+02, time=0.3s
+[-pairswap] round 4: flips=5655, recon=1.0649e+02, time=0.3s
+[-pairswap] round 5: flips=3511, recon=1.0647e+02, time=0.4s
+[-pairswap] FINAL: recon=1.0647e+02, total_flips=36096, time=0.4s
+[] ADMM recon: 1.0647e+02
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4568e+02
+[-pairswap] round 1: flips=2421, recon=1.4464e+02, time=0.1s
+[-pairswap] round 2: flips=2184, recon=1.4411e+02, time=0.2s
+[-pairswap] round 3: flips=1863, recon=1.4369e+02, time=0.3s
+[-pairswap] round 4: flips=2127, recon=1.4334e+02, time=0.3s
+[-pairswap] round 5: flips=2154, recon=1.4303e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4303e+02, total_flips=10749, time=0.4s
+[] ADMM recon: 1.4303e+02
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4417e+02
+[-pairswap] round 1: flips=2281, recon=1.4318e+02, time=0.1s
+[-pairswap] round 2: flips=2166, recon=1.4265e+02, time=0.2s
+[-pairswap] round 3: flips=2148, recon=1.4227e+02, time=0.3s
+[-pairswap] round 4: flips=1893, recon=1.4194e+02, time=0.3s
+[-pairswap] round 5: flips=2230, recon=1.4166e+02, time=0.4s
+[-pairswap] FINAL: recon=1.4166e+02, total_flips=10718, time=0.4s
+[] ADMM recon: 1.4166e+02
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4226e+02
+[-pairswap] round 1: flips=2300, recon=1.4129e+02, time=0.1s
+[-pairswap] round 2: flips=2150, recon=1.4077e+02, time=0.2s
+[-pairswap] round 3: flips=1829, recon=1.4040e+02, time=0.3s
+[-pairswap] round 4: flips=2235, recon=1.4008e+02, time=0.3s
+[-pairswap] round 5: flips=1994, recon=1.3979e+02, time=0.4s
+[-pairswap] FINAL: recon=1.3979e+02, total_flips=10508, time=0.4s
+[] ADMM recon: 1.3979e+02
+mat (768, 3072) 2 {'mag_L0': 0.9476, 'mag_L1': 0.9493} {'full': 0.0413, 'mag_L0': 0.0384, 'mag_L1': 0.0397} 101 s
+[] ADMM recon: 1.2202e+05
+[] ADMM recon: 1.2202e+05
+[] ADMM recon: 8.0591e+04
+[] ADMM recon: 1.2536e+05
+[] ADMM recon: 7.6942e+04
+mat (768, 768) 2 {'mag_L0': 1.0205, 'mag_L1': 1.0336} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.6281e+02
+[] ADMM recon: 2.6281e+02
+[] ADMM recon: 2.6968e+02
+[] ADMM recon: 2.9958e+02
+[] ADMM recon: 2.8022e+02
+mat (768, 768) 2 {'mag_L0': 0.9668, 'mag_L1': 0.9572} {'full': 0.0402, 'mag_L0': 0.0322, 'mag_L1': 0.0326} 4 s
+[] ADMM recon: 9.2113e+04
+[] ADMM recon: 9.2113e+04
+[] ADMM recon: 9.3792e+04
+[] ADMM recon: 1.0266e+05
+[] ADMM recon: 8.6852e+04
+mat (768, 768) 2 {'mag_L0': 1.0193, 'mag_L1': 1.0362} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 7.5066e+01
+[] ADMM recon: 7.5066e+01
+[] ADMM recon: 8.5237e+01
+[] ADMM recon: 8.0667e+01
+[] ADMM recon: 7.9409e+01
+mat (768, 768) 2 {'mag_L0': 0.9445, 'mag_L1': 0.9638} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.3658e+04
+[-pairswap] round 1: flips=122, recon=2.3652e+04, time=0.0s
+[-pairswap] round 2: flips=203, recon=2.3646e+04, time=0.1s
+[-pairswap] round 3: flips=95, recon=2.3643e+04, time=0.1s
+[-pairswap] round 4: flips=122, recon=2.3640e+04, time=0.1s
+[-pairswap] round 5: flips=70, recon=2.3639e+04, time=0.1s
+[-pairswap] FINAL: recon=2.3639e+04, total_flips=612, time=0.1s
+[] ADMM recon: 2.3639e+04
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.3658e+04
+[-pairswap] round 1: flips=159, recon=2.3651e+04, time=0.0s
+[-pairswap] round 2: flips=156, recon=2.3645e+04, time=0.1s
+[-pairswap] round 3: flips=97, recon=2.3643e+04, time=0.1s
+[-pairswap] round 4: flips=99, recon=2.3640e+04, time=0.1s
+[-pairswap] round 5: flips=86, recon=2.3638e+04, time=0.1s
+[-pairswap] FINAL: recon=2.3638e+04, total_flips=597, time=0.1s
+[] ADMM recon: 2.3638e+04
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.4336e+04
+[-pairswap] round 1: flips=146, recon=2.4330e+04, time=0.0s
+[-pairswap] round 2: flips=212, recon=2.4324e+04, time=0.1s
+[-pairswap] round 3: flips=89, recon=2.4322e+04, time=0.1s
+[-pairswap] round 4: flips=86, recon=2.4320e+04, time=0.1s
+[-pairswap] round 5: flips=84, recon=2.4318e+04, time=0.1s
+[-pairswap] FINAL: recon=2.4318e+04, total_flips=617, time=0.1s
+[] ADMM recon: 2.4318e+04
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.9558e+04
+[-pairswap] round 1: flips=331, recon=2.9541e+04, time=0.0s
+[-pairswap] round 2: flips=252, recon=2.9533e+04, time=0.1s
+[-pairswap] round 3: flips=96, recon=2.9529e+04, time=0.1s
+[-pairswap] round 4: flips=57, recon=2.9526e+04, time=0.1s
+[-pairswap] round 5: flips=58, recon=2.9524e+04, time=0.1s
+[-pairswap] FINAL: recon=2.9524e+04, total_flips=794, time=0.1s
+[] ADMM recon: 2.9524e+04
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.4656e+04
+[-pairswap] round 1: flips=386, recon=2.4643e+04, time=0.0s
+[-pairswap] round 2: flips=93, recon=2.4641e+04, time=0.1s
+[-pairswap] round 3: flips=56, recon=2.4639e+04, time=0.1s
+[-pairswap] round 4: flips=93, recon=2.4637e+04, time=0.1s
+[-pairswap] round 5: flips=68, recon=2.4635e+04, time=0.1s
+[-pairswap] FINAL: recon=2.4635e+04, total_flips=696, time=0.1s
+[] ADMM recon: 2.4635e+04
+mat (3072, 768) 2 {'mag_L0': 0.9666, 'mag_L1': 0.9678} {'full': 0.0424, 'mag_L0': 0.0368, 'mag_L1': 0.0379} 18 s
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.8938e+02
+[-pairswap] round 1: flips=7114, recon=2.8920e+02, time=0.1s
+[-pairswap] round 2: flips=9018, recon=2.8911e+02, time=0.2s
+[-pairswap] round 3: flips=7329, recon=2.8904e+02, time=0.3s
+[-pairswap] round 4: flips=8119, recon=2.8896e+02, time=0.3s
+[-pairswap] round 5: flips=7138, recon=2.8890e+02, time=0.4s
+[-pairswap] FINAL: recon=2.8890e+02, total_flips=38718, time=0.4s
+[] ADMM recon: 2.8890e+02
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.8938e+02
+[-pairswap] round 1: flips=8034, recon=2.8920e+02, time=0.1s
+[-pairswap] round 2: flips=6280, recon=2.8912e+02, time=0.2s
+[-pairswap] round 3: flips=7041, recon=2.8905e+02, time=0.3s
+[-pairswap] round 4: flips=6870, recon=2.8898e+02, time=0.3s
+[-pairswap] round 5: flips=6950, recon=2.8892e+02, time=0.4s
+[-pairswap] FINAL: recon=2.8892e+02, total_flips=35175, time=0.4s
+[] ADMM recon: 2.8892e+02
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.7335e+02
+[-pairswap] round 1: flips=9714, recon=2.7320e+02, time=0.1s
+[-pairswap] round 2: flips=9404, recon=2.7310e+02, time=0.2s
+[-pairswap] round 3: flips=6040, recon=2.7304e+02, time=0.3s
+[-pairswap] round 4: flips=7572, recon=2.7297e+02, time=0.3s
+[-pairswap] round 5: flips=5997, recon=2.7291e+02, time=0.4s
+[-pairswap] FINAL: recon=2.7291e+02, total_flips=38727, time=0.4s
+[] ADMM recon: 2.7291e+02
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.8103e+02
+[-pairswap] round 1: flips=9308, recon=3.8091e+02, time=0.1s
+[-pairswap] round 2: flips=7604, recon=3.8082e+02, time=0.2s
+[-pairswap] round 3: flips=7588, recon=3.8075e+02, time=0.3s
+[-pairswap] round 4: flips=7684, recon=3.8067e+02, time=0.3s
+[-pairswap] round 5: flips=7825, recon=3.8060e+02, time=0.4s
+[-pairswap] FINAL: recon=3.8060e+02, total_flips=40009, time=0.4s
+[] ADMM recon: 3.8060e+02
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.7489e+02
+[-pairswap] round 1: flips=8512, recon=2.7466e+02, time=0.1s
+[-pairswap] round 2: flips=7789, recon=2.7457e+02, time=0.2s
+[-pairswap] round 3: flips=8760, recon=2.7448e+02, time=0.3s
+[-pairswap] round 4: flips=7851, recon=2.7440e+02, time=0.4s
+[-pairswap] round 5: flips=6826, recon=2.7434e+02, time=0.4s
+[-pairswap] FINAL: recon=2.7434e+02, total_flips=39738, time=0.4s
+[] ADMM recon: 2.7434e+02
+mat (768, 3072) 2 {'mag_L0': 0.947, 'mag_L1': 0.9549} {'full': 0.0417, 'mag_L0': 0.0416, 'mag_L1': 0.0408} 127 s
+[] ADMM recon: 7.4255e+04
+[] ADMM recon: 7.4255e+04
+[] ADMM recon: 7.5970e+04
+[] ADMM recon: 8.3932e+04
+[] ADMM recon: 7.1902e+04
+mat (768, 768) 2 {'mag_L0': 1.029, 'mag_L1': 1.0478} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 5.2205e+02
+[] ADMM recon: 5.2205e+02
+[] ADMM recon: 4.9879e+02
+[] ADMM recon: 5.4806e+02
+[] ADMM recon: 4.8031e+02
+mat (768, 768) 2 {'mag_L0': 0.9612, 'mag_L1': 0.9628} {'full': 0.0389, 'mag_L0': 0.0289, 'mag_L1': 0.0285} 4 s
+[] ADMM recon: 1.1289e+05
+[] ADMM recon: 1.1289e+05
+[] ADMM recon: 1.1518e+05
+[] ADMM recon: 1.2873e+05
+[] ADMM recon: 1.0851e+05
+mat (768, 768) 2 {'mag_L0': 1.0124, 'mag_L1': 1.0278} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.2439e+02
+[] ADMM recon: 1.2439e+02
+[] ADMM recon: 1.4494e+02
+[] ADMM recon: 1.3408e+02
+[] ADMM recon: 1.3250e+02
+mat (768, 768) 2 {'mag_L0': 0.9425, 'mag_L1': 0.9609} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] ADMM recon: 2.3723e+04
+[] ADMM recon: 2.3723e+04
+[] ADMM recon: 2.6129e+04
+[] ADMM recon: 2.5973e+04
+[] ADMM recon: 2.5426e+04
+mat (3072, 768) 2 {'mag_L0': 0.9545, 'mag_L1': 0.9569} {'full': 0.0402, 'mag_L0': 0.0295, 'mag_L1': 0.0295} 15 s
+[] ADMM recon: 4.3531e+02
+[] ADMM recon: 4.3531e+02
+[] ADMM recon: 4.5780e+02
+[] ADMM recon: 6.4568e+02
+[] ADMM recon: 4.5844e+02
+mat (768, 3072) 2 {'mag_L0': 0.9413, 'mag_L1': 0.9458} {'full': 0.0416, 'mag_L0': 0.0303, 'mag_L1': 0.0329} 88 s
+[] ADMM recon: 1.3809e+05
+[] ADMM recon: 1.3809e+05
+[] ADMM recon: 1.0111e+05
+[] ADMM recon: 1.4961e+05
+[] ADMM recon: 9.9074e+04
+mat (768, 768) 2 {'mag_L0': 1.0304, 'mag_L1': 1.0268} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 4.5251e+02
+[] ADMM recon: 4.5251e+02
+[] ADMM recon: 4.5787e+02
+[] ADMM recon: 4.7305e+02
+[] ADMM recon: 4.6277e+02
+mat (768, 768) 2 {'mag_L0': 0.9797, 'mag_L1': 0.9695} {'full': 0.0402, 'mag_L0': 0.0354, 'mag_L1': 0.0349} 5 s
+[] ADMM recon: 1.1803e+05
+[] ADMM recon: 1.1803e+05
+[] ADMM recon: 1.1889e+05
+[] ADMM recon: 1.2935e+05
+[] ADMM recon: 1.1026e+05
+mat (768, 768) 2 {'mag_L0': 1.0225, 'mag_L1': 1.0431} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.7766e+02
+[] ADMM recon: 1.7766e+02
+[] ADMM recon: 2.0695e+02
+[] ADMM recon: 1.9129e+02
+[] ADMM recon: 1.6585e+02
+mat (768, 768) 2 {'mag_L0': 0.9455, 'mag_L1': 0.9654} {'full': 0.0389, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 2.3234e+04
+[] ADMM recon: 2.3234e+04
+[] ADMM recon: 2.5325e+04
+[] ADMM recon: 2.5887e+04
+[] ADMM recon: 2.4934e+04
+mat (3072, 768) 2 {'mag_L0': 0.9622, 'mag_L1': 0.963} {'full': 0.0402, 'mag_L0': 0.028, 'mag_L1': 0.0315} 15 s
+[] ADMM recon: 5.4761e+02
+[] ADMM recon: 5.4761e+02
+[] ADMM recon: 5.7761e+02
+[] ADMM recon: 5.8653e+02
+[] ADMM recon: 5.7866e+02
+mat (768, 3072) 2 {'mag_L0': 0.9427, 'mag_L1': 0.9424} {'full': 0.0415, 'mag_L0': 0.0287, 'mag_L1': 0.0312} 93 s
+[] ADMM recon: 2.8628e+05
+[] ADMM recon: 2.8628e+05
+[] ADMM recon: 1.0541e+05
+[] ADMM recon: 2.9549e+05
+[] ADMM recon: 1.0173e+05
+mat (768, 768) 2 {'mag_L0': 1.0031, 'mag_L1': 1.0256} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 9.3112e+02
+[] ADMM recon: 9.3112e+02
+[] ADMM recon: 9.3372e+02
+[] ADMM recon: 1.0091e+03
+[] ADMM recon: 9.1512e+02
+mat (768, 768) 2 {'mag_L0': 0.9525, 'mag_L1': 0.9577} {'full': 0.0389, 'mag_L0': 0.0332, 'mag_L1': 0.0334} 5 s
+[] ADMM recon: 1.4473e+05
+[] ADMM recon: 1.4473e+05
+[] ADMM recon: 1.4983e+05
+[] ADMM recon: 1.6159e+05
+[] ADMM recon: 1.3853e+05
+mat (768, 768) 2 {'mag_L0': 0.9894, 'mag_L1': 1.0073} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.4851e+02
+[] ADMM recon: 2.4851e+02
+[] ADMM recon: 2.7625e+02
+[] ADMM recon: 2.6614e+02
+[] ADMM recon: 2.6086e+02
+mat (768, 768) 2 {'mag_L0': 0.9445, 'mag_L1': 0.9674} {'full': 0.0402, 'mag_L0': 0.0415, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 3.0793e+04
+[] ADMM recon: 3.0793e+04
+[] ADMM recon: 3.3734e+04
+[] ADMM recon: 3.4093e+04
+[] ADMM recon: 3.2884e+04
+mat (3072, 768) 2 {'mag_L0': 0.961, 'mag_L1': 0.9622} {'full': 0.0402, 'mag_L0': 0.0315, 'mag_L1': 0.0335} 15 s
+[] ADMM recon: 6.9142e+02
+[] ADMM recon: 6.9142e+02
+[] ADMM recon: 7.2446e+02
+[] ADMM recon: 1.0715e+03
+[] ADMM recon: 7.2864e+02
+mat (768, 3072) 2 {'mag_L0': 0.9507, 'mag_L1': 0.9548} {'full': 0.0421, 'mag_L0': 0.0336, 'mag_L1': 0.0372} 92 s
+[] ADMM recon: 2.1424e+05
+[] ADMM recon: 2.1424e+05
+[] ADMM recon: 1.4093e+05
+[] ADMM recon: 2.9515e+05
+[] ADMM recon: 1.3885e+05
+mat (768, 768) 2 {'mag_L0': 0.9614, 'mag_L1': 0.9623} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 9.4286e+02
+[] ADMM recon: 9.4286e+02
+[] ADMM recon: 9.5188e+02
+[] ADMM recon: 1.0070e+03
+[] ADMM recon: 9.8096e+02
+mat (768, 768) 2 {'mag_L0': 0.9839, 'mag_L1': 0.974} {'full': 0.0389, 'mag_L0': 0.0358, 'mag_L1': 0.0363} 5 s
+[] ADMM recon: 1.5638e+05
+[] ADMM recon: 1.5638e+05
+[] ADMM recon: 1.6486e+05
+[] ADMM recon: 1.7603e+05
+[] ADMM recon: 1.5247e+05
+mat (768, 768) 2 {'mag_L0': 0.9702, 'mag_L1': 0.9988} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.3841e+02
+[] ADMM recon: 3.3841e+02
+[] ADMM recon: 3.5691e+02
+[] ADMM recon: 3.9744e+02
+[] ADMM recon: 3.8804e+02
+mat (768, 768) 2 {'mag_L0': 0.9385, 'mag_L1': 0.9602} {'full': 0.0415, 'mag_L0': 0.0415, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 4.2433e+04
+[] ADMM recon: 4.2433e+04
+[] ADMM recon: 4.6397e+04
+[] ADMM recon: 4.7082e+04
+[] ADMM recon: 4.5639e+04
+mat (3072, 768) 2 {'mag_L0': 0.9612, 'mag_L1': 0.9592} {'full': 0.0402, 'mag_L0': 0.0362, 'mag_L1': 0.0356} 15 s
+[] ADMM recon: 1.0650e+03
+[] ADMM recon: 1.0650e+03
+[] ADMM recon: 1.1145e+03
+[] ADMM recon: 1.1434e+03
+[] ADMM recon: 1.6379e+03
+mat (768, 3072) 2 {'mag_L0': 0.9504, 'mag_L1': 0.9525} {'full': 0.0419, 'mag_L0': 0.0359, 'mag_L1': 0.0373} 92 s
+[] ADMM recon: 2.0539e+05
+[] ADMM recon: 2.0539e+05
+[] ADMM recon: 1.2522e+05
+[] ADMM recon: 2.5633e+05
+[] ADMM recon: 1.0910e+05
+mat (768, 768) 2 {'mag_L0': 0.9717, 'mag_L1': 0.9901} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.2027e+03
+[] ADMM recon: 1.2027e+03
+[] ADMM recon: 1.2227e+03
+[] ADMM recon: 1.2737e+03
+[] ADMM recon: 1.2533e+03
+mat (768, 768) 2 {'mag_L0': 0.9837, 'mag_L1': 0.9638} {'full': 0.0389, 'mag_L0': 0.0361, 'mag_L1': 0.0371} 5 s
+[] ADMM recon: 1.6014e+05
+[] ADMM recon: 1.6014e+05
+[] ADMM recon: 1.4927e+05
+[] ADMM recon: 1.7282e+05
+[] ADMM recon: 1.5765e+05
+mat (768, 768) 2 {'mag_L0': 0.9615, 'mag_L1': 0.9853} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 6.3269e+02
+[] ADMM recon: 6.3269e+02
+[] ADMM recon: 7.1751e+02
+[] ADMM recon: 6.8291e+02
+[] ADMM recon: 6.7300e+02
+mat (768, 768) 2 {'mag_L0': 0.9183, 'mag_L1': 0.9499} {'full': 0.0402, 'mag_L0': 0.0415, 'mag_L1': 0.0415} 5 s
+[] ADMM recon: 5.2983e+04
+[] ADMM recon: 5.2983e+04
+[] ADMM recon: 5.4593e+04
+[] ADMM recon: 5.6289e+04
+[] ADMM recon: 5.5335e+04
+mat (3072, 768) 2 {'mag_L0': 0.9612, 'mag_L1': 0.9608} {'full': 0.0402, 'mag_L0': 0.0313, 'mag_L1': 0.0316} 15 s
+[] ADMM recon: 1.5833e+03
+[] ADMM recon: 1.5833e+03
+[] ADMM recon: 1.6556e+03
+[] ADMM recon: 1.6970e+03
+[] ADMM recon: 1.6619e+03
+mat (768, 3072) 2 {'mag_L0': 0.951, 'mag_L1': 0.9507} {'full': 0.0423, 'mag_L0': 0.0406, 'mag_L1': 0.0413} 91 s
+[] ADMM recon: 1.1153e+05
+[] ADMM recon: 1.1153e+05
+[] ADMM recon: 9.1471e+04
+[] ADMM recon: 1.2068e+05
+[] ADMM recon: 8.1177e+04
+mat (768, 768) 2 {'mag_L0': 0.9745, 'mag_L1': 0.9953} {'full': 0.0389, 'mag_L0': 0.0382, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.0232e+03
+[] ADMM recon: 1.0232e+03
+[] ADMM recon: 1.0453e+03
+[] ADMM recon: 1.0792e+03
+[] ADMM recon: 1.0511e+03
+mat (768, 768) 2 {'mag_L0': 0.9817, 'mag_L1': 0.9696} {'full': 0.0402, 'mag_L0': 0.0316, 'mag_L1': 0.0326} 5 s
+[] ADMM recon: 1.3489e+05
+[] ADMM recon: 1.3489e+05
+[] ADMM recon: 1.2273e+05
+[] ADMM recon: 1.5003e+05
+[] ADMM recon: 1.2193e+05
+mat (768, 768) 2 {'mag_L0': 0.9653, 'mag_L1': 0.9858} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 8.0482e+02
+[] ADMM recon: 8.0482e+02
+[] ADMM recon: 8.7265e+02
+[] ADMM recon: 7.9003e+02
+[] ADMM recon: 8.4488e+02
+mat (768, 768) 2 {'mag_L0': 0.9551, 'mag_L1': 0.9599} {'full': 0.0428, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 5 s
+[] ADMM recon: 6.6709e+04
+[] ADMM recon: 6.6709e+04
+[] ADMM recon: 6.8149e+04
+[] ADMM recon: 7.0796e+04
+[] ADMM recon: 6.9367e+04
+mat (3072, 768) 2 {'mag_L0': 0.9726, 'mag_L1': 0.9677} {'full': 0.0402, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 15 s
+[] ADMM recon: 2.5070e+03
+[] ADMM recon: 2.5070e+03
+[] ADMM recon: 2.6145e+03
+[] ADMM recon: 2.7259e+03
+[] ADMM recon: 2.6229e+03
+mat (768, 3072) 2 {'mag_L0': 0.9584, 'mag_L1': 0.9587} {'full': 0.0425, 'mag_L0': 0.0403, 'mag_L1': 0.0406} 92 s
+[] ADMM recon: 1.5959e+05
+[] ADMM recon: 1.5959e+05
+[] ADMM recon: 1.4596e+05
+[] ADMM recon: 1.6708e+05
+[] ADMM recon: 1.1437e+05
+mat (768, 768) 2 {'mag_L0': 0.9652, 'mag_L1': 0.9877} {'full': 0.0402, 'mag_L0': 0.0346, 'mag_L1': 0.0382} 5 s
+[] ADMM recon: 2.0010e+03
+[] ADMM recon: 2.0010e+03
+[] ADMM recon: 2.0494e+03
+[] ADMM recon: 2.1585e+03
+[] ADMM recon: 2.1273e+03
+mat (768, 768) 2 {'mag_L0': 0.975, 'mag_L1': 0.9638} {'full': 0.0389, 'mag_L0': 0.0271, 'mag_L1': 0.0263} 5 s
+[] ADMM recon: 1.0510e+05
+[] ADMM recon: 1.0510e+05
+[] ADMM recon: 1.0761e+05
+[] ADMM recon: 1.1434e+05
+[] ADMM recon: 1.0613e+05
+mat (768, 768) 2 {'mag_L0': 0.9582, 'mag_L1': 0.9678} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.3507e+03
+[] ADMM recon: 1.3507e+03
+[] ADMM recon: 1.4456e+03
+[] ADMM recon: 1.4721e+03
+[] ADMM recon: 1.3728e+03
+mat (768, 768) 2 {'mag_L0': 0.9747, 'mag_L1': 0.991} {'full': 0.0454, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 5 s
+[] ADMM recon: 7.6643e+04
+[] ADMM recon: 7.6643e+04
+[] ADMM recon: 7.8141e+04
+[] ADMM recon: 8.3184e+04
+[] ADMM recon: 7.9261e+04
+mat (3072, 768) 2 {'mag_L0': 0.9647, 'mag_L1': 0.9613} {'full': 0.0389, 'mag_L0': 0.0346, 'mag_L1': 0.0341} 15 s
+[] ADMM recon: 4.2315e+03
+[] ADMM recon: 4.2315e+03
+[] ADMM recon: 4.6437e+03
+[] ADMM recon: 4.7433e+03
+[] ADMM recon: 4.5516e+03
+mat (768, 3072) 2 {'mag_L0': 0.9587, 'mag_L1': 0.9554} {'full': 0.0409, 'mag_L0': 0.0359, 'mag_L1': 0.0386} 92 s
+summary 2 {"n": 72, "bits_mean": {"full": 2.276280709254889, "mag_L0": 2.271954689496829, "mag_L1": 2.2727912031574014}, "bits_S_median": {"full": 0.04022216796875, "mag_L0": 0.038920084635416664, "mag_L1": 0.038920084635416664}, "support_shared_L0_median": 0.23661016892824974, "full_vs_mag_L0": {"median": 0.9633244885653407, "below_1": 62, "min": 0.9183232534661782, "max": 1.0411275126765813, "by_type": {"fc1": 0.9636132142995083, "fc2": 0.9489912761993498, "k_proj": 0.9837467535478458, "out_proj": 0.9450384846177367, "q_proj": 0.9685908594017376, "v_proj": 0.9683575369864139}}, "full_vs_mag_L1": {"median": 0.9662246820376745, "below_1": 61, "min": 0.9424098754198849, "max": 1.0548569354239221, "by_type": {"fc1": 0.9626103898947511, "fc2": 0.9536735655661683, "k_proj": 0.9972870979193427, "out_proj": 0.9623416313649956, "q_proj": 0.9922870517289347, "v_proj": 0.9654362904305396}}}
+escrito results/compare_s_choice_s42.json 2 2116 s
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 15791.26it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=16, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 1.6013e+04
+[] ADMM recon: 1.6013e+04
+[] ADMM recon: 1.6981e+04
+[] ADMM recon: 1.8348e+04
+[] ADMM recon: 1.6076e+04
+mat (768, 768) 3 {'mag_L0': 0.9479, 'mag_L1': 0.9892} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 4.1326e+02
+[] ADMM recon: 4.1326e+02
+[] ADMM recon: 4.5455e+02
+[] ADMM recon: 4.5787e+02
+[] ADMM recon: 4.3409e+02
+mat (768, 768) 3 {'mag_L0': 0.909, 'mag_L1': 0.9529} {'full': 0.0415, 'mag_L0': 0.0415, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 2.0290e+04
+[] ADMM recon: 2.0290e+04
+[] ADMM recon: 2.1854e+04
+[] ADMM recon: 2.2762e+04
+[] ADMM recon: 2.0940e+04
+mat (768, 768) 3 {'mag_L0': 0.9237, 'mag_L1': 0.9737} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 6 s
+[] ADMM recon: 7.2418e+00
+[] ADMM recon: 7.2418e+00
+[] ADMM recon: 7.9061e+00
+[] ADMM recon: 8.9197e+00
+[] ADMM recon: 7.5220e+00
+mat (768, 768) 3 {'mag_L0': 0.8927, 'mag_L1': 0.9458} {'full': 0.0454, 'mag_L0': 0.0331, 'mag_L1': 0.0371} 5 s
+[] ADMM recon: 2.3661e+03
+[] ADMM recon: 2.3661e+03
+[] ADMM recon: 2.4592e+03
+[] ADMM recon: 2.7453e+03
+[] ADMM recon: 2.4507e+03
+mat (3072, 768) 3 {'mag_L0': 0.9523, 'mag_L1': 0.9599} {'full': 0.0454, 'mag_L0': 0.0439, 'mag_L1': 0.0448} 15 s
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.0998e+01
+[-pairswap] round 1: flips=898, recon=4.0908e+01, time=0.1s
+[-pairswap] round 2: flips=344, recon=4.0898e+01, time=0.2s
+[-pairswap] round 3: flips=266, recon=4.0890e+01, time=0.4s
+[-pairswap] round 4: flips=392, recon=4.0883e+01, time=0.5s
+[-pairswap] round 5: flips=249, recon=4.0878e+01, time=0.6s
+[-pairswap] FINAL: recon=4.0878e+01, total_flips=2149, time=0.6s
+[] ADMM recon: 4.0878e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.0998e+01
+[-pairswap] round 1: flips=770, recon=4.0919e+01, time=0.1s
+[-pairswap] round 2: flips=308, recon=4.0904e+01, time=0.3s
+[-pairswap] round 3: flips=380, recon=4.0894e+01, time=0.4s
+[-pairswap] round 4: flips=246, recon=4.0888e+01, time=0.5s
+[-pairswap] round 5: flips=251, recon=4.0882e+01, time=0.6s
+[-pairswap] FINAL: recon=4.0882e+01, total_flips=1955, time=0.6s
+[] ADMM recon: 4.0882e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.5201e+01
+[-pairswap] round 1: flips=723, recon=4.5146e+01, time=0.1s
+[-pairswap] round 2: flips=831, recon=4.5001e+01, time=0.2s
+[-pairswap] round 3: flips=327, recon=4.4994e+01, time=0.4s
+[-pairswap] round 4: flips=415, recon=4.4986e+01, time=0.5s
+[-pairswap] round 5: flips=611, recon=4.4979e+01, time=0.6s
+[-pairswap] FINAL: recon=4.4979e+01, total_flips=2907, time=0.6s
+[] ADMM recon: 4.4979e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.0365e+01
+[-pairswap] round 1: flips=677, recon=5.0300e+01, time=0.1s
+[-pairswap] round 2: flips=466, recon=5.0286e+01, time=0.3s
+[-pairswap] round 3: flips=339, recon=5.0276e+01, time=0.4s
+[-pairswap] round 4: flips=413, recon=5.0267e+01, time=0.5s
+[-pairswap] round 5: flips=438, recon=5.0261e+01, time=0.6s
+[-pairswap] FINAL: recon=5.0261e+01, total_flips=2333, time=0.6s
+[] ADMM recon: 5.0261e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.4350e+01
+[-pairswap] round 1: flips=756, recon=4.4280e+01, time=0.1s
+[-pairswap] round 2: flips=435, recon=4.4261e+01, time=0.2s
+[-pairswap] round 3: flips=419, recon=4.4251e+01, time=0.4s
+[-pairswap] round 4: flips=273, recon=4.4245e+01, time=0.5s
+[-pairswap] round 5: flips=211, recon=4.4240e+01, time=0.6s
+[-pairswap] FINAL: recon=4.4240e+01, total_flips=2094, time=0.6s
+[] ADMM recon: 4.4240e+01
+mat (768, 3072) 3 {'mag_L0': 0.9248, 'mag_L1': 0.9332} {'full': 0.0423, 'mag_L0': 0.0276, 'mag_L1': 0.0346} 141 s
+[] ADMM recon: 6.7103e+03
+[] ADMM recon: 6.7103e+03
+[] ADMM recon: 6.9647e+03
+[] ADMM recon: 7.3600e+03
+[] ADMM recon: 6.6027e+03
+mat (768, 768) 3 {'mag_L0': 0.9433, 'mag_L1': 0.9935} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.5764e+02
+[] ADMM recon: 1.5764e+02
+[] ADMM recon: 1.7734e+02
+[] ADMM recon: 1.6696e+02
+[] ADMM recon: 1.6471e+02
+mat (768, 768) 3 {'mag_L0': 0.8826, 'mag_L1': 0.949} {'full': 0.0402, 'mag_L0': 0.0347, 'mag_L1': 0.0364} 5 s
+[] ADMM recon: 7.6108e+03
+[] ADMM recon: 7.6108e+03
+[] ADMM recon: 8.0443e+03
+[] ADMM recon: 8.4296e+03
+[] ADMM recon: 7.5941e+03
+mat (768, 768) 3 {'mag_L0': 0.9216, 'mag_L1': 0.9811} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 7.3574e+00
+[] ADMM recon: 7.3574e+00
+[] ADMM recon: 7.4690e+00
+[] ADMM recon: 9.2284e+00
+[] ADMM recon: 7.1715e+00
+mat (768, 768) 3 {'mag_L0': 0.9956, 'mag_L1': 1.0489} {'full': 0.0412, 'mag_L0': 0.0269, 'mag_L1': 0.0284} 5 s
+[] ADMM recon: 4.5093e+03
+[] ADMM recon: 4.5093e+03
+[] ADMM recon: 4.8071e+03
+[] ADMM recon: 5.1475e+03
+[] ADMM recon: 4.6689e+03
+mat (3072, 768) 3 {'mag_L0': 0.9217, 'mag_L1': 0.9504} {'full': 0.0415, 'mag_L0': 0.024, 'mag_L1': 0.027} 14 s
+[] ADMM recon: 4.0155e+01
+[] ADMM recon: 4.0155e+01
+[] ADMM recon: 4.5473e+01
+[] ADMM recon: 4.6185e+01
+[] ADMM recon: 4.4277e+01
+mat (768, 3072) 3 {'mag_L0': 0.8939, 'mag_L1': 0.9126} {'full': 0.0419, 'mag_L0': 0.0246, 'mag_L1': 0.0327} 84 s
+[] ADMM recon: 8.6863e+03
+[] ADMM recon: 8.6863e+03
+[] ADMM recon: 9.7854e+03
+[] ADMM recon: 9.5438e+03
+[] ADMM recon: 9.3749e+03
+mat (768, 768) 3 {'mag_L0': 0.8899, 'mag_L1': 0.9357} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 5.9599e+01
+[] ADMM recon: 5.9599e+01
+[] ADMM recon: 6.5609e+01
+[] ADMM recon: 6.4552e+01
+[] ADMM recon: 6.1674e+01
+mat (768, 768) 3 {'mag_L0': 0.8941, 'mag_L1': 0.9478} {'full': 0.0402, 'mag_L0': 0.028, 'mag_L1': 0.0319} 5 s
+[] ADMM recon: 1.3308e+04
+[] ADMM recon: 1.3308e+04
+[] ADMM recon: 1.5210e+04
+[] ADMM recon: 1.4491e+04
+[] ADMM recon: 1.4095e+04
+mat (768, 768) 3 {'mag_L0': 0.8752, 'mag_L1': 0.9463} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 8.5414e+00
+[] ADMM recon: 8.5414e+00
+[] ADMM recon: 9.6765e+00
+[] ADMM recon: 1.0030e+01
+[] ADMM recon: 9.1204e+00
+mat (768, 768) 3 {'mag_L0': 0.8836, 'mag_L1': 0.9341} {'full': 0.0441, 'mag_L0': 0.0384, 'mag_L1': 0.04} 5 s
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.4272e+03
+[-pairswap] round 1: flips=524, recon=4.4227e+03, time=0.0s
+[-pairswap] round 2: flips=166, recon=4.4218e+03, time=0.1s
+[-pairswap] round 3: flips=172, recon=4.4208e+03, time=0.1s
+[-pairswap] round 4: flips=82, recon=4.4203e+03, time=0.1s
+[-pairswap] round 5: flips=97, recon=4.4197e+03, time=0.2s
+[-pairswap] FINAL: recon=4.4197e+03, total_flips=1041, time=0.2s
+[] ADMM recon: 4.4197e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.4272e+03
+[-pairswap] round 1: flips=577, recon=4.4225e+03, time=0.0s
+[-pairswap] round 2: flips=84, recon=4.4219e+03, time=0.1s
+[-pairswap] round 3: flips=217, recon=4.4209e+03, time=0.1s
+[-pairswap] round 4: flips=128, recon=4.4201e+03, time=0.1s
+[-pairswap] round 5: flips=68, recon=4.4197e+03, time=0.2s
+[-pairswap] FINAL: recon=4.4197e+03, total_flips=1074, time=0.2s
+[] ADMM recon: 4.4197e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.6208e+03
+[-pairswap] round 1: flips=308, recon=4.6178e+03, time=0.0s
+[-pairswap] round 2: flips=238, recon=4.6162e+03, time=0.1s
+[-pairswap] round 3: flips=118, recon=4.6155e+03, time=0.1s
+[-pairswap] round 4: flips=149, recon=4.6144e+03, time=0.1s
+[-pairswap] round 5: flips=190, recon=4.6135e+03, time=0.2s
+[-pairswap] FINAL: recon=4.6135e+03, total_flips=1003, time=0.2s
+[] ADMM recon: 4.6135e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.2377e+03
+[-pairswap] round 1: flips=523, recon=5.2328e+03, time=0.0s
+[-pairswap] round 2: flips=125, recon=5.2319e+03, time=0.1s
+[-pairswap] round 3: flips=205, recon=5.2307e+03, time=0.1s
+[-pairswap] round 4: flips=161, recon=5.2295e+03, time=0.1s
+[-pairswap] round 5: flips=36, recon=5.2290e+03, time=0.1s
+[-pairswap] FINAL: recon=5.2290e+03, total_flips=1050, time=0.1s
+[] ADMM recon: 5.2290e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.5447e+03
+[-pairswap] round 1: flips=283, recon=4.5423e+03, time=0.0s
+[-pairswap] round 2: flips=164, recon=4.5413e+03, time=0.1s
+[-pairswap] round 3: flips=222, recon=4.5401e+03, time=0.1s
+[-pairswap] round 4: flips=176, recon=4.5391e+03, time=0.1s
+[-pairswap] round 5: flips=63, recon=4.5386e+03, time=0.1s
+[-pairswap] FINAL: recon=4.5386e+03, total_flips=908, time=0.1s
+[] ADMM recon: 4.5386e+03
+mat (3072, 768) 3 {'mag_L0': 0.9581, 'mag_L1': 0.9749} {'full': 0.0436, 'mag_L0': 0.0319, 'mag_L1': 0.0337} 18 s
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.8773e+01
+[-pairswap] round 1: flips=10321, recon=3.8750e+01, time=0.1s
+[-pairswap] round 2: flips=9215, recon=3.8732e+01, time=0.2s
+[-pairswap] round 3: flips=6474, recon=3.8721e+01, time=0.3s
+[-pairswap] round 4: flips=8569, recon=3.8708e+01, time=0.4s
+[-pairswap] round 5: flips=6093, recon=3.8697e+01, time=0.5s
+[-pairswap] FINAL: recon=3.8697e+01, total_flips=40672, time=0.5s
+[] ADMM recon: 3.8697e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.8773e+01
+[-pairswap] round 1: flips=9197, recon=3.8750e+01, time=0.1s
+[-pairswap] round 2: flips=9149, recon=3.8733e+01, time=0.2s
+[-pairswap] round 3: flips=8652, recon=3.8718e+01, time=0.3s
+[-pairswap] round 4: flips=8533, recon=3.8704e+01, time=0.4s
+[-pairswap] round 5: flips=6948, recon=3.8692e+01, time=0.5s
+[-pairswap] FINAL: recon=3.8692e+01, total_flips=42479, time=0.5s
+[] ADMM recon: 3.8692e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.2062e+01
+[-pairswap] round 1: flips=10399, recon=4.2038e+01, time=0.1s
+[-pairswap] round 2: flips=10924, recon=4.2016e+01, time=0.2s
+[-pairswap] round 3: flips=10023, recon=4.2000e+01, time=0.3s
+[-pairswap] round 4: flips=7578, recon=4.1986e+01, time=0.5s
+[-pairswap] round 5: flips=6445, recon=4.1974e+01, time=0.6s
+[-pairswap] FINAL: recon=4.1974e+01, total_flips=45369, time=0.6s
+[] ADMM recon: 4.1974e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.2852e+01
+[-pairswap] round 1: flips=11294, recon=4.2827e+01, time=0.1s
+[-pairswap] round 2: flips=10592, recon=4.2804e+01, time=0.2s
+[-pairswap] round 3: flips=8004, recon=4.2788e+01, time=0.3s
+[-pairswap] round 4: flips=8473, recon=4.2774e+01, time=0.5s
+[-pairswap] round 5: flips=5580, recon=4.2763e+01, time=0.6s
+[-pairswap] FINAL: recon=4.2763e+01, total_flips=43943, time=0.6s
+[] ADMM recon: 4.2763e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=4.1832e+01
+[-pairswap] round 1: flips=10039, recon=4.1806e+01, time=0.1s
+[-pairswap] round 2: flips=10438, recon=4.1787e+01, time=0.2s
+[-pairswap] round 3: flips=9144, recon=4.1769e+01, time=0.3s
+[-pairswap] round 4: flips=6504, recon=4.1755e+01, time=0.4s
+[-pairswap] round 5: flips=6544, recon=4.1742e+01, time=0.5s
+[-pairswap] FINAL: recon=4.1742e+01, total_flips=42669, time=0.5s
+[] ADMM recon: 4.1742e+01
+mat (768, 3072) 3 {'mag_L0': 0.8938, 'mag_L1': 0.9291} {'full': 0.0422, 'mag_L0': 0.0281, 'mag_L1': 0.0315} 108 s
+[] ADMM recon: 6.4045e+03
+[] ADMM recon: 6.4045e+03
+[] ADMM recon: 7.0444e+03
+[] ADMM recon: 6.8645e+03
+[] ADMM recon: 6.5825e+03
+mat (768, 768) 3 {'mag_L0': 0.9008, 'mag_L1': 0.9632} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.6466e+01
+[] ADMM recon: 3.6466e+01
+[] ADMM recon: 3.9334e+01
+[] ADMM recon: 3.9368e+01
+[] ADMM recon: 3.8096e+01
+mat (768, 768) 3 {'mag_L0': 0.9202, 'mag_L1': 0.9511} {'full': 0.0402, 'mag_L0': 0.0257, 'mag_L1': 0.0298} 5 s
+[] ADMM recon: 1.2870e+04
+[] ADMM recon: 1.2870e+04
+[] ADMM recon: 1.4455e+04
+[] ADMM recon: 1.3667e+04
+[] ADMM recon: 1.3231e+04
+mat (768, 768) 3 {'mag_L0': 0.898, 'mag_L1': 0.967} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.0871e+01
+[] ADMM recon: 1.0871e+01
+[] ADMM recon: 1.2291e+01
+[] ADMM recon: 1.1825e+01
+[] ADMM recon: 1.1397e+01
+mat (768, 768) 3 {'mag_L0': 0.8908, 'mag_L1': 0.9507} {'full': 0.0415, 'mag_L0': 0.0401, 'mag_L1': 0.0415} 5 s
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.3450e+03
+[-pairswap] round 1: flips=401, recon=3.3433e+03, time=0.0s
+[-pairswap] round 2: flips=204, recon=3.3425e+03, time=0.1s
+[-pairswap] round 3: flips=214, recon=3.3418e+03, time=0.1s
+[-pairswap] round 4: flips=71, recon=3.3415e+03, time=0.1s
+[-pairswap] round 5: flips=122, recon=3.3410e+03, time=0.2s
+[-pairswap] FINAL: recon=3.3410e+03, total_flips=1012, time=0.2s
+[] ADMM recon: 3.3410e+03
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.3450e+03
+[-pairswap] round 1: flips=330, recon=3.3430e+03, time=0.0s
+[-pairswap] round 2: flips=133, recon=3.3424e+03, time=0.1s
+[-pairswap] round 3: flips=234, recon=3.3417e+03, time=0.1s
+[-pairswap] round 4: flips=304, recon=3.3406e+03, time=0.1s
+[-pairswap] round 5: flips=140, recon=3.3402e+03, time=0.2s
+[-pairswap] FINAL: recon=3.3402e+03, total_flips=1141, time=0.2s
+[] ADMM recon: 3.3402e+03
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.5133e+03
+[-pairswap] round 1: flips=455, recon=3.5112e+03, time=0.0s
+[-pairswap] round 2: flips=138, recon=3.5106e+03, time=0.1s
+[-pairswap] round 3: flips=147, recon=3.5100e+03, time=0.1s
+[-pairswap] round 4: flips=189, recon=3.5092e+03, time=0.1s
+[-pairswap] round 5: flips=112, recon=3.5088e+03, time=0.2s
+[-pairswap] FINAL: recon=3.5088e+03, total_flips=1041, time=0.2s
+[] ADMM recon: 3.5088e+03
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.8741e+03
+[-pairswap] round 1: flips=403, recon=3.8716e+03, time=0.0s
+[-pairswap] round 2: flips=224, recon=3.8703e+03, time=0.1s
+[-pairswap] round 3: flips=198, recon=3.8696e+03, time=0.1s
+[-pairswap] round 4: flips=134, recon=3.8689e+03, time=0.1s
+[-pairswap] round 5: flips=241, recon=3.8679e+03, time=0.2s
+[-pairswap] FINAL: recon=3.8679e+03, total_flips=1200, time=0.2s
+[] ADMM recon: 3.8679e+03
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.4851e+03
+[-pairswap] round 1: flips=518, recon=3.4827e+03, time=0.0s
+[-pairswap] round 2: flips=235, recon=3.4818e+03, time=0.1s
+[-pairswap] round 3: flips=392, recon=3.4805e+03, time=0.1s
+[-pairswap] round 4: flips=191, recon=3.4798e+03, time=0.1s
+[-pairswap] round 5: flips=100, recon=3.4795e+03, time=0.2s
+[-pairswap] FINAL: recon=3.4795e+03, total_flips=1436, time=0.2s
+[] ADMM recon: 3.4795e+03
+mat (3072, 768) 3 {'mag_L0': 0.9285, 'mag_L1': 0.9461} {'full': 0.0424, 'mag_L0': 0.0382, 'mag_L1': 0.0397} 19 s
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.0289e+01
+[-pairswap] round 1: flips=12773, recon=3.0275e+01, time=0.1s
+[-pairswap] round 2: flips=10327, recon=3.0263e+01, time=0.2s
+[-pairswap] round 3: flips=6904, recon=3.0256e+01, time=0.3s
+[-pairswap] round 4: flips=7320, recon=3.0249e+01, time=0.4s
+[-pairswap] round 5: flips=5002, recon=3.0244e+01, time=0.5s
+[-pairswap] FINAL: recon=3.0244e+01, total_flips=42326, time=0.5s
+[] ADMM recon: 3.0244e+01
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.0289e+01
+[-pairswap] round 1: flips=11808, recon=3.0275e+01, time=0.1s
+[-pairswap] round 2: flips=9996, recon=3.0264e+01, time=0.2s
+[-pairswap] round 3: flips=9208, recon=3.0255e+01, time=0.4s
+[-pairswap] round 4: flips=7236, recon=3.0249e+01, time=0.5s
+[-pairswap] round 5: flips=5449, recon=3.0244e+01, time=0.6s
+[-pairswap] FINAL: recon=3.0244e+01, total_flips=43697, time=0.6s
+[] ADMM recon: 3.0244e+01
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.4277e+01
+[-pairswap] round 1: flips=14081, recon=3.4259e+01, time=0.1s
+[-pairswap] round 2: flips=9612, recon=3.4247e+01, time=0.2s
+[-pairswap] round 3: flips=8809, recon=3.4239e+01, time=0.3s
+[-pairswap] round 4: flips=7175, recon=3.4232e+01, time=0.3s
+[-pairswap] round 5: flips=5801, recon=3.4227e+01, time=0.4s
+[-pairswap] FINAL: recon=3.4227e+01, total_flips=45478, time=0.4s
+[] ADMM recon: 3.4227e+01
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.2424e+01
+[-pairswap] round 1: flips=12676, recon=3.2409e+01, time=0.1s
+[-pairswap] round 2: flips=9833, recon=3.2397e+01, time=0.2s
+[-pairswap] round 3: flips=9704, recon=3.2388e+01, time=0.4s
+[-pairswap] round 4: flips=6430, recon=3.2382e+01, time=0.5s
+[-pairswap] round 5: flips=5758, recon=3.2376e+01, time=0.6s
+[-pairswap] FINAL: recon=3.2376e+01, total_flips=44401, time=0.6s
+[] ADMM recon: 3.2376e+01
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=3.2609e+01
+[-pairswap] round 1: flips=10094, recon=3.2596e+01, time=0.1s
+[-pairswap] round 2: flips=12950, recon=3.2583e+01, time=0.2s
+[-pairswap] round 3: flips=9099, recon=3.2573e+01, time=0.2s
+[-pairswap] round 4: flips=6518, recon=3.2567e+01, time=0.3s
+[-pairswap] round 5: flips=5307, recon=3.2562e+01, time=0.4s
+[-pairswap] FINAL: recon=3.2562e+01, total_flips=43968, time=0.4s
+[] ADMM recon: 3.2562e+01
+mat (768, 3072) 3 {'mag_L0': 0.9011, 'mag_L1': 0.9319} {'full': 0.0418, 'mag_L0': 0.0385, 'mag_L1': 0.0398} 100 s
+[] ADMM recon: 1.4336e+04
+[] ADMM recon: 1.4336e+04
+[] ADMM recon: 1.8329e+04
+[] ADMM recon: 1.4895e+04
+[] ADMM recon: 1.7008e+04
+mat (768, 768) 3 {'mag_L0': 0.9205, 'mag_L1': 0.9719} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 6.8902e+01
+[] ADMM recon: 6.8902e+01
+[] ADMM recon: 7.3659e+01
+[] ADMM recon: 7.5857e+01
+[] ADMM recon: 7.7137e+01
+mat (768, 768) 3 {'mag_L0': 0.9338, 'mag_L1': 0.922} {'full': 0.0389, 'mag_L0': 0.0326, 'mag_L1': 0.0321} 4 s
+[] ADMM recon: 1.9223e+04
+[] ADMM recon: 1.9223e+04
+[] ADMM recon: 2.1653e+04
+[] ADMM recon: 2.0652e+04
+[] ADMM recon: 1.9881e+04
+mat (768, 768) 3 {'mag_L0': 0.8951, 'mag_L1': 0.9636} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 1.6231e+01
+[] ADMM recon: 1.6231e+01
+[] ADMM recon: 1.8503e+01
+[] ADMM recon: 1.7347e+01
+[] ADMM recon: 1.7173e+01
+mat (768, 768) 3 {'mag_L0': 0.8781, 'mag_L1': 0.9421} {'full': 0.0389, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.9635e+03
+[-pairswap] round 1: flips=169, recon=5.9618e+03, time=0.0s
+[-pairswap] round 2: flips=265, recon=5.9597e+03, time=0.1s
+[-pairswap] round 3: flips=118, recon=5.9590e+03, time=0.1s
+[-pairswap] round 4: flips=157, recon=5.9579e+03, time=0.1s
+[-pairswap] round 5: flips=108, recon=5.9572e+03, time=0.1s
+[-pairswap] FINAL: recon=5.9572e+03, total_flips=817, time=0.1s
+[] ADMM recon: 5.9572e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=5.9635e+03
+[-pairswap] round 1: flips=237, recon=5.9612e+03, time=0.0s
+[-pairswap] round 2: flips=237, recon=5.9596e+03, time=0.1s
+[-pairswap] round 3: flips=133, recon=5.9585e+03, time=0.1s
+[-pairswap] round 4: flips=135, recon=5.9577e+03, time=0.1s
+[-pairswap] round 5: flips=105, recon=5.9570e+03, time=0.1s
+[-pairswap] FINAL: recon=5.9570e+03, total_flips=847, time=0.1s
+[] ADMM recon: 5.9570e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=6.3102e+03
+[-pairswap] round 1: flips=142, recon=6.3086e+03, time=0.0s
+[-pairswap] round 2: flips=310, recon=6.3065e+03, time=0.1s
+[-pairswap] round 3: flips=115, recon=6.3056e+03, time=0.1s
+[-pairswap] round 4: flips=115, recon=6.3048e+03, time=0.1s
+[-pairswap] round 5: flips=99, recon=6.3043e+03, time=0.1s
+[-pairswap] FINAL: recon=6.3043e+03, total_flips=781, time=0.1s
+[] ADMM recon: 6.3043e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=6.6813e+03
+[-pairswap] round 1: flips=404, recon=6.6776e+03, time=0.0s
+[-pairswap] round 2: flips=246, recon=6.6757e+03, time=0.1s
+[-pairswap] round 3: flips=94, recon=6.6748e+03, time=0.1s
+[-pairswap] round 4: flips=63, recon=6.6743e+03, time=0.1s
+[-pairswap] round 5: flips=83, recon=6.6737e+03, time=0.1s
+[-pairswap] FINAL: recon=6.6737e+03, total_flips=890, time=0.1s
+[] ADMM recon: 6.6737e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=6.2310e+03
+[-pairswap] round 1: flips=494, recon=6.2265e+03, time=0.0s
+[-pairswap] round 2: flips=109, recon=6.2256e+03, time=0.1s
+[-pairswap] round 3: flips=62, recon=6.2251e+03, time=0.1s
+[-pairswap] round 4: flips=137, recon=6.2242e+03, time=0.1s
+[-pairswap] round 5: flips=76, recon=6.2238e+03, time=0.1s
+[-pairswap] FINAL: recon=6.2238e+03, total_flips=878, time=0.1s
+[] ADMM recon: 6.2238e+03
+mat (3072, 768) 3 {'mag_L0': 0.919, 'mag_L1': 0.9399} {'full': 0.0426, 'mag_L0': 0.0371, 'mag_L1': 0.0387} 18 s
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=7.8311e+01
+[-pairswap] round 1: flips=10077, recon=7.8183e+01, time=0.1s
+[-pairswap] round 2: flips=10095, recon=7.8152e+01, time=0.3s
+[-pairswap] round 3: flips=9763, recon=7.8126e+01, time=0.4s
+[-pairswap] round 4: flips=9338, recon=7.8100e+01, time=0.5s
+[-pairswap] round 5: flips=8374, recon=7.8079e+01, time=0.6s
+[-pairswap] FINAL: recon=7.8079e+01, total_flips=47647, time=0.6s
+[] ADMM recon: 7.8079e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=7.8311e+01
+[-pairswap] round 1: flips=10410, recon=7.8186e+01, time=0.1s
+[-pairswap] round 2: flips=8274, recon=7.8156e+01, time=0.2s
+[-pairswap] round 3: flips=8480, recon=7.8131e+01, time=0.4s
+[-pairswap] round 4: flips=9119, recon=7.8108e+01, time=0.5s
+[-pairswap] round 5: flips=8427, recon=7.8085e+01, time=0.6s
+[-pairswap] FINAL: recon=7.8085e+01, total_flips=44710, time=0.6s
+[] ADMM recon: 7.8085e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.7446e+01
+[-pairswap] round 1: flips=12486, recon=8.7352e+01, time=0.1s
+[-pairswap] round 2: flips=10718, recon=8.7316e+01, time=0.2s
+[-pairswap] round 3: flips=7395, recon=8.7290e+01, time=0.4s
+[-pairswap] round 4: flips=9290, recon=8.7262e+01, time=0.5s
+[-pairswap] round 5: flips=6449, recon=8.7242e+01, time=0.6s
+[-pairswap] FINAL: recon=8.7242e+01, total_flips=46338, time=0.6s
+[] ADMM recon: 8.7242e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.8036e+01
+[-pairswap] round 1: flips=11277, recon=8.7969e+01, time=0.1s
+[-pairswap] round 2: flips=9208, recon=8.7937e+01, time=0.2s
+[-pairswap] round 3: flips=10075, recon=8.7908e+01, time=0.4s
+[-pairswap] round 4: flips=8388, recon=8.7882e+01, time=0.5s
+[-pairswap] round 5: flips=9901, recon=8.7856e+01, time=0.6s
+[-pairswap] FINAL: recon=8.7856e+01, total_flips=48849, time=0.6s
+[] ADMM recon: 8.7856e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.2956e+01
+[-pairswap] round 1: flips=10934, recon=8.2873e+01, time=0.1s
+[-pairswap] round 2: flips=9959, recon=8.2838e+01, time=0.2s
+[-pairswap] round 3: flips=11287, recon=8.2806e+01, time=0.4s
+[-pairswap] round 4: flips=8464, recon=8.2778e+01, time=0.5s
+[-pairswap] round 5: flips=8910, recon=8.2754e+01, time=0.6s
+[-pairswap] FINAL: recon=8.2754e+01, total_flips=49554, time=0.6s
+[] ADMM recon: 8.2754e+01
+mat (768, 3072) 3 {'mag_L0': 0.9, 'mag_L1': 0.9353} {'full': 0.0418, 'mag_L0': 0.0409, 'mag_L1': 0.041} 131 s
+[] ADMM recon: 1.5091e+04
+[] ADMM recon: 1.5091e+04
+[] ADMM recon: 1.6493e+04
+[] ADMM recon: 1.6243e+04
+[] ADMM recon: 1.5397e+04
+mat (768, 768) 3 {'mag_L0': 0.9043, 'mag_L1': 0.9698} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.3903e+02
+[] ADMM recon: 1.3903e+02
+[] ADMM recon: 1.5165e+02
+[] ADMM recon: 1.4461e+02
+[] ADMM recon: 1.4061e+02
+mat (768, 768) 3 {'mag_L0': 0.9276, 'mag_L1': 0.9598} {'full': 0.0402, 'mag_L0': 0.028, 'mag_L1': 0.0304} 6 s
+[] ADMM recon: 2.3924e+04
+[] ADMM recon: 2.3924e+04
+[] ADMM recon: 2.6163e+04
+[] ADMM recon: 2.5216e+04
+[] ADMM recon: 2.4281e+04
+mat (768, 768) 3 {'mag_L0': 0.9074, 'mag_L1': 0.9767} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.7315e+01
+[] ADMM recon: 2.7315e+01
+[] ADMM recon: 3.1589e+01
+[] ADMM recon: 2.9256e+01
+[] ADMM recon: 2.8878e+01
+mat (768, 768) 3 {'mag_L0': 0.8725, 'mag_L1': 0.9366} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 5.4221e+03
+[] ADMM recon: 5.4221e+03
+[] ADMM recon: 5.9398e+03
+[] ADMM recon: 5.9066e+03
+[] ADMM recon: 5.7911e+03
+mat (3072, 768) 3 {'mag_L0': 0.902, 'mag_L1': 0.9281} {'full': 0.0402, 'mag_L0': 0.0283, 'mag_L1': 0.03} 15 s
+[] ADMM recon: 1.2984e+02
+[] ADMM recon: 1.2984e+02
+[] ADMM recon: 1.4607e+02
+[] ADMM recon: 1.4307e+02
+[] ADMM recon: 1.4176e+02
+mat (768, 3072) 3 {'mag_L0': 0.8919, 'mag_L1': 0.923} {'full': 0.0416, 'mag_L0': 0.0296, 'mag_L1': 0.033} 93 s
+[] ADMM recon: 2.0700e+04
+[] ADMM recon: 2.0700e+04
+[] ADMM recon: 2.6817e+04
+[] ADMM recon: 2.2631e+04
+[] ADMM recon: 2.4573e+04
+mat (768, 768) 3 {'mag_L0': 0.9275, 'mag_L1': 0.9791} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.2174e+02
+[] ADMM recon: 1.2174e+02
+[] ADMM recon: 1.2475e+02
+[] ADMM recon: 1.2892e+02
+[] ADMM recon: 1.2461e+02
+mat (768, 768) 3 {'mag_L0': 0.9713, 'mag_L1': 0.9713} {'full': 0.0402, 'mag_L0': 0.0353, 'mag_L1': 0.0359} 5 s
+[] ADMM recon: 2.4850e+04
+[] ADMM recon: 2.4850e+04
+[] ADMM recon: 2.7155e+04
+[] ADMM recon: 2.6476e+04
+[] ADMM recon: 2.5083e+04
+mat (768, 768) 3 {'mag_L0': 0.9124, 'mag_L1': 0.9803} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.8124e+01
+[] ADMM recon: 3.8124e+01
+[] ADMM recon: 4.4173e+01
+[] ADMM recon: 4.1181e+01
+[] ADMM recon: 4.0614e+01
+mat (768, 768) 3 {'mag_L0': 0.8757, 'mag_L1': 0.9352} {'full': 0.0389, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 5.3051e+03
+[] ADMM recon: 5.3051e+03
+[] ADMM recon: 5.7190e+03
+[] ADMM recon: 5.8445e+03
+[] ADMM recon: 5.6114e+03
+mat (3072, 768) 3 {'mag_L0': 0.9111, 'mag_L1': 0.9349} {'full': 0.0402, 'mag_L0': 0.0279, 'mag_L1': 0.0311} 15 s
+[] ADMM recon: 1.6488e+02
+[] ADMM recon: 1.6488e+02
+[] ADMM recon: 1.8429e+02
+[] ADMM recon: 1.8204e+02
+[] ADMM recon: 1.7887e+02
+mat (768, 3072) 3 {'mag_L0': 0.8955, 'mag_L1': 0.921} {'full': 0.0416, 'mag_L0': 0.028, 'mag_L1': 0.0307} 96 s
+[] ADMM recon: 3.2799e+04
+[] ADMM recon: 3.2799e+04
+[] ADMM recon: 3.4401e+04
+[] ADMM recon: 3.2873e+04
+[] ADMM recon: 3.7655e+04
+mat (768, 768) 3 {'mag_L0': 0.9199, 'mag_L1': 0.9775} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.4299e+02
+[] ADMM recon: 2.4299e+02
+[] ADMM recon: 2.6931e+02
+[] ADMM recon: 2.5711e+02
+[] ADMM recon: 2.5256e+02
+mat (768, 768) 3 {'mag_L0': 0.9009, 'mag_L1': 0.9502} {'full': 0.0389, 'mag_L0': 0.0332, 'mag_L1': 0.0343} 5 s
+[] ADMM recon: 2.9879e+04
+[] ADMM recon: 2.9879e+04
+[] ADMM recon: 3.3293e+04
+[] ADMM recon: 3.2260e+04
+[] ADMM recon: 3.0925e+04
+mat (768, 768) 3 {'mag_L0': 0.8854, 'mag_L1': 0.9603} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 5.3518e+01
+[] ADMM recon: 5.3518e+01
+[] ADMM recon: 6.0321e+01
+[] ADMM recon: 5.6878e+01
+[] ADMM recon: 5.5765e+01
+mat (768, 768) 3 {'mag_L0': 0.8832, 'mag_L1': 0.9486} {'full': 0.0402, 'mag_L0': 0.0415, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 6.9887e+03
+[] ADMM recon: 6.9887e+03
+[] ADMM recon: 7.4683e+03
+[] ADMM recon: 7.7686e+03
+[] ADMM recon: 7.4284e+03
+mat (3072, 768) 3 {'mag_L0': 0.9116, 'mag_L1': 0.9306} {'full': 0.0402, 'mag_L0': 0.0311, 'mag_L1': 0.0337} 15 s
+[] ADMM recon: 2.0572e+02
+[] ADMM recon: 2.0572e+02
+[] ADMM recon: 2.2941e+02
+[] ADMM recon: 2.2539e+02
+[] ADMM recon: 2.2296e+02
+mat (768, 3072) 3 {'mag_L0': 0.9017, 'mag_L1': 0.9258} {'full': 0.0422, 'mag_L0': 0.0333, 'mag_L1': 0.0369} 93 s
+[] ADMM recon: 3.8139e+04
+[] ADMM recon: 3.8139e+04
+[] ADMM recon: 5.3401e+04
+[] ADMM recon: 4.1384e+04
+[] ADMM recon: 4.7442e+04
+mat (768, 768) 3 {'mag_L0': 0.9148, 'mag_L1': 0.9702} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 6 s
+[] ADMM recon: 2.4920e+02
+[] ADMM recon: 2.4920e+02
+[] ADMM recon: 2.5642e+02
+[] ADMM recon: 2.7078e+02
+[] ADMM recon: 2.6132e+02
+mat (768, 768) 3 {'mag_L0': 0.9671, 'mag_L1': 0.9676} {'full': 0.0389, 'mag_L0': 0.0358, 'mag_L1': 0.0362} 5 s
+[] ADMM recon: 3.3483e+04
+[] ADMM recon: 3.3483e+04
+[] ADMM recon: 3.7956e+04
+[] ADMM recon: 3.6200e+04
+[] ADMM recon: 3.4555e+04
+mat (768, 768) 3 {'mag_L0': 0.8839, 'mag_L1': 0.9572} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 8.0204e+01
+[] ADMM recon: 8.0204e+01
+[] ADMM recon: 9.1855e+01
+[] ADMM recon: 8.6641e+01
+[] ADMM recon: 8.5081e+01
+mat (768, 768) 3 {'mag_L0': 0.869, 'mag_L1': 0.9408} {'full': 0.0415, 'mag_L0': 0.0402, 'mag_L1': 0.0415} 5 s
+[] ADMM recon: 9.4931e+03
+[] ADMM recon: 9.4931e+03
+[] ADMM recon: 1.0326e+04
+[] ADMM recon: 1.0578e+04
+[] ADMM recon: 1.0155e+04
+mat (3072, 768) 3 {'mag_L0': 0.9083, 'mag_L1': 0.9293} {'full': 0.0402, 'mag_L0': 0.0346, 'mag_L1': 0.0362} 15 s
+[] ADMM recon: 3.1103e+02
+[] ADMM recon: 3.1103e+02
+[] ADMM recon: 3.4455e+02
+[] ADMM recon: 3.4506e+02
+[] ADMM recon: 3.3489e+02
+mat (768, 3072) 3 {'mag_L0': 0.9005, 'mag_L1': 0.9286} {'full': 0.0422, 'mag_L0': 0.0359, 'mag_L1': 0.0368} 93 s
+[] ADMM recon: 3.2529e+04
+[] ADMM recon: 3.2529e+04
+[] ADMM recon: 3.8977e+04
+[] ADMM recon: 3.3580e+04
+[] ADMM recon: 3.4869e+04
+mat (768, 768) 3 {'mag_L0': 0.9152, 'mag_L1': 0.97} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.0651e+02
+[] ADMM recon: 3.0651e+02
+[] ADMM recon: 3.1681e+02
+[] ADMM recon: 3.2792e+02
+[] ADMM recon: 3.1824e+02
+mat (768, 768) 3 {'mag_L0': 0.9611, 'mag_L1': 0.959} {'full': 0.0389, 'mag_L0': 0.0361, 'mag_L1': 0.0371} 5 s
+[] ADMM recon: 3.4738e+04
+[] ADMM recon: 3.4738e+04
+[] ADMM recon: 3.9018e+04
+[] ADMM recon: 3.7510e+04
+[] ADMM recon: 3.6095e+04
+mat (768, 768) 3 {'mag_L0': 0.8857, 'mag_L1': 0.9482} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.3762e+02
+[] ADMM recon: 1.3762e+02
+[] ADMM recon: 1.5830e+02
+[] ADMM recon: 1.4837e+02
+[] ADMM recon: 1.4620e+02
+mat (768, 768) 3 {'mag_L0': 0.8563, 'mag_L1': 0.9367} {'full': 0.0415, 'mag_L0': 0.0415, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.2719e+04
+[] ADMM recon: 1.2719e+04
+[] ADMM recon: 1.3770e+04
+[] ADMM recon: 1.3985e+04
+[] ADMM recon: 1.3644e+04
+mat (3072, 768) 3 {'mag_L0': 0.9176, 'mag_L1': 0.9316} {'full': 0.0402, 'mag_L0': 0.0318, 'mag_L1': 0.0322} 15 s
+[] ADMM recon: 4.3802e+02
+[] ADMM recon: 4.3802e+02
+[] ADMM recon: 4.8719e+02
+[] ADMM recon: 4.8675e+02
+[] ADMM recon: 4.7572e+02
+mat (768, 3072) 3 {'mag_L0': 0.9008, 'mag_L1': 0.9218} {'full': 0.0423, 'mag_L0': 0.0405, 'mag_L1': 0.0413} 92 s
+[] ADMM recon: 1.9390e+04
+[] ADMM recon: 1.9390e+04
+[] ADMM recon: 2.4624e+04
+[] ADMM recon: 2.1094e+04
+[] ADMM recon: 2.0795e+04
+mat (768, 768) 3 {'mag_L0': 0.9134, 'mag_L1': 0.9691} {'full': 0.0402, 'mag_L0': 0.0383, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.7733e+02
+[] ADMM recon: 2.7733e+02
+[] ADMM recon: 2.9006e+02
+[] ADMM recon: 2.9531e+02
+[] ADMM recon: 2.8620e+02
+mat (768, 768) 3 {'mag_L0': 0.9483, 'mag_L1': 0.9605} {'full': 0.0402, 'mag_L0': 0.0263, 'mag_L1': 0.0268} 5 s
+[] ADMM recon: 3.0281e+04
+[] ADMM recon: 3.0281e+04
+[] ADMM recon: 3.3118e+04
+[] ADMM recon: 3.2677e+04
+[] ADMM recon: 3.0847e+04
+mat (768, 768) 3 {'mag_L0': 0.9, 'mag_L1': 0.9593} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.7322e+02
+[] ADMM recon: 1.7322e+02
+[] ADMM recon: 1.8952e+02
+[] ADMM recon: 1.8772e+02
+[] ADMM recon: 1.8299e+02
+mat (768, 768) 3 {'mag_L0': 0.9076, 'mag_L1': 0.9487} {'full': 0.0428, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 5 s
+[] ADMM recon: 1.5977e+04
+[] ADMM recon: 1.5977e+04
+[] ADMM recon: 1.7092e+04
+[] ADMM recon: 1.7446e+04
+[] ADMM recon: 1.7036e+04
+mat (3072, 768) 3 {'mag_L0': 0.9309, 'mag_L1': 0.9374} {'full': 0.0402, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 15 s
+[] ADMM recon: 6.8510e+02
+[] ADMM recon: 6.8510e+02
+[] ADMM recon: 7.5948e+02
+[] ADMM recon: 7.7398e+02
+[] ADMM recon: 7.3939e+02
+mat (768, 3072) 3 {'mag_L0': 0.9065, 'mag_L1': 0.9277} {'full': 0.0423, 'mag_L0': 0.0401, 'mag_L1': 0.0405} 94 s
+[] ADMM recon: 2.8119e+04
+[] ADMM recon: 2.8119e+04
+[] ADMM recon: 3.6324e+04
+[] ADMM recon: 3.0399e+04
+[] ADMM recon: 3.2545e+04
+mat (768, 768) 3 {'mag_L0': 0.9156, 'mag_L1': 0.9614} {'full': 0.0389, 'mag_L0': 0.0349, 'mag_L1': 0.0388} 5 s
+[] ADMM recon: 5.2061e+02
+[] ADMM recon: 5.2061e+02
+[] ADMM recon: 5.4064e+02
+[] ADMM recon: 4.9741e+02
+[] ADMM recon: 4.7796e+02
+mat (768, 768) 3 {'mag_L0': 0.9529, 'mag_L1': 0.9644} {'full': 0.0389, 'mag_L0': 0.0267, 'mag_L1': 0.0318} 5 s
+[] ADMM recon: 2.5777e+04
+[] ADMM recon: 2.5777e+04
+[] ADMM recon: 2.8135e+04
+[] ADMM recon: 2.8906e+04
+[] ADMM recon: 2.6815e+04
+mat (768, 768) 3 {'mag_L0': 0.9085, 'mag_L1': 0.9555} {'full': 0.0389, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 2.9828e+02
+[] ADMM recon: 2.9828e+02
+[] ADMM recon: 3.2248e+02
+[] ADMM recon: 3.3415e+02
+[] ADMM recon: 3.0723e+02
+mat (768, 768) 3 {'mag_L0': 0.9234, 'mag_L1': 0.968} {'full': 0.0441, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 5 s
+[] ADMM recon: 1.8981e+04
+[] ADMM recon: 1.8981e+04
+[] ADMM recon: 2.0512e+04
+[] ADMM recon: 2.1480e+04
+[] ADMM recon: 2.0164e+04
+mat (3072, 768) 3 {'mag_L0': 0.9172, 'mag_L1': 0.9367} {'full': 0.0402, 'mag_L0': 0.0338, 'mag_L1': 0.0347} 15 s
+[] ADMM recon: 8.5697e+02
+[] ADMM recon: 8.5697e+02
+[] ADMM recon: 9.6107e+02
+[] ADMM recon: 1.0068e+03
+[] ADMM recon: 9.3134e+02
+mat (768, 3072) 3 {'mag_L0': 0.9113, 'mag_L1': 0.9289} {'full': 0.0426, 'mag_L0': 0.0348, 'mag_L1': 0.0381} 91 s
+summary 3 {"n": 72, "bits_mean": {"full": 3.2763465481039917, "mag_L0": 3.2717246538327065, "mag_L1": 3.272899062545211}, "bits_S_median": {"full": 0.04022216796875, "mag_L0": 0.038920084635416664, "mag_L1": 0.038920084635416664}, "support_shared_L0_median": 0.24320419935964682, "full_vs_mag_L0": {"median": 0.9084139441680221, "below_1": 72, "min": 0.8563323724387119, "max": 0.9956336725124204, "by_type": {"fc1": 0.9183216966405741, "fc2": 0.9006578184548983, "k_proj": 0.9153983711141087, "out_proj": 0.8833899021706362, "q_proj": 0.8990067060909677, "v_proj": 0.9306688200432784}}, "full_vs_mag_L1": {"median": 0.9496241642702024, "below_1": 71, "min": 0.9126251510840946, "max": 1.0489281579629455, "by_type": {"fc1": 0.9370480448540759, "fc2": 0.9281169852096198, "k_proj": 0.9700838139463972, "out_proj": 0.9439451118812977, "q_proj": 0.9619425086810138, "v_proj": 0.9559801746471144}}}
+escrito results/compare_s_choice_s42.json 3 2152 s
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 18689.42it/s]
+
+=======================================================
+ Ejecutando modo: tube
+ rho=None, kappa=None, r=16, sp=0.0025, u_bits=4, s_bits=8, wbits=3, l_bits=3, groupsize=256
+=======================================================
+[] ADMM recon: 4.2647e+03
+[] ADMM recon: 4.2647e+03
+[] ADMM recon: 4.5976e+03
+[] ADMM recon: 4.7634e+03
+[] ADMM recon: 4.3199e+03
+mat (768, 768) 4 {'mag_L0': 0.9294, 'mag_L1': 0.9988} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.1030e+02
+[] ADMM recon: 1.1030e+02
+[] ADMM recon: 1.2950e+02
+[] ADMM recon: 1.2363e+02
+[] ADMM recon: 1.1588e+02
+mat (768, 768) 4 {'mag_L0': 0.8447, 'mag_L1': 0.9513} {'full': 0.0415, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 5.3443e+03
+[] ADMM recon: 5.3443e+03
+[] ADMM recon: 6.0492e+03
+[] ADMM recon: 5.9691e+03
+[] ADMM recon: 5.5701e+03
+mat (768, 768) 4 {'mag_L0': 0.8788, 'mag_L1': 0.9591} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.9742e+00
+[] ADMM recon: 1.9742e+00
+[] ADMM recon: 2.3248e+00
+[] ADMM recon: 2.3942e+00
+[] ADMM recon: 2.0787e+00
+mat (768, 768) 4 {'mag_L0': 0.8641, 'mag_L1': 0.9591} {'full': 0.0454, 'mag_L0': 0.0343, 'mag_L1': 0.0363} 5 s
+[] ADMM recon: 6.3896e+02
+[] ADMM recon: 6.3896e+02
+[] ADMM recon: 6.8640e+02
+[] ADMM recon: 7.5525e+02
+[] ADMM recon: 6.7198e+02
+mat (3072, 768) 4 {'mag_L0': 0.9269, 'mag_L1': 0.9487} {'full': 0.0454, 'mag_L0': 0.044, 'mag_L1': 0.0451} 15 s
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.1756e+01
+[-pairswap] round 1: flips=826, recon=1.1740e+01, time=0.1s
+[-pairswap] round 2: flips=361, recon=1.1738e+01, time=0.2s
+[-pairswap] round 3: flips=327, recon=1.1735e+01, time=0.4s
+[-pairswap] round 4: flips=391, recon=1.1734e+01, time=0.5s
+[-pairswap] round 5: flips=245, recon=1.1732e+01, time=0.6s
+[-pairswap] FINAL: recon=1.1732e+01, total_flips=2150, time=0.6s
+[] ADMM recon: 1.1732e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.1756e+01
+[-pairswap] round 1: flips=734, recon=1.1743e+01, time=0.1s
+[-pairswap] round 2: flips=307, recon=1.1738e+01, time=0.2s
+[-pairswap] round 3: flips=413, recon=1.1736e+01, time=0.4s
+[-pairswap] round 4: flips=272, recon=1.1734e+01, time=0.5s
+[-pairswap] round 5: flips=242, recon=1.1733e+01, time=0.6s
+[-pairswap] FINAL: recon=1.1733e+01, total_flips=1968, time=0.6s
+[] ADMM recon: 1.1733e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3434e+01
+[-pairswap] round 1: flips=707, recon=1.3420e+01, time=0.1s
+[-pairswap] round 2: flips=934, recon=1.3393e+01, time=0.2s
+[-pairswap] round 3: flips=251, recon=1.3391e+01, time=0.4s
+[-pairswap] round 4: flips=514, recon=1.3389e+01, time=0.5s
+[-pairswap] round 5: flips=635, recon=1.3387e+01, time=0.6s
+[-pairswap] FINAL: recon=1.3387e+01, total_flips=3041, time=0.6s
+[] ADMM recon: 1.3387e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4164e+01
+[-pairswap] round 1: flips=668, recon=1.4146e+01, time=0.1s
+[-pairswap] round 2: flips=570, recon=1.4142e+01, time=0.3s
+[-pairswap] round 3: flips=279, recon=1.4140e+01, time=0.4s
+[-pairswap] round 4: flips=348, recon=1.4138e+01, time=0.5s
+[-pairswap] round 5: flips=389, recon=1.4137e+01, time=0.6s
+[-pairswap] FINAL: recon=1.4137e+01, total_flips=2254, time=0.6s
+[] ADMM recon: 1.4137e+01
+[] Condition number 1.19e+06 > 5.00e+04, rho=0.01 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.3117e+01
+[-pairswap] round 1: flips=774, recon=1.3101e+01, time=0.1s
+[-pairswap] round 2: flips=469, recon=1.3097e+01, time=0.3s
+[-pairswap] round 3: flips=425, recon=1.3095e+01, time=0.4s
+[-pairswap] round 4: flips=276, recon=1.3093e+01, time=0.5s
+[-pairswap] round 5: flips=223, recon=1.3092e+01, time=0.6s
+[-pairswap] FINAL: recon=1.3092e+01, total_flips=2167, time=0.6s
+[] ADMM recon: 1.3092e+01
+mat (768, 3072) 4 {'mag_L0': 0.8757, 'mag_L1': 0.9026} {'full': 0.0425, 'mag_L0': 0.0344, 'mag_L1': 0.036} 142 s
+[] ADMM recon: 1.7759e+03
+[] ADMM recon: 1.7759e+03
+[] ADMM recon: 1.9578e+03
+[] ADMM recon: 1.9321e+03
+[] ADMM recon: 1.7949e+03
+mat (768, 768) 4 {'mag_L0': 0.9062, 'mag_L1': 0.996} {'full': 0.0389, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 4.4502e+01
+[] ADMM recon: 4.4502e+01
+[] ADMM recon: 5.1900e+01
+[] ADMM recon: 4.7436e+01
+[] ADMM recon: 4.8398e+01
+mat (768, 768) 4 {'mag_L0': 0.83, 'mag_L1': 0.9381} {'full': 0.0415, 'mag_L0': 0.034, 'mag_L1': 0.0367} 5 s
+[] ADMM recon: 2.0055e+03
+[] ADMM recon: 2.0055e+03
+[] ADMM recon: 2.2445e+03
+[] ADMM recon: 2.1994e+03
+[] ADMM recon: 2.0463e+03
+mat (768, 768) 4 {'mag_L0': 0.8864, 'mag_L1': 0.9831} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 2.0631e+00
+[] ADMM recon: 2.0631e+00
+[] ADMM recon: 2.0529e+00
+[] ADMM recon: 2.5820e+00
+[] ADMM recon: 1.8906e+00
+mat (768, 768) 4 {'mag_L0': 0.9918, 'mag_L1': 1.073} {'full': 0.0419, 'mag_L0': 0.0268, 'mag_L1': 0.0301} 5 s
+[] ADMM recon: 1.3487e+03
+[] ADMM recon: 1.3487e+03
+[] ADMM recon: 1.4899e+03
+[] ADMM recon: 1.5554e+03
+[] ADMM recon: 1.4526e+03
+mat (3072, 768) 4 {'mag_L0': 0.8725, 'mag_L1': 0.9279} {'full': 0.0415, 'mag_L0': 0.0235, 'mag_L1': 0.0276} 14 s
+[] ADMM recon: 1.0702e+01
+[] ADMM recon: 1.0702e+01
+[] ADMM recon: 1.2740e+01
+[] ADMM recon: 1.2698e+01
+[] ADMM recon: 1.2089e+01
+mat (768, 3072) 4 {'mag_L0': 0.8379, 'mag_L1': 0.8922} {'full': 0.042, 'mag_L0': 0.0251, 'mag_L1': 0.0333} 84 s
+[] ADMM recon: 2.2900e+03
+[] ADMM recon: 2.2900e+03
+[] ADMM recon: 2.8247e+03
+[] ADMM recon: 2.5089e+03
+[] ADMM recon: 2.6448e+03
+mat (768, 768) 4 {'mag_L0': 0.8409, 'mag_L1': 0.9288} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.8322e+01
+[] ADMM recon: 1.8322e+01
+[] ADMM recon: 2.0583e+01
+[] ADMM recon: 1.9629e+01
+[] ADMM recon: 1.9330e+01
+mat (768, 768) 4 {'mag_L0': 0.8338, 'mag_L1': 0.9294} {'full': 0.0402, 'mag_L0': 0.0283, 'mag_L1': 0.0334} 5 s
+[] ADMM recon: 3.5478e+03
+[] ADMM recon: 3.5478e+03
+[] ADMM recon: 4.4106e+03
+[] ADMM recon: 3.8147e+03
+[] ADMM recon: 3.9444e+03
+mat (768, 768) 4 {'mag_L0': 0.8214, 'mag_L1': 0.9331} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.2712e+00
+[] ADMM recon: 2.2712e+00
+[] ADMM recon: 2.7160e+00
+[] ADMM recon: 2.7097e+00
+[] ADMM recon: 2.4376e+00
+mat (768, 768) 4 {'mag_L0': 0.8368, 'mag_L1': 0.93} {'full': 0.0428, 'mag_L0': 0.0382, 'mag_L1': 0.04} 5 s
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2027e+03
+[-pairswap] round 1: flips=612, recon=1.2013e+03, time=0.0s
+[-pairswap] round 2: flips=189, recon=1.2011e+03, time=0.1s
+[-pairswap] round 3: flips=170, recon=1.2008e+03, time=0.1s
+[-pairswap] round 4: flips=75, recon=1.2007e+03, time=0.2s
+[-pairswap] round 5: flips=96, recon=1.2005e+03, time=0.2s
+[-pairswap] FINAL: recon=1.2005e+03, total_flips=1142, time=0.2s
+[] ADMM recon: 1.2005e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2027e+03
+[-pairswap] round 1: flips=678, recon=1.2012e+03, time=0.0s
+[-pairswap] round 2: flips=85, recon=1.2010e+03, time=0.1s
+[-pairswap] round 3: flips=164, recon=1.2007e+03, time=0.1s
+[-pairswap] round 4: flips=124, recon=1.2005e+03, time=0.1s
+[-pairswap] round 5: flips=73, recon=1.2004e+03, time=0.1s
+[-pairswap] FINAL: recon=1.2004e+03, total_flips=1124, time=0.1s
+[] ADMM recon: 1.2004e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2934e+03
+[-pairswap] round 1: flips=318, recon=1.2926e+03, time=0.0s
+[-pairswap] round 2: flips=221, recon=1.2922e+03, time=0.1s
+[-pairswap] round 3: flips=99, recon=1.2920e+03, time=0.1s
+[-pairswap] round 4: flips=140, recon=1.2917e+03, time=0.1s
+[-pairswap] round 5: flips=200, recon=1.2914e+03, time=0.2s
+[-pairswap] FINAL: recon=1.2914e+03, total_flips=978, time=0.2s
+[] ADMM recon: 1.2914e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.4286e+03
+[-pairswap] round 1: flips=532, recon=1.4273e+03, time=0.0s
+[-pairswap] round 2: flips=166, recon=1.4269e+03, time=0.1s
+[-pairswap] round 3: flips=214, recon=1.4265e+03, time=0.1s
+[-pairswap] round 4: flips=169, recon=1.4262e+03, time=0.1s
+[-pairswap] round 5: flips=60, recon=1.4261e+03, time=0.2s
+[-pairswap] FINAL: recon=1.4261e+03, total_flips=1141, time=0.2s
+[] ADMM recon: 1.4261e+03
+[] Condition number 6.32e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2513e+03
+[-pairswap] round 1: flips=273, recon=1.2507e+03, time=0.0s
+[-pairswap] round 2: flips=124, recon=1.2505e+03, time=0.1s
+[-pairswap] round 3: flips=192, recon=1.2502e+03, time=0.1s
+[-pairswap] round 4: flips=160, recon=1.2500e+03, time=0.1s
+[-pairswap] round 5: flips=61, recon=1.2498e+03, time=0.1s
+[-pairswap] FINAL: recon=1.2498e+03, total_flips=810, time=0.2s
+[] ADMM recon: 1.2498e+03
+mat (3072, 768) 4 {'mag_L0': 0.9238, 'mag_L1': 0.9655} {'full': 0.0436, 'mag_L0': 0.0319, 'mag_L1': 0.0331} 19 s
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0356e+01
+[-pairswap] round 1: flips=11526, recon=1.0350e+01, time=0.1s
+[-pairswap] round 2: flips=10616, recon=1.0345e+01, time=0.3s
+[-pairswap] round 3: flips=7650, recon=1.0341e+01, time=0.4s
+[-pairswap] round 4: flips=9071, recon=1.0338e+01, time=0.5s
+[-pairswap] round 5: flips=6991, recon=1.0335e+01, time=0.6s
+[-pairswap] FINAL: recon=1.0335e+01, total_flips=45854, time=0.6s
+[] ADMM recon: 1.0335e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0356e+01
+[-pairswap] round 1: flips=9869, recon=1.0350e+01, time=0.1s
+[-pairswap] round 2: flips=8651, recon=1.0345e+01, time=0.3s
+[-pairswap] round 3: flips=10101, recon=1.0341e+01, time=0.4s
+[-pairswap] round 4: flips=9142, recon=1.0337e+01, time=0.5s
+[-pairswap] round 5: flips=7150, recon=1.0334e+01, time=0.6s
+[-pairswap] FINAL: recon=1.0334e+01, total_flips=44913, time=0.6s
+[] ADMM recon: 1.0334e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.2261e+01
+[-pairswap] round 1: flips=10867, recon=1.2254e+01, time=0.1s
+[-pairswap] round 2: flips=11801, recon=1.2247e+01, time=0.3s
+[-pairswap] round 3: flips=10729, recon=1.2243e+01, time=0.4s
+[-pairswap] round 4: flips=8409, recon=1.2239e+01, time=0.5s
+[-pairswap] round 5: flips=7270, recon=1.2235e+01, time=0.6s
+[-pairswap] FINAL: recon=1.2235e+01, total_flips=49076, time=0.6s
+[] ADMM recon: 1.2235e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.1687e+01
+[-pairswap] round 1: flips=12236, recon=1.1680e+01, time=0.1s
+[-pairswap] round 2: flips=11710, recon=1.1674e+01, time=0.3s
+[-pairswap] round 3: flips=9030, recon=1.1669e+01, time=0.4s
+[-pairswap] round 4: flips=7969, recon=1.1665e+01, time=0.5s
+[-pairswap] round 5: flips=5916, recon=1.1662e+01, time=0.7s
+[-pairswap] FINAL: recon=1.1662e+01, total_flips=46861, time=0.7s
+[] ADMM recon: 1.1662e+01
+[] Condition number 1.60e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.1507e+01
+[-pairswap] round 1: flips=10171, recon=1.1500e+01, time=0.1s
+[-pairswap] round 2: flips=10943, recon=1.1495e+01, time=0.2s
+[-pairswap] round 3: flips=10425, recon=1.1489e+01, time=0.3s
+[-pairswap] round 4: flips=7651, recon=1.1485e+01, time=0.3s
+[-pairswap] round 5: flips=8187, recon=1.1482e+01, time=0.4s
+[-pairswap] FINAL: recon=1.1482e+01, total_flips=47377, time=0.4s
+[] ADMM recon: 1.1482e+01
+mat (768, 3072) 4 {'mag_L0': 0.8452, 'mag_L1': 0.9101} {'full': 0.042, 'mag_L0': 0.0281, 'mag_L1': 0.0325} 109 s
+[] ADMM recon: 1.6761e+03
+[] ADMM recon: 1.6761e+03
+[] ADMM recon: 2.0711e+03
+[] ADMM recon: 1.7581e+03
+[] ADMM recon: 1.8490e+03
+mat (768, 768) 4 {'mag_L0': 0.8369, 'mag_L1': 0.946} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.0960e+01
+[] ADMM recon: 1.0960e+01
+[] ADMM recon: 1.1785e+01
+[] ADMM recon: 1.1331e+01
+[] ADMM recon: 1.1146e+01
+mat (768, 768) 4 {'mag_L0': 0.8929, 'mag_L1': 0.9423} {'full': 0.0402, 'mag_L0': 0.0257, 'mag_L1': 0.0292} 5 s
+[] ADMM recon: 3.4145e+03
+[] ADMM recon: 3.4145e+03
+[] ADMM recon: 4.2433e+03
+[] ADMM recon: 3.5549e+03
+[] ADMM recon: 3.8904e+03
+mat (768, 768) 4 {'mag_L0': 0.8285, 'mag_L1': 0.9431} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.8453e+00
+[] ADMM recon: 2.8453e+00
+[] ADMM recon: 3.3906e+00
+[] ADMM recon: 3.1464e+00
+[] ADMM recon: 3.0122e+00
+mat (768, 768) 4 {'mag_L0': 0.8357, 'mag_L1': 0.9421} {'full': 0.0415, 'mag_L0': 0.0401, 'mag_L1': 0.0415} 5 s
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.7296e+02
+[-pairswap] round 1: flips=424, recon=8.7244e+02, time=0.0s
+[-pairswap] round 2: flips=242, recon=8.7217e+02, time=0.1s
+[-pairswap] round 3: flips=182, recon=8.7198e+02, time=0.1s
+[-pairswap] round 4: flips=97, recon=8.7184e+02, time=0.1s
+[-pairswap] round 5: flips=121, recon=8.7171e+02, time=0.2s
+[-pairswap] FINAL: recon=8.7171e+02, total_flips=1066, time=0.2s
+[] ADMM recon: 8.7171e+02
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.7296e+02
+[-pairswap] round 1: flips=364, recon=8.7237e+02, time=0.0s
+[-pairswap] round 2: flips=152, recon=8.7214e+02, time=0.1s
+[-pairswap] round 3: flips=302, recon=8.7186e+02, time=0.1s
+[-pairswap] round 4: flips=308, recon=8.7157e+02, time=0.1s
+[-pairswap] round 5: flips=102, recon=8.7144e+02, time=0.2s
+[-pairswap] FINAL: recon=8.7144e+02, total_flips=1228, time=0.2s
+[] ADMM recon: 8.7144e+02
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.8236e+02
+[-pairswap] round 1: flips=465, recon=9.8173e+02, time=0.0s
+[-pairswap] round 2: flips=137, recon=9.8154e+02, time=0.1s
+[-pairswap] round 3: flips=179, recon=9.8136e+02, time=0.1s
+[-pairswap] round 4: flips=178, recon=9.8120e+02, time=0.1s
+[-pairswap] round 5: flips=113, recon=9.8107e+02, time=0.2s
+[-pairswap] FINAL: recon=9.8107e+02, total_flips=1072, time=0.2s
+[] ADMM recon: 9.8107e+02
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.0309e+03
+[-pairswap] round 1: flips=361, recon=1.0302e+03, time=0.0s
+[-pairswap] round 2: flips=242, recon=1.0299e+03, time=0.1s
+[-pairswap] round 3: flips=240, recon=1.0296e+03, time=0.1s
+[-pairswap] round 4: flips=113, recon=1.0295e+03, time=0.1s
+[-pairswap] round 5: flips=200, recon=1.0293e+03, time=0.2s
+[-pairswap] FINAL: recon=1.0293e+03, total_flips=1156, time=0.2s
+[] ADMM recon: 1.0293e+03
+[] Condition number 5.44e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.5309e+02
+[-pairswap] round 1: flips=454, recon=9.5243e+02, time=0.0s
+[-pairswap] round 2: flips=236, recon=9.5219e+02, time=0.1s
+[-pairswap] round 3: flips=368, recon=9.5184e+02, time=0.1s
+[-pairswap] round 4: flips=184, recon=9.5169e+02, time=0.1s
+[-pairswap] round 5: flips=89, recon=9.5161e+02, time=0.2s
+[-pairswap] FINAL: recon=9.5161e+02, total_flips=1331, time=0.2s
+[] ADMM recon: 9.5161e+02
+mat (3072, 768) 4 {'mag_L0': 0.879, 'mag_L1': 0.9209} {'full': 0.0427, 'mag_L0': 0.0389, 'mag_L1': 0.0398} 18 s
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=7.6980e+00
+[-pairswap] round 1: flips=12867, recon=7.6939e+00, time=0.1s
+[-pairswap] round 2: flips=10832, recon=7.6909e+00, time=0.2s
+[-pairswap] round 3: flips=9464, recon=7.6888e+00, time=0.4s
+[-pairswap] round 4: flips=8573, recon=7.6868e+00, time=0.5s
+[-pairswap] round 5: flips=6143, recon=7.6854e+00, time=0.6s
+[-pairswap] FINAL: recon=7.6854e+00, total_flips=47879, time=0.6s
+[] ADMM recon: 7.6854e+00
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=7.6980e+00
+[-pairswap] round 1: flips=13014, recon=7.6939e+00, time=0.1s
+[-pairswap] round 2: flips=11680, recon=7.6908e+00, time=0.3s
+[-pairswap] round 3: flips=9729, recon=7.6885e+00, time=0.4s
+[-pairswap] round 4: flips=7421, recon=7.6869e+00, time=0.5s
+[-pairswap] round 5: flips=5494, recon=7.6856e+00, time=0.7s
+[-pairswap] FINAL: recon=7.6856e+00, total_flips=47338, time=0.7s
+[] ADMM recon: 7.6856e+00
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=9.2684e+00
+[-pairswap] round 1: flips=14316, recon=9.2632e+00, time=0.1s
+[-pairswap] round 2: flips=10932, recon=9.2595e+00, time=0.3s
+[-pairswap] round 3: flips=9673, recon=9.2569e+00, time=0.4s
+[-pairswap] round 4: flips=8227, recon=9.2551e+00, time=0.5s
+[-pairswap] round 5: flips=6025, recon=9.2536e+00, time=0.6s
+[-pairswap] FINAL: recon=9.2536e+00, total_flips=49173, time=0.7s
+[] ADMM recon: 9.2536e+00
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.7271e+00
+[-pairswap] round 1: flips=12583, recon=8.7225e+00, time=0.1s
+[-pairswap] round 2: flips=10962, recon=8.7191e+00, time=0.2s
+[-pairswap] round 3: flips=11011, recon=8.7165e+00, time=0.3s
+[-pairswap] round 4: flips=7666, recon=8.7145e+00, time=0.3s
+[-pairswap] round 5: flips=5801, recon=8.7129e+00, time=0.4s
+[-pairswap] FINAL: recon=8.7129e+00, total_flips=48023, time=0.4s
+[] ADMM recon: 8.7129e+00
+[] Condition number 5.17e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=8.6321e+00
+[-pairswap] round 1: flips=11738, recon=8.6282e+00, time=0.1s
+[-pairswap] round 2: flips=12862, recon=8.6245e+00, time=0.2s
+[-pairswap] round 3: flips=8947, recon=8.6218e+00, time=0.3s
+[-pairswap] round 4: flips=7227, recon=8.6196e+00, time=0.4s
+[-pairswap] round 5: flips=6037, recon=8.6182e+00, time=0.5s
+[-pairswap] FINAL: recon=8.6182e+00, total_flips=46811, time=0.5s
+[] ADMM recon: 8.6182e+00
+mat (768, 3072) 4 {'mag_L0': 0.8476, 'mag_L1': 0.9045} {'full': 0.0422, 'mag_L0': 0.0384, 'mag_L1': 0.0398} 98 s
+[] ADMM recon: 3.0168e+03
+[] ADMM recon: 3.0168e+03
+[] ADMM recon: 4.4898e+03
+[] ADMM recon: 3.0930e+03
+[] ADMM recon: 3.9203e+03
+mat (768, 768) 4 {'mag_L0': 0.8563, 'mag_L1': 0.9557} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.1421e+01
+[] ADMM recon: 2.1421e+01
+[] ADMM recon: 2.2803e+01
+[] ADMM recon: 2.2972e+01
+[] ADMM recon: 2.3062e+01
+mat (768, 768) 4 {'mag_L0': 0.9141, 'mag_L1': 0.923} {'full': 0.0389, 'mag_L0': 0.0325, 'mag_L1': 0.0327} 5 s
+[] ADMM recon: 5.0766e+03
+[] ADMM recon: 5.0766e+03
+[] ADMM recon: 6.2607e+03
+[] ADMM recon: 5.2430e+03
+[] ADMM recon: 5.5272e+03
+mat (768, 768) 4 {'mag_L0': 0.8296, 'mag_L1': 0.957} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 4.1515e+00
+[] ADMM recon: 4.1515e+00
+[] ADMM recon: 5.0887e+00
+[] ADMM recon: 4.5884e+00
+[] ADMM recon: 4.4977e+00
+mat (768, 768) 4 {'mag_L0': 0.8187, 'mag_L1': 0.9289} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5774e+03
+[-pairswap] round 1: flips=131, recon=1.5770e+03, time=0.0s
+[-pairswap] round 2: flips=274, recon=1.5764e+03, time=0.1s
+[-pairswap] round 3: flips=115, recon=1.5761e+03, time=0.1s
+[-pairswap] round 4: flips=167, recon=1.5758e+03, time=0.1s
+[-pairswap] round 5: flips=106, recon=1.5756e+03, time=0.2s
+[-pairswap] FINAL: recon=1.5756e+03, total_flips=793, time=0.2s
+[] ADMM recon: 1.5756e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.5774e+03
+[-pairswap] round 1: flips=207, recon=1.5767e+03, time=0.0s
+[-pairswap] round 2: flips=219, recon=1.5763e+03, time=0.1s
+[-pairswap] round 3: flips=116, recon=1.5761e+03, time=0.1s
+[-pairswap] round 4: flips=121, recon=1.5758e+03, time=0.1s
+[-pairswap] round 5: flips=158, recon=1.5755e+03, time=0.1s
+[-pairswap] FINAL: recon=1.5755e+03, total_flips=821, time=0.1s
+[] ADMM recon: 1.5755e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.8166e+03
+[-pairswap] round 1: flips=149, recon=1.8160e+03, time=0.0s
+[-pairswap] round 2: flips=273, recon=1.8154e+03, time=0.1s
+[-pairswap] round 3: flips=124, recon=1.8151e+03, time=0.1s
+[-pairswap] round 4: flips=104, recon=1.8148e+03, time=0.1s
+[-pairswap] round 5: flips=91, recon=1.8146e+03, time=0.2s
+[-pairswap] FINAL: recon=1.8146e+03, total_flips=741, time=0.2s
+[] ADMM recon: 1.8146e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7901e+03
+[-pairswap] round 1: flips=409, recon=1.7890e+03, time=0.0s
+[-pairswap] round 2: flips=255, recon=1.7885e+03, time=0.1s
+[-pairswap] round 3: flips=91, recon=1.7883e+03, time=0.1s
+[-pairswap] round 4: flips=64, recon=1.7881e+03, time=0.1s
+[-pairswap] round 5: flips=63, recon=1.7880e+03, time=0.2s
+[-pairswap] FINAL: recon=1.7880e+03, total_flips=882, time=0.2s
+[] ADMM recon: 1.7880e+03
+[] Condition number 5.05e+04 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.7260e+03
+[-pairswap] round 1: flips=591, recon=1.7244e+03, time=0.0s
+[-pairswap] round 2: flips=101, recon=1.7241e+03, time=0.1s
+[-pairswap] round 3: flips=68, recon=1.7240e+03, time=0.1s
+[-pairswap] round 4: flips=148, recon=1.7237e+03, time=0.1s
+[-pairswap] round 5: flips=79, recon=1.7236e+03, time=0.2s
+[-pairswap] FINAL: recon=1.7236e+03, total_flips=987, time=0.2s
+[] ADMM recon: 1.7236e+03
+mat (3072, 768) 4 {'mag_L0': 0.8692, 'mag_L1': 0.9242} {'full': 0.0426, 'mag_L0': 0.0372, 'mag_L1': 0.0391} 18 s
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.9642e+01
+[-pairswap] round 1: flips=9769, recon=1.9604e+01, time=0.1s
+[-pairswap] round 2: flips=11628, recon=1.9595e+01, time=0.3s
+[-pairswap] round 3: flips=10140, recon=1.9588e+01, time=0.4s
+[-pairswap] round 4: flips=10867, recon=1.9580e+01, time=0.5s
+[-pairswap] round 5: flips=8609, recon=1.9574e+01, time=0.6s
+[-pairswap] FINAL: recon=1.9574e+01, total_flips=51013, time=0.6s
+[] ADMM recon: 1.9574e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=1.9642e+01
+[-pairswap] round 1: flips=11189, recon=1.9606e+01, time=0.1s
+[-pairswap] round 2: flips=8777, recon=1.9597e+01, time=0.2s
+[-pairswap] round 3: flips=9567, recon=1.9590e+01, time=0.4s
+[-pairswap] round 4: flips=8725, recon=1.9584e+01, time=0.5s
+[-pairswap] round 5: flips=9213, recon=1.9577e+01, time=0.6s
+[-pairswap] FINAL: recon=1.9577e+01, total_flips=47471, time=0.6s
+[] ADMM recon: 1.9577e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.3156e+01
+[-pairswap] round 1: flips=13594, recon=2.3136e+01, time=0.1s
+[-pairswap] round 2: flips=11411, recon=2.3125e+01, time=0.2s
+[-pairswap] round 3: flips=8168, recon=2.3118e+01, time=0.4s
+[-pairswap] round 4: flips=10714, recon=2.3110e+01, time=0.5s
+[-pairswap] round 5: flips=7684, recon=2.3104e+01, time=0.6s
+[-pairswap] FINAL: recon=2.3104e+01, total_flips=51571, time=0.6s
+[] ADMM recon: 2.3104e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.2200e+01
+[-pairswap] round 1: flips=11148, recon=2.2158e+01, time=0.1s
+[-pairswap] round 2: flips=9564, recon=2.2148e+01, time=0.3s
+[-pairswap] round 3: flips=9898, recon=2.2140e+01, time=0.4s
+[-pairswap] round 4: flips=9168, recon=2.2132e+01, time=0.5s
+[-pairswap] round 5: flips=9890, recon=2.2124e+01, time=0.6s
+[-pairswap] FINAL: recon=2.2124e+01, total_flips=49668, time=0.6s
+[] ADMM recon: 2.2124e+01
+[] Condition number 1.00e+05 > 5.00e+04, rho=0.05 + rho_update=1.05 + pairswap
+[-pairswap] init recon=2.1679e+01
+[-pairswap] round 1: flips=10562, recon=2.1616e+01, time=0.1s
+[-pairswap] round 2: flips=11194, recon=2.1605e+01, time=0.3s
+[-pairswap] round 3: flips=11413, recon=2.1596e+01, time=0.4s
+[-pairswap] round 4: flips=9800, recon=2.1588e+01, time=0.5s
+[-pairswap] round 5: flips=8977, recon=2.1581e+01, time=0.6s
+[-pairswap] FINAL: recon=2.1581e+01, total_flips=51946, time=0.6s
+[] ADMM recon: 2.1581e+01
+mat (768, 3072) 4 {'mag_L0': 0.8478, 'mag_L1': 0.9119} {'full': 0.0419, 'mag_L0': 0.0405, 'mag_L1': 0.0408} 132 s
+[] ADMM recon: 3.8506e+03
+[] ADMM recon: 3.8506e+03
+[] ADMM recon: 4.6718e+03
+[] ADMM recon: 4.0437e+03
+[] ADMM recon: 4.1798e+03
+mat (768, 768) 4 {'mag_L0': 0.8416, 'mag_L1': 0.9617} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.6614e+01
+[] ADMM recon: 3.6614e+01
+[] ADMM recon: 4.1397e+01
+[] ADMM recon: 3.9261e+01
+[] ADMM recon: 4.1263e+01
+mat (768, 768) 4 {'mag_L0': 0.8785, 'mag_L1': 0.9392} {'full': 0.0389, 'mag_L0': 0.0296, 'mag_L1': 0.0298} 5 s
+[] ADMM recon: 6.1165e+03
+[] ADMM recon: 6.1165e+03
+[] ADMM recon: 7.5510e+03
+[] ADMM recon: 6.3650e+03
+[] ADMM recon: 6.6783e+03
+mat (768, 768) 4 {'mag_L0': 0.8361, 'mag_L1': 0.9598} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 7.0065e+00
+[] ADMM recon: 7.0065e+00
+[] ADMM recon: 8.6938e+00
+[] ADMM recon: 7.5854e+00
+[] ADMM recon: 7.4743e+00
+mat (768, 768) 4 {'mag_L0': 0.8005, 'mag_L1': 0.9305} {'full': 0.0389, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.4186e+03
+[] ADMM recon: 1.4186e+03
+[] ADMM recon: 1.6609e+03
+[] ADMM recon: 1.5729e+03
+[] ADMM recon: 1.5547e+03
+mat (3072, 768) 4 {'mag_L0': 0.8476, 'mag_L1': 0.9166} {'full': 0.0402, 'mag_L0': 0.0289, 'mag_L1': 0.0289} 14 s
+[] ADMM recon: 3.4028e+01
+[] ADMM recon: 3.4028e+01
+[] ADMM recon: 3.9570e+01
+[] ADMM recon: 3.8554e+01
+[] ADMM recon: 3.8072e+01
+mat (768, 3072) 4 {'mag_L0': 0.8362, 'mag_L1': 0.8946} {'full': 0.0416, 'mag_L0': 0.0282, 'mag_L1': 0.0331} 92 s
+[] ADMM recon: 4.2635e+03
+[] ADMM recon: 4.2635e+03
+[] ADMM recon: 7.0328e+03
+[] ADMM recon: 4.4822e+03
+[] ADMM recon: 5.7710e+03
+mat (768, 768) 4 {'mag_L0': 0.8658, 'mag_L1': 0.9672} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 3.7714e+01
+[] ADMM recon: 3.7714e+01
+[] ADMM recon: 3.9055e+01
+[] ADMM recon: 4.0295e+01
+[] ADMM recon: 3.8894e+01
+mat (768, 768) 4 {'mag_L0': 0.9594, 'mag_L1': 0.9627} {'full': 0.0402, 'mag_L0': 0.0354, 'mag_L1': 0.0359} 5 s
+[] ADMM recon: 6.4636e+03
+[] ADMM recon: 6.4636e+03
+[] ADMM recon: 7.7361e+03
+[] ADMM recon: 6.6702e+03
+[] ADMM recon: 6.8635e+03
+mat (768, 768) 4 {'mag_L0': 0.8514, 'mag_L1': 0.9728} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 9.9529e+00
+[] ADMM recon: 9.9529e+00
+[] ADMM recon: 1.2270e+01
+[] ADMM recon: 1.0798e+01
+[] ADMM recon: 1.0679e+01
+mat (768, 768) 4 {'mag_L0': 0.8046, 'mag_L1': 0.9303} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.3878e+03
+[] ADMM recon: 1.3878e+03
+[] ADMM recon: 1.5845e+03
+[] ADMM recon: 1.5535e+03
+[] ADMM recon: 1.4908e+03
+mat (3072, 768) 4 {'mag_L0': 0.8629, 'mag_L1': 0.921} {'full': 0.0402, 'mag_L0': 0.0283, 'mag_L1': 0.0323} 15 s
+[] ADMM recon: 4.3125e+01
+[] ADMM recon: 4.3125e+01
+[] ADMM recon: 5.1096e+01
+[] ADMM recon: 4.9139e+01
+[] ADMM recon: 4.8046e+01
+mat (768, 3072) 4 {'mag_L0': 0.8399, 'mag_L1': 0.8952} {'full': 0.0416, 'mag_L0': 0.0281, 'mag_L1': 0.0303} 93 s
+[] ADMM recon: 5.6970e+03
+[] ADMM recon: 5.6970e+03
+[] ADMM recon: 1.0328e+04
+[] ADMM recon: 6.2231e+03
+[] ADMM recon: 9.1468e+03
+mat (768, 768) 4 {'mag_L0': 0.8567, 'mag_L1': 0.9685} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 7.3414e+01
+[] ADMM recon: 7.3414e+01
+[] ADMM recon: 8.7405e+01
+[] ADMM recon: 7.8987e+01
+[] ADMM recon: 8.2610e+01
+mat (768, 768) 4 {'mag_L0': 0.8468, 'mag_L1': 0.9238} {'full': 0.0389, 'mag_L0': 0.0343, 'mag_L1': 0.0327} 5 s
+[] ADMM recon: 7.7985e+03
+[] ADMM recon: 7.7985e+03
+[] ADMM recon: 9.5591e+03
+[] ADMM recon: 8.1817e+03
+[] ADMM recon: 8.4396e+03
+mat (768, 768) 4 {'mag_L0': 0.8261, 'mag_L1': 0.9565} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 1.3791e+01
+[] ADMM recon: 1.3791e+01
+[] ADMM recon: 1.6507e+01
+[] ADMM recon: 1.5059e+01
+[] ADMM recon: 1.4732e+01
+mat (768, 768) 4 {'mag_L0': 0.8326, 'mag_L1': 0.9345} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 1.8150e+03
+[] ADMM recon: 1.8150e+03
+[] ADMM recon: 2.0766e+03
+[] ADMM recon: 2.0507e+03
+[] ADMM recon: 1.9534e+03
+mat (3072, 768) 4 {'mag_L0': 0.859, 'mag_L1': 0.9184} {'full': 0.0402, 'mag_L0': 0.0314, 'mag_L1': 0.0337} 14 s
+[] ADMM recon: 5.2926e+01
+[] ADMM recon: 5.2926e+01
+[] ADMM recon: 6.4192e+01
+[] ADMM recon: 5.9650e+01
+[] ADMM recon: 5.8921e+01
+mat (768, 3072) 4 {'mag_L0': 0.841, 'mag_L1': 0.8986} {'full': 0.0419, 'mag_L0': 0.0336, 'mag_L1': 0.0369} 92 s
+[] ADMM recon: 7.1495e+03
+[] ADMM recon: 7.1495e+03
+[] ADMM recon: 1.3065e+04
+[] ADMM recon: 8.2326e+03
+[] ADMM recon: 1.1727e+04
+mat (768, 768) 4 {'mag_L0': 0.8586, 'mag_L1': 0.9556} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 7.6957e+01
+[] ADMM recon: 7.6957e+01
+[] ADMM recon: 8.0367e+01
+[] ADMM recon: 8.2721e+01
+[] ADMM recon: 8.0062e+01
+mat (768, 768) 4 {'mag_L0': 0.9421, 'mag_L1': 0.9543} {'full': 0.0389, 'mag_L0': 0.0358, 'mag_L1': 0.0362} 5 s
+[] ADMM recon: 8.5915e+03
+[] ADMM recon: 8.5915e+03
+[] ADMM recon: 1.0700e+04
+[] ADMM recon: 9.2246e+03
+[] ADMM recon: 9.3625e+03
+mat (768, 768) 4 {'mag_L0': 0.8188, 'mag_L1': 0.9507} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 5 s
+[] ADMM recon: 2.0575e+01
+[] ADMM recon: 2.0575e+01
+[] ADMM recon: 2.5128e+01
+[] ADMM recon: 2.2559e+01
+[] ADMM recon: 2.2040e+01
+mat (768, 768) 4 {'mag_L0': 0.8153, 'mag_L1': 0.9289} {'full': 0.0415, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 5 s
+[] ADMM recon: 2.4642e+03
+[] ADMM recon: 2.4642e+03
+[] ADMM recon: 2.8441e+03
+[] ADMM recon: 2.7552e+03
+[] ADMM recon: 2.6831e+03
+mat (3072, 768) 4 {'mag_L0': 0.8529, 'mag_L1': 0.915} {'full': 0.0402, 'mag_L0': 0.0348, 'mag_L1': 0.0365} 15 s
+[] ADMM recon: 8.2554e+01
+[] ADMM recon: 8.2554e+01
+[] ADMM recon: 9.5832e+01
+[] ADMM recon: 9.4712e+01
+[] ADMM recon: 9.1704e+01
+mat (768, 3072) 4 {'mag_L0': 0.8424, 'mag_L1': 0.8977} {'full': 0.0422, 'mag_L0': 0.0361, 'mag_L1': 0.0369} 88 s
+[] ADMM recon: 6.5781e+03
+[] ADMM recon: 6.5781e+03
+[] ADMM recon: 1.1006e+04
+[] ADMM recon: 7.1061e+03
+[] ADMM recon: 9.7190e+03
+mat (768, 768) 4 {'mag_L0': 0.8678, 'mag_L1': 0.9626} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 8.7543e+01
+[] ADMM recon: 8.7543e+01
+[] ADMM recon: 9.2201e+01
+[] ADMM recon: 9.4322e+01
+[] ADMM recon: 9.2065e+01
+mat (768, 768) 4 {'mag_L0': 0.9377, 'mag_L1': 0.9437} {'full': 0.0402, 'mag_L0': 0.0361, 'mag_L1': 0.037} 4 s
+[] ADMM recon: 8.8973e+03
+[] ADMM recon: 8.8973e+03
+[] ADMM recon: 1.0857e+04
+[] ADMM recon: 9.6111e+03
+[] ADMM recon: 9.8218e+03
+mat (768, 768) 4 {'mag_L0': 0.8348, 'mag_L1': 0.9331} {'full': 0.0389, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 3.5422e+01
+[] ADMM recon: 3.5422e+01
+[] ADMM recon: 4.3531e+01
+[] ADMM recon: 3.8364e+01
+[] ADMM recon: 3.7882e+01
+mat (768, 768) 4 {'mag_L0': 0.8113, 'mag_L1': 0.9351} {'full': 0.0415, 'mag_L0': 0.0415, 'mag_L1': 0.0402} 4 s
+[] ADMM recon: 3.2593e+03
+[] ADMM recon: 3.2593e+03
+[] ADMM recon: 3.7249e+03
+[] ADMM recon: 3.6041e+03
+[] ADMM recon: 3.5481e+03
+mat (3072, 768) 4 {'mag_L0': 0.8722, 'mag_L1': 0.9192} {'full': 0.0402, 'mag_L0': 0.0322, 'mag_L1': 0.0332} 14 s
+[] ADMM recon: 1.1804e+02
+[] ADMM recon: 1.1804e+02
+[] ADMM recon: 1.3899e+02
+[] ADMM recon: 1.3413e+02
+[] ADMM recon: 1.3119e+02
+mat (768, 3072) 4 {'mag_L0': 0.8431, 'mag_L1': 0.8975} {'full': 0.0423, 'mag_L0': 0.0407, 'mag_L1': 0.0414} 85 s
+[] ADMM recon: 4.8335e+03
+[] ADMM recon: 4.8335e+03
+[] ADMM recon: 6.1521e+03
+[] ADMM recon: 5.2437e+03
+[] ADMM recon: 5.7978e+03
+mat (768, 768) 4 {'mag_L0': 0.8763, 'mag_L1': 0.9612} {'full': 0.0402, 'mag_L0': 0.0384, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 8.8089e+01
+[] ADMM recon: 8.8089e+01
+[] ADMM recon: 9.3174e+01
+[] ADMM recon: 9.5823e+01
+[] ADMM recon: 9.3138e+01
+mat (768, 768) 4 {'mag_L0': 0.9135, 'mag_L1': 0.9472} {'full': 0.0402, 'mag_L0': 0.0263, 'mag_L1': 0.027} 4 s
+[] ADMM recon: 7.7916e+03
+[] ADMM recon: 7.7916e+03
+[] ADMM recon: 9.2570e+03
+[] ADMM recon: 8.4159e+03
+[] ADMM recon: 8.3297e+03
+mat (768, 768) 4 {'mag_L0': 0.8492, 'mag_L1': 0.9501} {'full': 0.0402, 'mag_L0': 0.0389, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 4.4330e+01
+[] ADMM recon: 4.4330e+01
+[] ADMM recon: 5.0630e+01
+[] ADMM recon: 4.7954e+01
+[] ADMM recon: 4.6923e+01
+mat (768, 768) 4 {'mag_L0': 0.8681, 'mag_L1': 0.9391} {'full': 0.0428, 'mag_L0': 0.0415, 'mag_L1': 0.0428} 4 s
+[] ADMM recon: 4.0998e+03
+[] ADMM recon: 4.0998e+03
+[] ADMM recon: 4.5872e+03
+[] ADMM recon: 4.5263e+03
+[] ADMM recon: 4.4457e+03
+mat (3072, 768) 4 {'mag_L0': 0.889, 'mag_L1': 0.9201} {'full': 0.0402, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 14 s
+[] ADMM recon: 1.8421e+02
+[] ADMM recon: 1.8421e+02
+[] ADMM recon: 2.1666e+02
+[] ADMM recon: 2.1554e+02
+[] ADMM recon: 2.0506e+02
+mat (768, 3072) 4 {'mag_L0': 0.8478, 'mag_L1': 0.8994} {'full': 0.0423, 'mag_L0': 0.0399, 'mag_L1': 0.0407} 85 s
+[] ADMM recon: 6.6736e+03
+[] ADMM recon: 6.6736e+03
+[] ADMM recon: 8.2687e+03
+[] ADMM recon: 7.2471e+03
+[] ADMM recon: 8.4053e+03
+mat (768, 768) 4 {'mag_L0': 0.8756, 'mag_L1': 0.9536} {'full': 0.0402, 'mag_L0': 0.0361, 'mag_L1': 0.0389} 4 s
+[] ADMM recon: 1.8604e+02
+[] ADMM recon: 1.8604e+02
+[] ADMM recon: 1.9482e+02
+[] ADMM recon: 1.9842e+02
+[] ADMM recon: 1.9297e+02
+mat (768, 768) 4 {'mag_L0': 0.9266, 'mag_L1': 0.9337} {'full': 0.0402, 'mag_L0': 0.0263, 'mag_L1': 0.0259} 4 s
+[] ADMM recon: 6.7355e+03
+[] ADMM recon: 6.7355e+03
+[] ADMM recon: 7.7737e+03
+[] ADMM recon: 7.4179e+03
+[] ADMM recon: 7.1583e+03
+mat (768, 768) 4 {'mag_L0': 0.8606, 'mag_L1': 0.9364} {'full': 0.0402, 'mag_L0': 0.0402, 'mag_L1': 0.0402} 4 s
+[] ADMM recon: 7.9807e+01
+[] ADMM recon: 7.9807e+01
+[] ADMM recon: 9.0292e+01
+[] ADMM recon: 8.9447e+01
+[] ADMM recon: 8.2685e+01
+mat (768, 768) 4 {'mag_L0': 0.8777, 'mag_L1': 0.9616} {'full': 0.0454, 'mag_L0': 0.0428, 'mag_L1': 0.0428} 4 s
+[] ADMM recon: 4.9219e+03
+[] ADMM recon: 4.9219e+03
+[] ADMM recon: 5.6548e+03
+[] ADMM recon: 5.6955e+03
+[] ADMM recon: 5.3475e+03
+mat (3072, 768) 4 {'mag_L0': 0.868, 'mag_L1': 0.9195} {'full': 0.0402, 'mag_L0': 0.0347, 'mag_L1': 0.0351} 14 s
+[] ADMM recon: 2.2471e+02
+[] ADMM recon: 2.2471e+02
+[] ADMM recon: 2.6079e+02
+[] ADMM recon: 2.6939e+02
+[] ADMM recon: 2.5164e+02
+mat (768, 3072) 4 {'mag_L0': 0.8551, 'mag_L1': 0.89} {'full': 0.0421, 'mag_L0': 0.0329, 'mag_L1': 0.0394} 85 s
+summary 4 {"n": 72, "bits_mean": {"full": 4.276480686517409, "mag_L0": 4.2718241303055375, "mag_L1": 4.272902418065954}, "bits_S_median": {"full": 0.04022216796875, "mag_L0": 0.038920084635416664, "mag_L1": 0.038920084635416664}, "support_shared_L0_median": 0.22665438497887133, "full_vs_mag_L0": {"median": 0.8540176479539927, "below_1": 72, "min": 0.8004551932988649, "max": 0.9917754166708023, "by_type": {"fc1": 0.8707311286835905, "fc2": 0.8441574748194343, "k_proj": 0.8622289345038513, "out_proj": 0.8341625539691608, "q_proj": 0.8354433435780678, "v_proj": 0.9032225744876485}}, "full_vs_mag_L1": {"median": 0.9357695366049272, "below_1": 71, "min": 0.8899914922747432, "max": 1.0729922863453512, "by_type": {"fc1": 0.9204727116088035, "fc2": 0.8981510212431361, "k_proj": 0.9614028087525982, "out_proj": 0.9347962550213127, "q_proj": 0.9536004084118384, "v_proj": 0.9407570236983143}}}
+escrito results/compare_s_choice_s42.json 4 2097 s

@@ -12,14 +12,23 @@ H_w, una realización:
 y cada uno + B (pasada en orden de viab_seq). Agregado: f por matriz en H_w de best contra la Q de ADMM-H sobre las
 mismas entradas (las de la cascada de best).
 
-Predicción (): best / ref KL val entre -3% y +3%; best+B / best entre -8% y -15%;
+Predicción (escrita antes de correr): best / ref KL val entre -3% y +3%; best+B / best entre -8% y -15%;
 best+B / ref+B entre -5% y -15%.
 Regla: si best+B le gana a ref+B por 3% o más, la mejor versión pasa a ser el método de la tesis (una realización,
 dicho). Si no, la tesis presenta la mejora por matriz y dice que no llega al modelo.
 
 Uso (desde la raíz del repositorio):  python viab_best.py
+
+Partición del daño (python viab_best.py --arms best --tag _part --save-B --partition): repite la corrección sobre best, guarda los pesos
+corregidos en checkpoints/viab_best_best_B.pt y parte el daño previsto en las 16 secuencias no vistas, antes y
+después de corregir, en lo propio de cada matriz (1/2 sum_j E[s_j^2]) y los cruces (sum_{i<j} E[s_i s_j]), estos
+también por distancia entre bloques. Predicción, escrita antes de correr:
+cruces antes 15 a 30% del daño; después, lo propio cambia entre -5 y +15% y los cruces bajan al menos 0.04 y quedan
+en cero o negativos; al menos dos tercios de la baja (0.197 -> 0.139) viene de los cruces. Controles: KL val
+corregida 0.159 y propio + cruces = daño total (0.197 y 0.139) dentro de 1%.
 """
 from __future__ import annotations
+import argparse
 import json
 import statistics
 import time
@@ -44,7 +53,7 @@ from provenance import GIT
 LAB = Path(__file__).resolve().parent
 SEED, SEQ, K, BUDGET = 42, 2048, 8, 3.0
 FIT, HELD = range(0, 24), range(24, 40)
-OUT = LAB / "results" / "viab_best_b3.0_s42.json"
+OUT = LAB / "results" / "viab_best_b3.0_s42.json"  # --tag lo cambia
 KL_REF = {"ref": 0.2212, "best": None}
 BASE = dict(TUBE, quantizer="admm_h", grid="search", true_sequential=True)
 ARM_CFGS = {"ref": dict(BASE), "best": dict(BASE, joint="hw")}
@@ -96,7 +105,42 @@ def avg_bits(st, bits):
     return sum(st[k]["numel"] * bits[k] for k in st) / sum(st[k]["numel"] for k in st)
 
 
+def partition(model, lin_of, keys, make, W0, Wd):
+    """Daño previsto en HELD partido en propio y cruces por distancia entre bloques, para los pesos Wd."""
+    n_blk = 1 + max(lin_of[k][0] for k in keys)
+    own = total = 0.0
+    cross_d = [0.0] * n_blk
+    for si in HELD:
+        sq = make(si)
+        S_blk = [0.0] * n_blk
+        for k in keys:
+            sk = sq.s(model, lin_of, k, Wd[k] - W0[k]).double()
+            own += 0.5 * float((sk * sk).sum())
+            b = lin_of[k][0]
+            S_blk[b] = S_blk[b] + sk
+            cross_d[0] -= 0.5 * float((sk * sk).sum())
+        tot = sum(x for x in S_blk if torch.is_tensor(x))
+        total += 0.5 * float((tot * tot).sum())
+        for a in range(n_blk):
+            cross_d[0] += 0.5 * float((S_blk[a] * S_blk[a]).sum())
+            for b in range(a + 1, n_blk):
+                cross_d[b - a] += float((S_blk[a] * S_blk[b]).sum())
+        del sq, S_blk, tot
+    n = len(HELD) * SEQ * K
+    cross_d = [c / n for c in cross_d]
+    return {"total": total / n, "own": own / n, "cross": sum(cross_d), "cross_by_dist": cross_d,
+            "cross_d0": cross_d[0], "cross_d1": cross_d[1], "cross_d2plus": sum(cross_d[2:])}
+
+
 def main():
+    global OUT
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--arms", nargs="+", default=["best", "ref"])
+    ap.add_argument("--tag", default="")
+    ap.add_argument("--save-B", action="store_true")
+    ap.add_argument("--partition", action="store_true")
+    args = ap.parse_args()
+    OUT = LAB / "results" / f"viab_best_b3.0_s42{args.tag}.json"
     t0 = time.time()
     joint_admm.joint_admm = best_wrapper  # brazo best: tube_compress con joint="hw" llama a joint_q_free_scale
     bit_map = next(x["bit_map"] for x in json.loads((LAB / "results" / "rd_alloc.json").read_text())
@@ -115,7 +159,7 @@ def main():
         tokw = compute_token_weights(dataloader, 128, DEV, seed=SEED)
 
     result = json.loads(OUT.read_text()) if OUT.exists() else {"git": GIT, "arms": {}}
-    for arm in ("best", "ref"):  # best primero: prueba el gancho al principio
+    for arm in args.arms:  # best primero: prueba el gancho al principio
         if arm in result["arms"]:
             print("ya está:", arm, flush=True)
             continue
@@ -232,6 +276,19 @@ def main():
             r = r_of(make(si))
             f_new["fit" if si in FIT else "held"] += 0.5 * float((r ** 2).sum())
         f_new = {"fit": f_new["fit"] / (len(FIT) * n_tok), "held": f_new["held"] / (len(HELD) * n_tok)}
+        part = None
+        if args.partition:
+            base_w = {k: st[k]["W"].float().to(DEV) for k in keys}
+            part = {"before": partition(model, lin_of, keys, make, W0, base_w),
+                    "after": partition(model, lin_of, keys, make, W0, cur)}
+            del base_w
+            for nm, pp in part.items():
+                print(f"[{arm}] partición {nm}: total {pp['total']:.5f}, propio {pp['own']:.5f}, cruces "
+                      f"{pp['cross']:.5f} (d0 {pp['cross_d0']:.5f}, d1 {pp['cross_d1']:.5f}, "
+                      f"d2+ {pp['cross_d2plus']:.5f})  {time.time() - t0:.0f} s", flush=True)
+        if args.save_B:
+            torch.save({"W": {k: cur[k].half().cpu() for k in keys}, "bits": bits_new, "git": GIT},
+                       LAB / "checkpoints" / f"viab_best_{arm}_B.pt")
         del model, R, params
         torch.cuda.empty_cache()
         qm = get_opt("facebook/opt-125m").to(DEV).eval()
@@ -246,11 +303,14 @@ def main():
             "git": GIT, "git_state": S["git"], "control_a0": ctrl, "kl_val": S["kl_val"], "kl_val_B": kl_b,
             "kl_val_B_rel": kl_b / S["kl_val"] - 1, "bits": S["bits"],
             "bits_avg_base": avg_bits(st, {k: st[k]["bits"] for k in keys}), "bits_avg_B": avg_bits(st, bits_new),
-            "f_base": f_base, "f_B": f_new, "per_matrix_f": permat, "n_accepted": sum(p["accepted"] for p in per.values()), "per_matrix": per,
+            "f_base": f_base, "f_B": f_new, "partition_held": part, "per_matrix_f": permat, "n_accepted": sum(p["accepted"] for p in per.values()), "per_matrix": per,
             "seconds": time.time() - t0}
         print(f"[{arm}] KL val {S['kl_val']:.4f} -> {kl_b:.4f} ({100 * (kl_b / S['kl_val'] - 1):+.1f}%), "
               f"daño no vista {f_base['held']:.5f} -> {f_new['held']:.5f}", flush=True)
         OUT.write_text(json.dumps(result, indent=1))
+    if not {"ref", "best"} <= set(result["arms"]):
+        print("escrito", OUT, f"{time.time() - t0:.0f} s")
+        return
     a, v = result["arms"]["ref"], result["arms"]["best"]
     result["summary"] = {"bestB_vs_best": v["kl_val_B"] / v["kl_val"] - 1,
                          "refB_vs_ref": a["kl_val_B"] / a["kl_val"] - 1,
