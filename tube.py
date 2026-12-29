@@ -187,7 +187,7 @@ def tube_compress(
         def loss_fn(T_, lo_, hi_, mask_=None):
             return tube_loss(T_, lo_, hi_, grp, p, A, width_coef, mask_)
     if cross is not None:
-        # Término entre capas (paso 6 de la derivación): 2 <E, B>, B = E_t[A_t g_t x_t^T], A_t = daño acumulado de las
+        # Término entre capas: 2 <E, B>, B = E_t[A_t g_t x_t^T], A_t = daño acumulado de las
         # capas ya comprimidas. En el tubo E = sigma * clip_error (el redondeo tiene media cero y no aporta).
         # Unidades: el cuadrático del tubo por kappa da la Fisher por token con la aproximación escalar
         # (1/m) E_t[||g||^2 ||E x||^2]; kappa = sigma^2 p_mean E_t||g||^2 / (2 seqlen), porque la H del motor es

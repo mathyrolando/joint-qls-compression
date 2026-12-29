@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Pipeline central de compresión y evaluación (Exp 43):
+Pipeline central de compresión y evaluación:
 Contiene la lógica de ejecución capa por capa sobre OPT, recolección de Hessianas,
 aplicación de los modos de cuantización/descomposición de engine.py y cómputo de PPL.
 """

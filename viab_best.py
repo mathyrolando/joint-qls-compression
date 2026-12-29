@@ -14,8 +14,7 @@ mismas entradas (las de la cascada de best).
 
 Predicción (escrita antes de correr): best / ref KL val entre -3% y +3%; best+B / best entre -8% y -15%;
 best+B / ref+B entre -5% y -15%.
-Regla: si best+B le gana a ref+B por 3% o más, la mejor versión pasa a ser el método de la tesis (una realización,
-dicho). Si no, la tesis presenta la mejora por matriz y dice que no llega al modelo.
+Regla: si best+B le gana a ref+B por 3% o más, la mejora por matriz llega al modelo (una realización).
 
 Uso (desde la raíz del repositorio):  python viab_best.py
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Orquestador Unificado de Barridos de Pareto (Exp 43):
+Orquestador Unificado de Barridos de Pareto:
 Fuente de verdad única para todas las familias evaluadas en la tesis:
 - gptq, gptq_g64, triad_quant_only, awq
 - oats_fp16, basil_fp16

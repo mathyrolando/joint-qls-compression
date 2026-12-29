@@ -8,9 +8,9 @@ hybrid en el bloque l:
   up    bloques < l del actual, bloque l del brazo, resto original (interacción con el error que entra)
   down  bloque l del brazo, bloques > l del actual, resto original (interacción con las capas cuantizadas de después)
   both  todo actual salvo el bloque l (lo que midió ctx por bloque)
-Además, por matriz y brazo (actual, v3, hybrid), el peso de la media en el error de salida (medición 8 del 11-12):
+Además, por matriz y brazo (actual, v3, hybrid), el peso de la media en el error de salida:
   s = ||E mu||^2 / E||E x||^2 con x las entradas de la matriz en el ORIGINAL sobre las 16 ventanas (mu = media de x).
-Error sistemático (s grande) se suma en amplitud entre capas; el de media cero, en cuadratura (D3).
+Error sistemático (s grande) se suma en amplitud entre capas; el de media cero, en cuadratura.
 
 Uso (desde la raíz del repositorio):  python diag_ctx.py
 """

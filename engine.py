@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Experimento 43 - Motor de Descomposición Bipartita Cuantizada y OATS / QSLR:
+Motor de Descomposición Bipartita Cuantizada y OATS / QSLR:
 Implementa:
 1. OATS Original (ICLR 2025): Alternating Thresholding con ponderación diagonal de Wanda D = diag(sqrt(X^T X)).
 2. OATS Cuantizado Secuencial (Paradigma QSLR, IEEE Access 2025):

@@ -4,8 +4,8 @@ Asignación de tasa-distorsión de b por matriz, solo con Q (g fijo).
 
 Resuelve, sobre b_l enteros,
     min sum_l alpha_l err_l(b_l)   s.a.   sum_l p_l (b_l + 32/g) <= B sum_l p_l
-con err_l(b) medido en cada matriz y alpha_l la sensibilidad de salida K-FAC de la
-Exp 42. Esa alpha suma sobre las m salidas y err_l es por fila, así que su producto
+con err_l(b) medido en cada matriz y alpha_l la sensibilidad de salida K-FAC.
+Esa alpha suma sobre las m salidas y err_l es por fila, así que su producto
 es la contribución a la pérdida bajo G_l isotrópica.
 
 El lagrangiano da puntos de la envolvente convexa. Lo que queda de presupuesto se
