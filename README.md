@@ -44,7 +44,7 @@ Los scripts se corren desde la raíz del repositorio (`python <script>.py`, o co
 | Resultado | Scripts |
 | --- | --- |
 | Mapa de bits por matriz | `sensitivities/extract_output_sensitivities.py`, `test_rd_alloc.py` |
-| Aporte de cada componente por matriz | `compare_l.py`, `compare_s.py`, `compare_s_choice.py`, `compare_bits_x.py`, `test_spectrum.py`, `spectrum_method.py`, `intrinsic_pivots.py` |
+| Aporte de cada componente por matriz | `compare_l.py`, `compare_s.py`, `compare_s_choice.py`, `tube_rank_s.py`, `compare_bits_x.py`, `test_spectrum.py`, `spectrum_method.py`, `intrinsic_pivots.py` |
 | Variantes del ADMM que no funcionaron | `joint_diag.py`, `compare_qs.py`, `compare_qs_v3.py`, `compare_refit.py`, `compare_frozen.py` |
 | El método por matriz, contra tubo + ADMM-H y cuantización pura | `compare_best.py` |
 | El método en el modelo entero | `viab_best.py`, `eval_viab_best.py`, `cascade_q128.py` |
